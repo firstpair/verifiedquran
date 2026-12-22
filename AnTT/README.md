@@ -1,6 +1,6 @@
 # AnTT proofs for Verified Quran
 
-All 6,362 registered theorems passed both AnTT kernels in 116 batches, one batch per Lean module. [theorems.json](theorems.json) maps each Lean name to its batch, AnTT file, line and reported axioms. [summary.json](summary.json) has the totals and [replay.jsonl](replay.jsonl) the record of the run.
+All 6,362 registered theorems passed both AnTT kernels in 116 batches, one batch per Lean module. [theorems.json](theorems.json) maps each Lean name to its batch, AnTT file, line and reported axioms. [summary.json](summary.json) has the totals and [replay.jsonl](replay.jsonl) the record of the translating run. [store-replay.jsonl](store-replay.jsonl) is a second, clean run made with `AnTT/replay.py --all` from the files published here: 116 of 116 batches passed again, with the same item counts.
 
 ## How a batch is checked
 
