@@ -1,0 +1,37 @@
+from ml.Init.Prelude use List, List-cons-con, List-nil-con, Option, Option-none-con, String
+
+abbrev pub Quran-S001-a1 : List {0} String
+Quran-S001-a1 =
+  [ "بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ" ]
+
+abbrev pub Quran-S001-a3 : List {0} String
+Quran-S001-a3 =
+  [ "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ" ]
+
+abbrev pub Quran-S001-a4 : List {0} String
+Quran-S001-a4 =
+  [ "مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ" ]
+
+abbrev pub Quran-S001-a7 : List {0} String
+Quran-S001-a7 =
+  [ "صِرَٰطَ", "ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ",
+       "وَلَا", "ٱلضَّآلِّينَ" ]
+
+abbrev pub Quran-S001-a6 : List {0} String
+Quran-S001-a6 =
+  [ "ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ" ]
+
+abbrev pub Quran-S001-a2 : List {0} String
+Quran-S001-a2 =
+  [ "ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ" ]
+
+abbrev pub Quran-S001-a5 : List {0} String
+Quran-S001-a5 =
+  [ "إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ" ]
+
+abbrev pub ayahs : List {0} (List {0} String)
+ayahs = List-cons-con Quran-S001-a1 (List-cons-con Quran-S001-a2 (List-cons-con Quran-S001-a3 (List-cons-con Quran-S001-a4
+  (List-cons-con Quran-S001-a5 (List-cons-con Quran-S001-a6 (List-cons-con Quran-S001-a7 List-nil-con))))))
+
+abbrev pub Quran-S001-invocation : Option {0} (List {0} String)
+Quran-S001-invocation = Option-none-con

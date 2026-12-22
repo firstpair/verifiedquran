@@ -1,0 +1,115 @@
+{
+ "conventions": {
+  "tokens": "token_start counts the verse's space-separated tokens from zero; token_count tokens are covered.",
+  "scalars": "Zero-based half-open interval of Unicode scalar values into the unchanged verse string. JavaScript strings count UTF-16 units; every character of this witness is in the Basic Multilingual Plane, and the check confirms it, so the two counts agree here.",
+  "kinds": "named: the surface form is a proper name. unnamed: a participant the verse refers to without a name. A proposed referent on an unnamed mention is a cited reading, never a fact of the verse."
+ },
+ "mentions": [
+  {
+   "id": "QM000001",
+   "witness": "tanzil-uthmani-1.1",
+   "surah": 12,
+   "ayah": 4,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    11,
+    18
+   ],
+   "surface": "يُوسُفُ",
+   "before": [
+    "إِذْ",
+    "قَالَ"
+   ],
+   "after": [
+    "لِأَبِيهِ",
+    "يَـٰٓأَبَتِ"
+   ],
+   "kind": "named",
+   "entity": "yusuf"
+  },
+  {
+   "id": "QM000002",
+   "witness": "tanzil-uthmani-1.1",
+   "surah": 12,
+   "ayah": 4,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    19,
+    28
+   ],
+   "surface": "لِأَبِيهِ",
+   "before": [
+    "قَالَ",
+    "يُوسُفُ"
+   ],
+   "after": [
+    "يَـٰٓأَبَتِ",
+    "إِنِّى"
+   ],
+   "kind": "unnamed",
+   "entity": null,
+   "proposed": [
+    {
+     "entity": "yaqub",
+     "status": "proposed",
+     "basis": "The verse says his father and gives no name. In 12:6, in the reply, the phrase the house of Yaqub appears. The English witness adds the footnote Prophet Jacob at this word.",
+     "sources": [
+      "Quran 12:6",
+      "quranenc-english-rwwad-1.0.22, footnote 1 to 12:4"
+     ]
+    }
+   ],
+   "note": "The token carries a preposition and a possessive pronoun: to his father. The pronoun refers back to Yusuf."
+  },
+  {
+   "id": "QM000003",
+   "witness": "tanzil-uthmani-1.1",
+   "surah": 12,
+   "ayah": 6,
+   "token_start": 12,
+   "token_count": 1,
+   "scalars": [
+    121,
+    130
+   ],
+   "surface": "يَعْقُوبَ",
+   "before": [
+    "وَعَلَىٰٓ",
+    "ءَالِ"
+   ],
+   "after": [
+    "كَمَآ",
+    "أَتَمَّهَا"
+   ],
+   "kind": "named",
+   "entity": "yaqub",
+   "note": "Part of the phrase the house of Yaqub."
+  },
+  {
+   "id": "QM000004",
+   "witness": "tanzil-uthmani-1.1",
+   "surah": 27,
+   "ayah": 30,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    13,
+    25
+   ],
+   "surface": "سُلَيْمَـٰنَ",
+   "before": [
+    "إِنَّهُۥ",
+    "مِن"
+   ],
+   "after": [
+    "وَإِنَّهُۥ",
+    "بِسْمِ"
+   ],
+   "kind": "named",
+   "entity": "sulayman",
+   "note": "The letter is said to be from Sulayman."
+  }
+ ]
+}

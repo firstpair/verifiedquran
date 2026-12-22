@@ -1,0 +1,97 @@
+[
+ {
+  "theorem": "Quran.S097.count",
+  "kind": "text",
+  "title": "Surah 97 has 5 numbered verses",
+  "source": "Quran 97:1-5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#97:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S097.v1",
+  "kind": "text",
+  "title": "The wording of 97:1",
+  "source": "Quran 97:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#97:1",
+  "span": {
+   "surah": 97,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 5,
+   "scalars": 44
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S097.v2",
+  "kind": "text",
+  "title": "The wording of 97:2",
+  "source": "Quran 97:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#97:2",
+  "span": {
+   "surah": 97,
+   "ayah": 2,
+   "token_start": 5,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S097.v3",
+  "kind": "text",
+  "title": "The wording of 97:3",
+  "source": "Quran 97:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#97:3",
+  "span": {
+   "surah": 97,
+   "ayah": 3,
+   "token_start": 10,
+   "token_count": 6,
+   "scalars": 45
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S097.v4",
+  "kind": "text",
+  "title": "The wording of 97:4",
+  "source": "Quran 97:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#97:4",
+  "span": {
+   "surah": 97,
+   "ayah": 4,
+   "token_start": 16,
+   "token_count": 9,
+   "scalars": 80
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S097.v5",
+  "kind": "text",
+  "title": "The wording of 97:5",
+  "source": "Quran 97:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#97:5",
+  "span": {
+   "surah": 97,
+   "ayah": 5,
+   "token_start": 25,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

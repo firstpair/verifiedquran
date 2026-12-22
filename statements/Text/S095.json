@@ -1,0 +1,148 @@
+[
+ {
+  "theorem": "Quran.S095.count",
+  "kind": "text",
+  "title": "Surah 95 has 8 numbered verses",
+  "source": "Quran 95:1-8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v1",
+  "kind": "text",
+  "title": "The wording of 95:1",
+  "source": "Quran 95:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:1",
+  "span": {
+   "surah": 95,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v2",
+  "kind": "text",
+  "title": "The wording of 95:2",
+  "source": "Quran 95:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:2",
+  "span": {
+   "surah": 95,
+   "ayah": 2,
+   "token_start": 2,
+   "token_count": 2,
+   "scalars": 16
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v3",
+  "kind": "text",
+  "title": "The wording of 95:3",
+  "source": "Quran 95:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:3",
+  "span": {
+   "surah": 95,
+   "ayah": 3,
+   "token_start": 4,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v4",
+  "kind": "text",
+  "title": "The wording of 95:4",
+  "source": "Quran 95:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:4",
+  "span": {
+   "surah": 95,
+   "ayah": 4,
+   "token_start": 7,
+   "token_count": 6,
+   "scalars": 53
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v5",
+  "kind": "text",
+  "title": "The wording of 95:5",
+  "source": "Quran 95:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:5",
+  "span": {
+   "surah": 95,
+   "ayah": 5,
+   "token_start": 13,
+   "token_count": 4,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v6",
+  "kind": "text",
+  "title": "The wording of 95:6",
+  "source": "Quran 95:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:6",
+  "span": {
+   "surah": 95,
+   "ayah": 6,
+   "token_start": 17,
+   "token_count": 9,
+   "scalars": 88
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v7",
+  "kind": "text",
+  "title": "The wording of 95:7",
+  "source": "Quran 95:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:7",
+  "span": {
+   "surah": 95,
+   "ayah": 7,
+   "token_start": 26,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S095.v8",
+  "kind": "text",
+  "title": "The wording of 95:8",
+  "source": "Quran 95:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:8",
+  "span": {
+   "surah": 95,
+   "ayah": 8,
+   "token_start": 30,
+   "token_count": 4,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

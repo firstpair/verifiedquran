@@ -1,0 +1,896 @@
+[
+ {
+  "theorem": "Quran.S068.count",
+  "kind": "text",
+  "title": "Surah 68 has 52 numbered verses",
+  "source": "Quran 68:1-52",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v1",
+  "kind": "text",
+  "title": "The wording of 68:1",
+  "source": "Quran 68:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:1",
+  "span": {
+   "surah": 68,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 5,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v2",
+  "kind": "text",
+  "title": "The wording of 68:2",
+  "source": "Quran 68:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:2",
+  "span": {
+   "surah": 68,
+   "ayah": 2,
+   "token_start": 5,
+   "token_count": 5,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v3",
+  "kind": "text",
+  "title": "The wording of 68:3",
+  "source": "Quran 68:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:3",
+  "span": {
+   "surah": 68,
+   "ayah": 3,
+   "token_start": 10,
+   "token_count": 5,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v4",
+  "kind": "text",
+  "title": "The wording of 68:4",
+  "source": "Quran 68:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:4",
+  "span": {
+   "surah": 68,
+   "ayah": 4,
+   "token_start": 15,
+   "token_count": 4,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v5",
+  "kind": "text",
+  "title": "The wording of 68:5",
+  "source": "Quran 68:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:5",
+  "span": {
+   "surah": 68,
+   "ayah": 5,
+   "token_start": 19,
+   "token_count": 2,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v6",
+  "kind": "text",
+  "title": "The wording of 68:6",
+  "source": "Quran 68:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:6",
+  "span": {
+   "surah": 68,
+   "ayah": 6,
+   "token_start": 21,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v7",
+  "kind": "text",
+  "title": "The wording of 68:7",
+  "source": "Quran 68:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:7",
+  "span": {
+   "surah": 68,
+   "ayah": 7,
+   "token_start": 23,
+   "token_count": 11,
+   "scalars": 87
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v8",
+  "kind": "text",
+  "title": "The wording of 68:8",
+  "source": "Quran 68:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:8",
+  "span": {
+   "surah": 68,
+   "ayah": 8,
+   "token_start": 34,
+   "token_count": 3,
+   "scalars": 28
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v9",
+  "kind": "text",
+  "title": "The wording of 68:9",
+  "source": "Quran 68:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:9",
+  "span": {
+   "surah": 68,
+   "ayah": 9,
+   "token_start": 37,
+   "token_count": 4,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v10",
+  "kind": "text",
+  "title": "The wording of 68:10",
+  "source": "Quran 68:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:10",
+  "span": {
+   "surah": 68,
+   "ayah": 10,
+   "token_start": 41,
+   "token_count": 5,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v11",
+  "kind": "text",
+  "title": "The wording of 68:11",
+  "source": "Quran 68:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:11",
+  "span": {
+   "surah": 68,
+   "ayah": 11,
+   "token_start": 46,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v12",
+  "kind": "text",
+  "title": "The wording of 68:12",
+  "source": "Quran 68:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:12",
+  "span": {
+   "surah": 68,
+   "ayah": 12,
+   "token_start": 49,
+   "token_count": 4,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v13",
+  "kind": "text",
+  "title": "The wording of 68:13",
+  "source": "Quran 68:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:13",
+  "span": {
+   "surah": 68,
+   "ayah": 13,
+   "token_start": 53,
+   "token_count": 4,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v14",
+  "kind": "text",
+  "title": "The wording of 68:14",
+  "source": "Quran 68:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:14",
+  "span": {
+   "surah": 68,
+   "ayah": 14,
+   "token_start": 57,
+   "token_count": 5,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v15",
+  "kind": "text",
+  "title": "The wording of 68:15",
+  "source": "Quran 68:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:15",
+  "span": {
+   "surah": 68,
+   "ayah": 15,
+   "token_start": 62,
+   "token_count": 7,
+   "scalars": 68
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v16",
+  "kind": "text",
+  "title": "The wording of 68:16",
+  "source": "Quran 68:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:16",
+  "span": {
+   "surah": 68,
+   "ayah": 16,
+   "token_start": 69,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v17",
+  "kind": "text",
+  "title": "The wording of 68:17",
+  "source": "Quran 68:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:17",
+  "span": {
+   "surah": 68,
+   "ayah": 17,
+   "token_start": 72,
+   "token_count": 10,
+   "scalars": 106
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v18",
+  "kind": "text",
+  "title": "The wording of 68:18",
+  "source": "Quran 68:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:18",
+  "span": {
+   "surah": 68,
+   "ayah": 18,
+   "token_start": 82,
+   "token_count": 2,
+   "scalars": 19
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v19",
+  "kind": "text",
+  "title": "The wording of 68:19",
+  "source": "Quran 68:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:19",
+  "span": {
+   "surah": 68,
+   "ayah": 19,
+   "token_start": 84,
+   "token_count": 7,
+   "scalars": 59
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v20",
+  "kind": "text",
+  "title": "The wording of 68:20",
+  "source": "Quran 68:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:20",
+  "span": {
+   "surah": 68,
+   "ayah": 20,
+   "token_start": 91,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v21",
+  "kind": "text",
+  "title": "The wording of 68:21",
+  "source": "Quran 68:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:21",
+  "span": {
+   "surah": 68,
+   "ayah": 21,
+   "token_start": 93,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v22",
+  "kind": "text",
+  "title": "The wording of 68:22",
+  "source": "Quran 68:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:22",
+  "span": {
+   "surah": 68,
+   "ayah": 22,
+   "token_start": 95,
+   "token_count": 7,
+   "scalars": 55
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v23",
+  "kind": "text",
+  "title": "The wording of 68:23",
+  "source": "Quran 68:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:23",
+  "span": {
+   "surah": 68,
+   "ayah": 23,
+   "token_start": 102,
+   "token_count": 3,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v24",
+  "kind": "text",
+  "title": "The wording of 68:24",
+  "source": "Quran 68:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:24",
+  "span": {
+   "surah": 68,
+   "ayah": 24,
+   "token_start": 105,
+   "token_count": 6,
+   "scalars": 54
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v25",
+  "kind": "text",
+  "title": "The wording of 68:25",
+  "source": "Quran 68:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:25",
+  "span": {
+   "surah": 68,
+   "ayah": 25,
+   "token_start": 111,
+   "token_count": 4,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v26",
+  "kind": "text",
+  "title": "The wording of 68:26",
+  "source": "Quran 68:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:26",
+  "span": {
+   "surah": 68,
+   "ayah": 26,
+   "token_start": 115,
+   "token_count": 5,
+   "scalars": 48
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v27",
+  "kind": "text",
+  "title": "The wording of 68:27",
+  "source": "Quran 68:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:27",
+  "span": {
+   "surah": 68,
+   "ayah": 27,
+   "token_start": 120,
+   "token_count": 3,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v28",
+  "kind": "text",
+  "title": "The wording of 68:28",
+  "source": "Quran 68:28",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:28",
+  "span": {
+   "surah": 68,
+   "ayah": 28,
+   "token_start": 123,
+   "token_count": 7,
+   "scalars": 60
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v29",
+  "kind": "text",
+  "title": "The wording of 68:29",
+  "source": "Quran 68:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:29",
+  "span": {
+   "surah": 68,
+   "ayah": 29,
+   "token_start": 130,
+   "token_count": 6,
+   "scalars": 55
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v30",
+  "kind": "text",
+  "title": "The wording of 68:30",
+  "source": "Quran 68:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:30",
+  "span": {
+   "surah": 68,
+   "ayah": 30,
+   "token_start": 136,
+   "token_count": 5,
+   "scalars": 51
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v31",
+  "kind": "text",
+  "title": "The wording of 68:31",
+  "source": "Quran 68:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:31",
+  "span": {
+   "surah": 68,
+   "ayah": 31,
+   "token_start": 141,
+   "token_count": 5,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v32",
+  "kind": "text",
+  "title": "The wording of 68:32",
+  "source": "Quran 68:32",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:32",
+  "span": {
+   "surah": 68,
+   "ayah": 32,
+   "token_start": 146,
+   "token_count": 10,
+   "scalars": 85
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v33",
+  "kind": "text",
+  "title": "The wording of 68:33",
+  "source": "Quran 68:33",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:33",
+  "span": {
+   "surah": 68,
+   "ayah": 33,
+   "token_start": 156,
+   "token_count": 10,
+   "scalars": 85
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v34",
+  "kind": "text",
+  "title": "The wording of 68:34",
+  "source": "Quran 68:34",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:34",
+  "span": {
+   "surah": 68,
+   "ayah": 34,
+   "token_start": 166,
+   "token_count": 6,
+   "scalars": 57
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v35",
+  "kind": "text",
+  "title": "The wording of 68:35",
+  "source": "Quran 68:35",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:35",
+  "span": {
+   "surah": 68,
+   "ayah": 35,
+   "token_start": 172,
+   "token_count": 3,
+   "scalars": 44
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v36",
+  "kind": "text",
+  "title": "The wording of 68:36",
+  "source": "Quran 68:36",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:36",
+  "span": {
+   "surah": 68,
+   "ayah": 36,
+   "token_start": 175,
+   "token_count": 4,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v37",
+  "kind": "text",
+  "title": "The wording of 68:37",
+  "source": "Quran 68:37",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:37",
+  "span": {
+   "surah": 68,
+   "ayah": 37,
+   "token_start": 179,
+   "token_count": 5,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v38",
+  "kind": "text",
+  "title": "The wording of 68:38",
+  "source": "Quran 68:38",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:38",
+  "span": {
+   "surah": 68,
+   "ayah": 38,
+   "token_start": 184,
+   "token_count": 5,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v39",
+  "kind": "text",
+  "title": "The wording of 68:39",
+  "source": "Quran 68:39",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:39",
+  "span": {
+   "surah": 68,
+   "ayah": 39,
+   "token_start": 189,
+   "token_count": 13,
+   "scalars": 104
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v40",
+  "kind": "text",
+  "title": "The wording of 68:40",
+  "source": "Quran 68:40",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:40",
+  "span": {
+   "surah": 68,
+   "ayah": 40,
+   "token_start": 202,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v41",
+  "kind": "text",
+  "title": "The wording of 68:41",
+  "source": "Quran 68:41",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:41",
+  "span": {
+   "surah": 68,
+   "ayah": 41,
+   "token_start": 206,
+   "token_count": 8,
+   "scalars": 78
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v42",
+  "kind": "text",
+  "title": "The wording of 68:42",
+  "source": "Quran 68:42",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:42",
+  "span": {
+   "surah": 68,
+   "ayah": 42,
+   "token_start": 214,
+   "token_count": 9,
+   "scalars": 76
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v43",
+  "kind": "text",
+  "title": "The wording of 68:43",
+  "source": "Quran 68:43",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:43",
+  "span": {
+   "surah": 68,
+   "ayah": 43,
+   "token_start": 223,
+   "token_count": 12,
+   "scalars": 111
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v44",
+  "kind": "text",
+  "title": "The wording of 68:44",
+  "source": "Quran 68:44",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:44",
+  "span": {
+   "surah": 68,
+   "ayah": 44,
+   "token_start": 235,
+   "token_count": 11,
+   "scalars": 95
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v45",
+  "kind": "text",
+  "title": "The wording of 68:45",
+  "source": "Quran 68:45",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:45",
+  "span": {
+   "surah": 68,
+   "ayah": 45,
+   "token_start": 246,
+   "token_count": 6,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v46",
+  "kind": "text",
+  "title": "The wording of 68:46",
+  "source": "Quran 68:46",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:46",
+  "span": {
+   "surah": 68,
+   "ayah": 46,
+   "token_start": 252,
+   "token_count": 7,
+   "scalars": 60
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v47",
+  "kind": "text",
+  "title": "The wording of 68:47",
+  "source": "Quran 68:47",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:47",
+  "span": {
+   "surah": 68,
+   "ayah": 47,
+   "token_start": 259,
+   "token_count": 5,
+   "scalars": 43
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v48",
+  "kind": "text",
+  "title": "The wording of 68:48",
+  "source": "Quran 68:48",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:48",
+  "span": {
+   "surah": 68,
+   "ayah": 48,
+   "token_start": 264,
+   "token_count": 11,
+   "scalars": 87
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v49",
+  "kind": "text",
+  "title": "The wording of 68:49",
+  "source": "Quran 68:49",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:49",
+  "span": {
+   "surah": 68,
+   "ayah": 49,
+   "token_start": 275,
+   "token_count": 10,
+   "scalars": 90
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v50",
+  "kind": "text",
+  "title": "The wording of 68:50",
+  "source": "Quran 68:50",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:50",
+  "span": {
+   "surah": 68,
+   "ayah": 50,
+   "token_start": 285,
+   "token_count": 5,
+   "scalars": 54
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v51",
+  "kind": "text",
+  "title": "The wording of 68:51",
+  "source": "Quran 68:51",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:51",
+  "span": {
+   "surah": 68,
+   "ayah": 51,
+   "token_start": 290,
+   "token_count": 12,
+   "scalars": 127
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S068.v52",
+  "kind": "text",
+  "title": "The wording of 68:52",
+  "source": "Quran 68:52",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:52",
+  "span": {
+   "surah": 68,
+   "ayah": 52,
+   "token_start": 302,
+   "token_count": 5,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

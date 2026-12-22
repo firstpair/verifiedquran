@@ -1,0 +1,308 @@
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S071-a2 : List {0} String
+Quran-S071-a2 =
+  [ "قَالَ", "يَـٰقَوْمِ", "إِنِّى", "لَكُمْ", "نَذِيرٌ", "مُّبِينٌ" ]
+
+abbrev pub Quran-S071-a10 : List {0} String
+Quran-S071-a10 =
+  [ "فَقُلْتُ", "ٱسْتَغْفِرُوا۟", "رَبَّكُمْ", "إِنَّهُۥ", "كَانَ", "غَفَّارًا" ]
+
+abbrev pub Quran-S071-a1 : List {0} String
+Quran-S071-a1 =
+  [ "إِنَّآ", "أَرْسَلْنَا", "نُوحًا", "إِلَىٰ", "قَوْمِهِۦٓ", "أَنْ", "أَنذِرْ", "قَوْمَكَ",
+       "مِن", "قَبْلِ", "أَن", "يَأْتِيَهُمْ", "عَذَابٌ", "أَلِيمٌ" ]
+
+abbrev pub Quran-S071-a3 : List {0} String
+Quran-S071-a3 =
+  [ "أَنِ", "ٱعْبُدُوا۟", "ٱللَّهَ", "وَٱتَّقُوهُ", "وَأَطِيعُونِ" ]
+
+abbrev pub Quran-S071-a4 : List {0} String
+Quran-S071-a4 =
+  [ "يَغْفِرْ", "لَكُم", "مِّن", "ذُنُوبِكُمْ", "وَيُؤَخِّرْكُمْ", "إِلَىٰٓ", "أَجَلٍ",
+       "مُّسَمًّى", "ۚ", "إِنَّ", "أَجَلَ", "ٱللَّهِ", "إِذَا", "جَآءَ", "لَا", "يُؤَخَّرُ",
+       "ۖ", "لَوْ", "كُنتُمْ", "تَعْلَمُونَ" ]
+
+abbrev pub Quran-S071-a5 : List {0} String
+Quran-S071-a5 =
+  [ "قَالَ", "رَبِّ", "إِنِّى", "دَعَوْتُ", "قَوْمِى", "لَيْلًا", "وَنَهَارًا" ]
+
+abbrev pub Quran-S071-a6 : List {0} String
+Quran-S071-a6 =
+  [ "فَلَمْ", "يَزِدْهُمْ", "دُعَآءِىٓ", "إِلَّا", "فِرَارًا" ]
+
+abbrev pub Quran-S071-a7 : List {0} String
+Quran-S071-a7 =
+  [ "وَإِنِّى", "كُلَّمَا", "دَعَوْتُهُمْ", "لِتَغْفِرَ", "لَهُمْ", "جَعَلُوٓا۟",
+       "أَصَـٰبِعَهُمْ", "فِىٓ", "ءَاذَانِهِمْ", "وَٱسْتَغْشَوْا۟", "ثِيَابَهُمْ",
+       "وَأَصَرُّوا۟", "وَٱسْتَكْبَرُوا۟", "ٱسْتِكْبَارًا" ]
+
+abbrev pub Quran-S071-a8 : List {0} String
+Quran-S071-a8 =
+  [ "ثُمَّ", "إِنِّى", "دَعَوْتُهُمْ", "جِهَارًا" ]
+
+abbrev pub Quran-S071-a9 : List {0} String
+Quran-S071-a9 =
+  [ "ثُمَّ", "إِنِّىٓ", "أَعْلَنتُ", "لَهُمْ", "وَأَسْرَرْتُ", "لَهُمْ", "إِسْرَارًا" ]
+
+abbrev pub Quran-S071-a11 : List {0} String
+Quran-S071-a11 =
+  [ "يُرْسِلِ", "ٱلسَّمَآءَ", "عَلَيْكُم", "مِّدْرَارًا" ]
+
+abbrev pub Quran-S071-a12 : List {0} String
+Quran-S071-a12 =
+  [ "وَيُمْدِدْكُم", "بِأَمْوَٰلٍ", "وَبَنِينَ", "وَيَجْعَل", "لَّكُمْ", "جَنَّـٰتٍ", "وَيَجْعَل",
+       "لَّكُمْ", "أَنْهَـٰرًا" ]
+
+abbrev pub Quran-S071-a13 : List {0} String
+Quran-S071-a13 =
+  [ "مَّا", "لَكُمْ", "لَا", "تَرْجُونَ", "لِلَّهِ", "وَقَارًا" ]
+
+abbrev pub Quran-S071-a14 : List {0} String
+Quran-S071-a14 =
+  [ "وَقَدْ", "خَلَقَكُمْ", "أَطْوَارًا" ]
+
+abbrev pub Quran-S071-a15 : List {0} String
+Quran-S071-a15 =
+  [ "أَلَمْ", "تَرَوْا۟", "كَيْفَ", "خَلَقَ", "ٱللَّهُ", "سَبْعَ", "سَمَـٰوَٰتٍ", "طِبَاقًا" ]
+
+abbrev pub Quran-S071-a16 : List {0} String
+Quran-S071-a16 =
+  [ "وَجَعَلَ", "ٱلْقَمَرَ", "فِيهِنَّ", "نُورًا", "وَجَعَلَ", "ٱلشَّمْسَ", "سِرَاجًا" ]
+
+abbrev pub Quran-S071-a17 : List {0} String
+Quran-S071-a17 =
+  [ "وَٱللَّهُ", "أَنۢبَتَكُم", "مِّنَ", "ٱلْأَرْضِ", "نَبَاتًا" ]
+
+abbrev pub Quran-S071-a18 : List {0} String
+Quran-S071-a18 =
+  [ "ثُمَّ", "يُعِيدُكُمْ", "فِيهَا", "وَيُخْرِجُكُمْ", "إِخْرَاجًا" ]
+
+abbrev pub Quran-S071-a19 : List {0} String
+Quran-S071-a19 =
+  [ "وَٱللَّهُ", "جَعَلَ", "لَكُمُ", "ٱلْأَرْضَ", "بِسَاطًا" ]
+
+abbrev pub Quran-S071-a20 : List {0} String
+Quran-S071-a20 =
+  [ "لِّتَسْلُكُوا۟", "مِنْهَا", "سُبُلًا", "فِجَاجًا" ]
+
+abbrev pub Quran-S071-a21 : List {0} String
+Quran-S071-a21 =
+  [ "قَالَ", "نُوحٌ", "رَّبِّ", "إِنَّهُمْ", "عَصَوْنِى", "وَٱتَّبَعُوا۟", "مَن", "لَّمْ",
+       "يَزِدْهُ", "مَالُهُۥ", "وَوَلَدُهُۥٓ", "إِلَّا", "خَسَارًا" ]
+
+abbrev pub Quran-S071-a22 : List {0} String
+Quran-S071-a22 =
+  [ "وَمَكَرُوا۟", "مَكْرًا", "كُبَّارًا" ]
+
+abbrev pub Quran-S071-a23 : List {0} String
+Quran-S071-a23 =
+  [ "وَقَالُوا۟", "لَا", "تَذَرُنَّ", "ءَالِهَتَكُمْ", "وَلَا", "تَذَرُنَّ", "وَدًّا", "وَلَا",
+       "سُوَاعًا", "وَلَا", "يَغُوثَ", "وَيَعُوقَ", "وَنَسْرًا" ]
+
+abbrev pub Quran-S071-a24 : List {0} String
+Quran-S071-a24 =
+  [ "وَقَدْ", "أَضَلُّوا۟", "كَثِيرًا", "ۖ", "وَلَا", "تَزِدِ", "ٱلظَّـٰلِمِينَ", "إِلَّا",
+       "ضَلَـٰلًا" ]
+
+abbrev pub Quran-S071-a25 : List {0} String
+Quran-S071-a25 =
+  [ "مِّمَّا", "خَطِيٓـَٔـٰتِهِمْ", "أُغْرِقُوا۟", "فَأُدْخِلُوا۟", "نَارًا", "فَلَمْ",
+       "يَجِدُوا۟", "لَهُم", "مِّن", "دُونِ", "ٱللَّهِ", "أَنصَارًا" ]
+
+abbrev pub Quran-S071-a26 : List {0} String
+Quran-S071-a26 =
+  [ "وَقَالَ", "نُوحٌ", "رَّبِّ", "لَا", "تَذَرْ", "عَلَى", "ٱلْأَرْضِ", "مِنَ", "ٱلْكَـٰفِرِينَ",
+       "دَيَّارًا" ]
+
+abbrev pub Quran-S071-a27 : List {0} String
+Quran-S071-a27 =
+  [ "إِنَّكَ", "إِن", "تَذَرْهُمْ", "يُضِلُّوا۟", "عِبَادَكَ", "وَلَا", "يَلِدُوٓا۟", "إِلَّا",
+       "فَاجِرًا", "كَفَّارًا" ]
+
+abbrev pub Quran-S071-a28 : List {0} String
+Quran-S071-a28 =
+  [ "رَّبِّ", "ٱغْفِرْ", "لِى", "وَلِوَٰلِدَىَّ", "وَلِمَن", "دَخَلَ", "بَيْتِىَ", "مُؤْمِنًا",
+       "وَلِلْمُؤْمِنِينَ", "وَٱلْمُؤْمِنَـٰتِ", "وَلَا", "تَزِدِ", "ٱلظَّـٰلِمِينَ", "إِلَّا",
+       "تَبَارًۢا" ]
+
+abbrev pub ayahs : List {0} (List {0} String)
+ayahs = List-cons-con Quran-S071-a1 (List-cons-con Quran-S071-a2 (List-cons-con Quran-S071-a3 (List-cons-con Quran-S071-a4
+  (List-cons-con Quran-S071-a5 (List-cons-con Quran-S071-a6 (List-cons-con Quran-S071-a7 (List-cons-con Quran-S071-a8
+  (List-cons-con Quran-S071-a9 (List-cons-con Quran-S071-a10 (List-cons-con Quran-S071-a11 (List-cons-con Quran-S071-a12
+  (List-cons-con Quran-S071-a13 (List-cons-con Quran-S071-a14 (List-cons-con Quran-S071-a15 (List-cons-con Quran-S071-a16
+  (List-cons-con Quran-S071-a17 (List-cons-con Quran-S071-a18 (List-cons-con Quran-S071-a19 (List-cons-con Quran-S071-a20
+  (List-cons-con Quran-S071-a21 (List-cons-con Quran-S071-a22 (List-cons-con Quran-S071-a23 (List-cons-con Quran-S071-a24
+  (List-cons-con Quran-S071-a25 (List-cons-con Quran-S071-a26 (List-cons-con Quran-S071-a27 (List-cons-con Quran-S071-a28
+  List-nil-con)))))))))))))))))))))))))))
+
+pub Quran-S071-v7 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 6) (Option-some-con [ "وَإِنِّى", "كُلَّمَا", "دَعَوْتُهُمْ", "لِتَغْفِرَ", "لَهُمْ", "جَعَلُوٓا۟",
+       "أَصَـٰبِعَهُمْ", "فِىٓ", "ءَاذَانِهِمْ", "وَٱسْتَغْشَوْا۟", "ثِيَابَهُمْ",
+       "وَأَصَرُّوا۟", "وَٱسْتَكْبَرُوا۟", "ٱسْتِكْبَارًا" ])
+Quran-S071-v7 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 6}
+
+pub Quran-S071-v19 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 18) (Option-some-con [ "وَٱللَّهُ", "جَعَلَ", "لَكُمُ", "ٱلْأَرْضَ", "بِسَاطًا" ])
+Quran-S071-v19 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 18}
+
+pub Quran-S071-v3 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 2) (Option-some-con [ "أَنِ", "ٱعْبُدُوا۟", "ٱللَّهَ", "وَٱتَّقُوهُ", "وَأَطِيعُونِ" ])
+Quran-S071-v3 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 2}
+
+pub Quran-S071-v5 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 4) (Option-some-con [ "قَالَ", "رَبِّ", "إِنِّى", "دَعَوْتُ", "قَوْمِى", "لَيْلًا", "وَنَهَارًا" ])
+Quran-S071-v5 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 4}
+
+pub Quran-S071-v6 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 5) (Option-some-con [ "فَلَمْ", "يَزِدْهُمْ", "دُعَآءِىٓ", "إِلَّا", "فِرَارًا" ])
+Quran-S071-v6 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 5}
+
+pub Quran-S071-v17 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 16) (Option-some-con [ "وَٱللَّهُ", "أَنۢبَتَكُم", "مِّنَ", "ٱلْأَرْضِ", "نَبَاتًا" ])
+Quran-S071-v17 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 16}
+
+pub Quran-S071-v21 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 20) (Option-some-con [ "قَالَ", "نُوحٌ", "رَّبِّ", "إِنَّهُمْ", "عَصَوْنِى", "وَٱتَّبَعُوا۟", "مَن", "لَّمْ",
+       "يَزِدْهُ", "مَالُهُۥ", "وَوَلَدُهُۥٓ", "إِلَّا", "خَسَارًا" ])
+Quran-S071-v21 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 20}
+
+pub Quran-S071-v15 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 14) (Option-some-con [ "أَلَمْ", "تَرَوْا۟", "كَيْفَ", "خَلَقَ", "ٱللَّهُ", "سَبْعَ", "سَمَـٰوَٰتٍ", "طِبَاقًا" ])
+Quran-S071-v15 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 14}
+
+pub Quran-S071-v27 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 26) (Option-some-con [ "إِنَّكَ", "إِن", "تَذَرْهُمْ", "يُضِلُّوا۟", "عِبَادَكَ", "وَلَا", "يَلِدُوٓا۟", "إِلَّا",
+       "فَاجِرًا", "كَفَّارًا" ])
+Quran-S071-v27 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 26}
+
+pub Quran-S071-v26 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 25) (Option-some-con [ "وَقَالَ", "نُوحٌ", "رَّبِّ", "لَا", "تَذَرْ", "عَلَى", "ٱلْأَرْضِ", "مِنَ", "ٱلْكَـٰفِرِينَ",
+       "دَيَّارًا" ])
+Quran-S071-v26 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 25}
+
+pub Quran-S071-v9 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 8) (Option-some-con [ "ثُمَّ", "إِنِّىٓ", "أَعْلَنتُ", "لَهُمْ", "وَأَسْرَرْتُ", "لَهُمْ", "إِسْرَارًا" ])
+Quran-S071-v9 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 8}
+
+pub Quran-S071-v11 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 10) (Option-some-con [ "يُرْسِلِ", "ٱلسَّمَآءَ", "عَلَيْكُم", "مِّدْرَارًا" ])
+Quran-S071-v11 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 10}
+
+pub Quran-S071-v16 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 15) (Option-some-con [ "وَجَعَلَ", "ٱلْقَمَرَ", "فِيهِنَّ", "نُورًا", "وَجَعَلَ", "ٱلشَّمْسَ", "سِرَاجًا" ])
+Quran-S071-v16 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 15}
+
+pub Quran-S071-v20 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 19) (Option-some-con [ "لِّتَسْلُكُوا۟", "مِنْهَا", "سُبُلًا", "فِجَاجًا" ])
+Quran-S071-v20 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 19}
+
+pub Quran-S071-v23 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 22) (Option-some-con [ "وَقَالُوا۟", "لَا", "تَذَرُنَّ", "ءَالِهَتَكُمْ", "وَلَا", "تَذَرُنَّ", "وَدًّا", "وَلَا",
+       "سُوَاعًا", "وَلَا", "يَغُوثَ", "وَيَعُوقَ", "وَنَسْرًا" ])
+Quran-S071-v23 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 22}
+
+pub Quran-S071-v10 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 9) (Option-some-con [ "فَقُلْتُ", "ٱسْتَغْفِرُوا۟", "رَبَّكُمْ", "إِنَّهُۥ", "كَانَ", "غَفَّارًا" ])
+Quran-S071-v10 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 9}
+
+pub Quran-S071-v25 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 24) (Option-some-con [ "مِّمَّا", "خَطِيٓـَٔـٰتِهِمْ", "أُغْرِقُوا۟", "فَأُدْخِلُوا۟", "نَارًا", "فَلَمْ",
+       "يَجِدُوا۟", "لَهُم", "مِّن", "دُونِ", "ٱللَّهِ", "أَنصَارًا" ])
+Quran-S071-v25 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 24}
+
+pub Quran-S071-v12 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 11) (Option-some-con [ "وَيُمْدِدْكُم", "بِأَمْوَٰلٍ", "وَبَنِينَ", "وَيَجْعَل", "لَّكُمْ", "جَنَّـٰتٍ", "وَيَجْعَل",
+       "لَّكُمْ", "أَنْهَـٰرًا" ])
+Quran-S071-v12 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 11}
+
+pub Quran-S071-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} ayahs) 28
+Quran-S071-count = rfl {0} {α = ℕ} {a = List-length {0} {α = List {0} String} ayahs}
+
+pub Quran-S071-v28 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 27) (Option-some-con [ "رَّبِّ", "ٱغْفِرْ", "لِى", "وَلِوَٰلِدَىَّ", "وَلِمَن", "دَخَلَ", "بَيْتِىَ", "مُؤْمِنًا",
+       "وَلِلْمُؤْمِنِينَ", "وَٱلْمُؤْمِنَـٰتِ", "وَلَا", "تَزِدِ", "ٱلظَّـٰلِمِينَ", "إِلَّا",
+       "تَبَارًۢا" ])
+Quran-S071-v28 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 27}
+
+pub Quran-S071-v1 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con [ "إِنَّآ", "أَرْسَلْنَا", "نُوحًا", "إِلَىٰ", "قَوْمِهِۦٓ", "أَنْ", "أَنذِرْ", "قَوْمَكَ",
+       "مِن", "قَبْلِ", "أَن", "يَأْتِيَهُمْ", "عَذَابٌ", "أَلِيمٌ" ])
+Quran-S071-v1 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 0}
+
+pub Quran-S071-v14 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 13) (Option-some-con [ "وَقَدْ", "خَلَقَكُمْ", "أَطْوَارًا" ])
+Quran-S071-v14 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 13}
+
+pub Quran-S071-v8 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 7) (Option-some-con [ "ثُمَّ", "إِنِّى", "دَعَوْتُهُمْ", "جِهَارًا" ])
+Quran-S071-v8 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 7}
+
+pub Quran-S071-v22 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 21) (Option-some-con [ "وَمَكَرُوا۟", "مَكْرًا", "كُبَّارًا" ])
+Quran-S071-v22 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 21}
+
+pub Quran-S071-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ "قَالَ", "يَـٰقَوْمِ", "إِنِّى", "لَكُمْ", "نَذِيرٌ", "مُّبِينٌ" ])
+Quran-S071-v2 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 1}
+
+pub Quran-S071-v24 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 23) (Option-some-con [ "وَقَدْ", "أَضَلُّوا۟", "كَثِيرًا", "ۖ", "وَلَا", "تَزِدِ", "ٱلظَّـٰلِمِينَ", "إِلَّا",
+       "ضَلَـٰلًا" ])
+Quran-S071-v24 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 23}
+
+pub Quran-S071-v4 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 3) (Option-some-con [ "يَغْفِرْ", "لَكُم", "مِّن", "ذُنُوبِكُمْ", "وَيُؤَخِّرْكُمْ", "إِلَىٰٓ", "أَجَلٍ",
+       "مُّسَمًّى", "ۚ", "إِنَّ", "أَجَلَ", "ٱللَّهِ", "إِذَا", "جَآءَ", "لَا", "يُؤَخَّرُ",
+       "ۖ", "لَوْ", "كُنتُمْ", "تَعْلَمُونَ" ])
+Quran-S071-v4 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 3}
+
+pub Quran-S071-v13 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 12) (Option-some-con [ "مَّا", "لَكُمْ", "لَا", "تَرْجُونَ", "لِلَّهِ", "وَقَارًا" ])
+Quran-S071-v13 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 12}
+
+pub Quran-S071-v18 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 17) (Option-some-con [ "ثُمَّ", "يُعِيدُكُمْ", "فِيهَا", "وَيُخْرِجُكُمْ", "إِخْرَاجًا" ])
+Quran-S071-v18 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 17}

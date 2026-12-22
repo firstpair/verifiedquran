@@ -1,0 +1,454 @@
+[
+ {
+  "theorem": "Quran.S088.count",
+  "kind": "text",
+  "title": "Surah 88 has 26 numbered verses",
+  "source": "Quran 88:1-26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v1",
+  "kind": "text",
+  "title": "The wording of 88:1",
+  "source": "Quran 88:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:1",
+  "span": {
+   "surah": 88,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v2",
+  "kind": "text",
+  "title": "The wording of 88:2",
+  "source": "Quran 88:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:2",
+  "span": {
+   "surah": 88,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 3,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v3",
+  "kind": "text",
+  "title": "The wording of 88:3",
+  "source": "Quran 88:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:3",
+  "span": {
+   "surah": 88,
+   "ayah": 3,
+   "token_start": 7,
+   "token_count": 2,
+   "scalars": 20
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v4",
+  "kind": "text",
+  "title": "The wording of 88:4",
+  "source": "Quran 88:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:4",
+  "span": {
+   "surah": 88,
+   "ayah": 4,
+   "token_start": 9,
+   "token_count": 3,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v5",
+  "kind": "text",
+  "title": "The wording of 88:5",
+  "source": "Quran 88:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:5",
+  "span": {
+   "surah": 88,
+   "ayah": 5,
+   "token_start": 12,
+   "token_count": 4,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v6",
+  "kind": "text",
+  "title": "The wording of 88:6",
+  "source": "Quran 88:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:6",
+  "span": {
+   "surah": 88,
+   "ayah": 6,
+   "token_start": 16,
+   "token_count": 6,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v7",
+  "kind": "text",
+  "title": "The wording of 88:7",
+  "source": "Quran 88:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:7",
+  "span": {
+   "surah": 88,
+   "ayah": 7,
+   "token_start": 22,
+   "token_count": 6,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v8",
+  "kind": "text",
+  "title": "The wording of 88:8",
+  "source": "Quran 88:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:8",
+  "span": {
+   "surah": 88,
+   "ayah": 8,
+   "token_start": 28,
+   "token_count": 3,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v9",
+  "kind": "text",
+  "title": "The wording of 88:9",
+  "source": "Quran 88:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:9",
+  "span": {
+   "surah": 88,
+   "ayah": 9,
+   "token_start": 31,
+   "token_count": 2,
+   "scalars": 22
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v10",
+  "kind": "text",
+  "title": "The wording of 88:10",
+  "source": "Quran 88:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:10",
+  "span": {
+   "surah": 88,
+   "ayah": 10,
+   "token_start": 33,
+   "token_count": 3,
+   "scalars": 21
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v11",
+  "kind": "text",
+  "title": "The wording of 88:11",
+  "source": "Quran 88:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:11",
+  "span": {
+   "surah": 88,
+   "ayah": 11,
+   "token_start": 36,
+   "token_count": 4,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v12",
+  "kind": "text",
+  "title": "The wording of 88:12",
+  "source": "Quran 88:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:12",
+  "span": {
+   "surah": 88,
+   "ayah": 12,
+   "token_start": 40,
+   "token_count": 3,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v13",
+  "kind": "text",
+  "title": "The wording of 88:13",
+  "source": "Quran 88:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:13",
+  "span": {
+   "surah": 88,
+   "ayah": 13,
+   "token_start": 43,
+   "token_count": 3,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v14",
+  "kind": "text",
+  "title": "The wording of 88:14",
+  "source": "Quran 88:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:14",
+  "span": {
+   "surah": 88,
+   "ayah": 14,
+   "token_start": 46,
+   "token_count": 2,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v15",
+  "kind": "text",
+  "title": "The wording of 88:15",
+  "source": "Quran 88:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:15",
+  "span": {
+   "surah": 88,
+   "ayah": 15,
+   "token_start": 48,
+   "token_count": 2,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v16",
+  "kind": "text",
+  "title": "The wording of 88:16",
+  "source": "Quran 88:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:16",
+  "span": {
+   "surah": 88,
+   "ayah": 16,
+   "token_start": 50,
+   "token_count": 2,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v17",
+  "kind": "text",
+  "title": "The wording of 88:17",
+  "source": "Quran 88:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:17",
+  "span": {
+   "surah": 88,
+   "ayah": 17,
+   "token_start": 52,
+   "token_count": 6,
+   "scalars": 50
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v18",
+  "kind": "text",
+  "title": "The wording of 88:18",
+  "source": "Quran 88:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:18",
+  "span": {
+   "surah": 88,
+   "ayah": 18,
+   "token_start": 58,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v19",
+  "kind": "text",
+  "title": "The wording of 88:19",
+  "source": "Quran 88:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:19",
+  "span": {
+   "surah": 88,
+   "ayah": 19,
+   "token_start": 62,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v20",
+  "kind": "text",
+  "title": "The wording of 88:20",
+  "source": "Quran 88:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:20",
+  "span": {
+   "surah": 88,
+   "ayah": 20,
+   "token_start": 66,
+   "token_count": 4,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v21",
+  "kind": "text",
+  "title": "The wording of 88:21",
+  "source": "Quran 88:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:21",
+  "span": {
+   "surah": 88,
+   "ayah": 21,
+   "token_start": 70,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v22",
+  "kind": "text",
+  "title": "The wording of 88:22",
+  "source": "Quran 88:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:22",
+  "span": {
+   "surah": 88,
+   "ayah": 22,
+   "token_start": 74,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v23",
+  "kind": "text",
+  "title": "The wording of 88:23",
+  "source": "Quran 88:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:23",
+  "span": {
+   "surah": 88,
+   "ayah": 23,
+   "token_start": 77,
+   "token_count": 4,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v24",
+  "kind": "text",
+  "title": "The wording of 88:24",
+  "source": "Quran 88:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:24",
+  "span": {
+   "surah": 88,
+   "ayah": 24,
+   "token_start": 81,
+   "token_count": 4,
+   "scalars": 44
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v25",
+  "kind": "text",
+  "title": "The wording of 88:25",
+  "source": "Quran 88:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:25",
+  "span": {
+   "surah": 88,
+   "ayah": 25,
+   "token_start": 85,
+   "token_count": 3,
+   "scalars": 28
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S088.v26",
+  "kind": "text",
+  "title": "The wording of 88:26",
+  "source": "Quran 88:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#88:26",
+  "span": {
+   "surah": 88,
+   "ayah": 26,
+   "token_start": 88,
+   "token_count": 4,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

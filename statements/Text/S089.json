@@ -1,0 +1,522 @@
+[
+ {
+  "theorem": "Quran.S089.count",
+  "kind": "text",
+  "title": "Surah 89 has 30 numbered verses",
+  "source": "Quran 89:1-30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v1",
+  "kind": "text",
+  "title": "The wording of 89:1",
+  "source": "Quran 89:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:1",
+  "span": {
+   "surah": 89,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": 11
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v2",
+  "kind": "text",
+  "title": "The wording of 89:2",
+  "source": "Quran 89:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:2",
+  "span": {
+   "surah": 89,
+   "ayah": 2,
+   "token_start": 1,
+   "token_count": 2,
+   "scalars": 16
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v3",
+  "kind": "text",
+  "title": "The wording of 89:3",
+  "source": "Quran 89:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:3",
+  "span": {
+   "surah": 89,
+   "ayah": 3,
+   "token_start": 3,
+   "token_count": 2,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v4",
+  "kind": "text",
+  "title": "The wording of 89:4",
+  "source": "Quran 89:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:4",
+  "span": {
+   "surah": 89,
+   "ayah": 4,
+   "token_start": 5,
+   "token_count": 3,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v5",
+  "kind": "text",
+  "title": "The wording of 89:5",
+  "source": "Quran 89:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:5",
+  "span": {
+   "surah": 89,
+   "ayah": 5,
+   "token_start": 8,
+   "token_count": 6,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v6",
+  "kind": "text",
+  "title": "The wording of 89:6",
+  "source": "Quran 89:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:6",
+  "span": {
+   "surah": 89,
+   "ayah": 6,
+   "token_start": 14,
+   "token_count": 6,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v7",
+  "kind": "text",
+  "title": "The wording of 89:7",
+  "source": "Quran 89:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:7",
+  "span": {
+   "surah": 89,
+   "ayah": 7,
+   "token_start": 20,
+   "token_count": 3,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v8",
+  "kind": "text",
+  "title": "The wording of 89:8",
+  "source": "Quran 89:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:8",
+  "span": {
+   "surah": 89,
+   "ayah": 8,
+   "token_start": 23,
+   "token_count": 6,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v9",
+  "kind": "text",
+  "title": "The wording of 89:9",
+  "source": "Quran 89:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:9",
+  "span": {
+   "surah": 89,
+   "ayah": 9,
+   "token_start": 29,
+   "token_count": 5,
+   "scalars": 49
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v10",
+  "kind": "text",
+  "title": "The wording of 89:10",
+  "source": "Quran 89:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:10",
+  "span": {
+   "surah": 89,
+   "ayah": 10,
+   "token_start": 34,
+   "token_count": 3,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v11",
+  "kind": "text",
+  "title": "The wording of 89:11",
+  "source": "Quran 89:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:11",
+  "span": {
+   "surah": 89,
+   "ayah": 11,
+   "token_start": 37,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v12",
+  "kind": "text",
+  "title": "The wording of 89:12",
+  "source": "Quran 89:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:12",
+  "span": {
+   "surah": 89,
+   "ayah": 12,
+   "token_start": 41,
+   "token_count": 3,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v13",
+  "kind": "text",
+  "title": "The wording of 89:13",
+  "source": "Quran 89:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:13",
+  "span": {
+   "surah": 89,
+   "ayah": 13,
+   "token_start": 44,
+   "token_count": 5,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v14",
+  "kind": "text",
+  "title": "The wording of 89:14",
+  "source": "Quran 89:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:14",
+  "span": {
+   "surah": 89,
+   "ayah": 14,
+   "token_start": 49,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v15",
+  "kind": "text",
+  "title": "The wording of 89:15",
+  "source": "Quran 89:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:15",
+  "span": {
+   "surah": 89,
+   "ayah": 15,
+   "token_start": 52,
+   "token_count": 11,
+   "scalars": 108
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v16",
+  "kind": "text",
+  "title": "The wording of 89:16",
+  "source": "Quran 89:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:16",
+  "span": {
+   "surah": 89,
+   "ayah": 16,
+   "token_start": 63,
+   "token_count": 10,
+   "scalars": 88
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v17",
+  "kind": "text",
+  "title": "The wording of 89:17",
+  "source": "Quran 89:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:17",
+  "span": {
+   "surah": 89,
+   "ayah": 17,
+   "token_start": 73,
+   "token_count": 6,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v18",
+  "kind": "text",
+  "title": "The wording of 89:18",
+  "source": "Quran 89:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:18",
+  "span": {
+   "surah": 89,
+   "ayah": 18,
+   "token_start": 79,
+   "token_count": 5,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v19",
+  "kind": "text",
+  "title": "The wording of 89:19",
+  "source": "Quran 89:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:19",
+  "span": {
+   "surah": 89,
+   "ayah": 19,
+   "token_start": 84,
+   "token_count": 4,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v20",
+  "kind": "text",
+  "title": "The wording of 89:20",
+  "source": "Quran 89:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:20",
+  "span": {
+   "surah": 89,
+   "ayah": 20,
+   "token_start": 88,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v21",
+  "kind": "text",
+  "title": "The wording of 89:21",
+  "source": "Quran 89:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:21",
+  "span": {
+   "surah": 89,
+   "ayah": 21,
+   "token_start": 92,
+   "token_count": 6,
+   "scalars": 45
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v22",
+  "kind": "text",
+  "title": "The wording of 89:22",
+  "source": "Quran 89:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:22",
+  "span": {
+   "surah": 89,
+   "ayah": 22,
+   "token_start": 98,
+   "token_count": 5,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v23",
+  "kind": "text",
+  "title": "The wording of 89:23",
+  "source": "Quran 89:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:23",
+  "span": {
+   "surah": 89,
+   "ayah": 23,
+   "token_start": 103,
+   "token_count": 10,
+   "scalars": 99
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v24",
+  "kind": "text",
+  "title": "The wording of 89:24",
+  "source": "Quran 89:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:24",
+  "span": {
+   "surah": 89,
+   "ayah": 24,
+   "token_start": 113,
+   "token_count": 4,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v25",
+  "kind": "text",
+  "title": "The wording of 89:25",
+  "source": "Quran 89:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:25",
+  "span": {
+   "surah": 89,
+   "ayah": 25,
+   "token_start": 117,
+   "token_count": 5,
+   "scalars": 46
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v26",
+  "kind": "text",
+  "title": "The wording of 89:26",
+  "source": "Quran 89:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:26",
+  "span": {
+   "surah": 89,
+   "ayah": 26,
+   "token_start": 122,
+   "token_count": 4,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v27",
+  "kind": "text",
+  "title": "The wording of 89:27",
+  "source": "Quran 89:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:27",
+  "span": {
+   "surah": 89,
+   "ayah": 27,
+   "token_start": 126,
+   "token_count": 3,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v28",
+  "kind": "text",
+  "title": "The wording of 89:28",
+  "source": "Quran 89:28",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:28",
+  "span": {
+   "surah": 89,
+   "ayah": 28,
+   "token_start": 129,
+   "token_count": 5,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v29",
+  "kind": "text",
+  "title": "The wording of 89:29",
+  "source": "Quran 89:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:29",
+  "span": {
+   "surah": 89,
+   "ayah": 29,
+   "token_start": 134,
+   "token_count": 3,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S089.v30",
+  "kind": "text",
+  "title": "The wording of 89:30",
+  "source": "Quran 89:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:30",
+  "span": {
+   "surah": 89,
+   "ayah": 30,
+   "token_start": 137,
+   "token_count": 2,
+   "scalars": 19
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

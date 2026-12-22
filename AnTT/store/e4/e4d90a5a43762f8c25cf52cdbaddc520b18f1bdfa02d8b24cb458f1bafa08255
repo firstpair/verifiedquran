@@ -1,0 +1,12 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Init.Prelude use List, Option, Option-some-con, String
+
+abbrev pub Quran-S002-a1 : List {0} String
+Quran-S002-a1 = [ "\u{627}\u{644}\u{653}\u{645}\u{653}" ]
+
+abbrev pub Quran-S002-invocation : Option {0} (List {0} String)
+Quran-S002-invocation =
+  Option-some-con [ "\u{628}\u{650}\u{633}\u{652}\u{645}\u{650}",
+       "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}",
+       "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{650}",
+       "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{650}\u{64a}\u{645}\u{650}" ]

@@ -1,0 +1,216 @@
+[
+ {
+  "theorem": "Quran.S066.count",
+  "kind": "text",
+  "title": "Surah 66 has 12 numbered verses",
+  "source": "Quran 66:1-12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v1",
+  "kind": "text",
+  "title": "The wording of 66:1",
+  "source": "Quran 66:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:1",
+  "span": {
+   "surah": 66,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 16,
+   "scalars": 128
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v2",
+  "kind": "text",
+  "title": "The wording of 66:2",
+  "source": "Quran 66:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:2",
+  "span": {
+   "surah": 66,
+   "ayah": 2,
+   "token_start": 16,
+   "token_count": 13,
+   "scalars": 107
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v3",
+  "kind": "text",
+  "title": "The wording of 66:3",
+  "source": "Quran 66:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:3",
+  "span": {
+   "surah": 66,
+   "ayah": 3,
+   "token_start": 29,
+   "token_count": 31,
+   "scalars": 259
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v4",
+  "kind": "text",
+  "title": "The wording of 66:4",
+  "source": "Quran 66:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:4",
+  "span": {
+   "surah": 66,
+   "ayah": 4,
+   "token_start": 60,
+   "token_count": 23,
+   "scalars": 197
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v5",
+  "kind": "text",
+  "title": "The wording of 66:5",
+  "source": "Quran 66:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:5",
+  "span": {
+   "surah": 66,
+   "ayah": 5,
+   "token_start": 83,
+   "token_count": 17,
+   "scalars": 184
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v6",
+  "kind": "text",
+  "title": "The wording of 66:6",
+  "source": "Quran 66:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:6",
+  "span": {
+   "surah": 66,
+   "ayah": 6,
+   "token_start": 100,
+   "token_count": 22,
+   "scalars": 218
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v7",
+  "kind": "text",
+  "title": "The wording of 66:7",
+  "source": "Quran 66:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:7",
+  "span": {
+   "surah": 66,
+   "ayah": 7,
+   "token_start": 122,
+   "token_count": 12,
+   "scalars": 107
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v8",
+  "kind": "text",
+  "title": "The wording of 66:8",
+  "source": "Quran 66:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:8",
+  "span": {
+   "surah": 66,
+   "ayah": 8,
+   "token_start": 134,
+   "token_count": 47,
+   "scalars": 421
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v9",
+  "kind": "text",
+  "title": "The wording of 66:9",
+  "source": "Quran 66:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:9",
+  "span": {
+   "surah": 66,
+   "ayah": 9,
+   "token_start": 181,
+   "token_count": 13,
+   "scalars": 134
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v10",
+  "kind": "text",
+  "title": "The wording of 66:10",
+  "source": "Quran 66:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:10",
+  "span": {
+   "surah": 66,
+   "ayah": 10,
+   "token_start": 194,
+   "token_count": 28,
+   "scalars": 246
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v11",
+  "kind": "text",
+  "title": "The wording of 66:11",
+  "source": "Quran 66:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:11",
+  "span": {
+   "surah": 66,
+   "ayah": 11,
+   "token_start": 222,
+   "token_count": 24,
+   "scalars": 207
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S066.v12",
+  "kind": "text",
+  "title": "The wording of 66:12",
+  "source": "Quran 66:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:12",
+  "span": {
+   "surah": 66,
+   "ayah": 12,
+   "token_start": 246,
+   "token_count": 17,
+   "scalars": 166
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

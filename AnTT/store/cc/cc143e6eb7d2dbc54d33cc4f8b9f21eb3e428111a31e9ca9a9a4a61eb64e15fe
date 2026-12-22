@@ -1,0 +1,54 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S108-a2 : List {0} String
+Quran-S108-a2 =
+  [ "\u{641}\u{64e}\u{635}\u{64e}\u{644}\u{651}\u{650}",
+       "\u{644}\u{650}\u{631}\u{64e}\u{628}\u{651}\u{650}\u{643}\u{64e}",
+       "\u{648}\u{64e}\u{671}\u{646}\u{652}\u{62d}\u{64e}\u{631}\u{652}" ]
+
+abbrev pub Quran-S108-a1 : List {0} String
+Quran-S108-a1 =
+  [ "\u{625}\u{650}\u{646}\u{651}\u{64e}\u{627}\u{653}",
+       "\u{623}\u{64e}\u{639}\u{652}\u{637}\u{64e}\u{64a}\u{652}\u{646}\u{64e}\u{640}\u{670}\u{643}\u{64e}",
+       "\u{671}\u{644}\u{652}\u{643}\u{64e}\u{648}\u{652}\u{62b}\u{64e}\u{631}\u{64e}" ]
+
+abbrev pub Quran-S108-a3 : List {0} String
+Quran-S108-a3 =
+  [ "\u{625}\u{650}\u{646}\u{651}\u{64e}",
+       "\u{634}\u{64e}\u{627}\u{646}\u{650}\u{626}\u{64e}\u{643}\u{64e}",
+       "\u{647}\u{64f}\u{648}\u{64e}",
+       "\u{671}\u{644}\u{652}\u{623}\u{64e}\u{628}\u{652}\u{62a}\u{64e}\u{631}\u{64f}" ]
+
+abbrev pub ayahs : List {0} (List {0} String)
+ayahs = List-cons-con Quran-S108-a1 (List-cons-con Quran-S108-a2 (List-cons-con Quran-S108-a3 List-nil-con))
+
+pub Quran-S108-v3 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 2) (Option-some-con [ "\u{625}\u{650}\u{646}\u{651}\u{64e}",
+       "\u{634}\u{64e}\u{627}\u{646}\u{650}\u{626}\u{64e}\u{643}\u{64e}",
+       "\u{647}\u{64f}\u{648}\u{64e}",
+       "\u{671}\u{644}\u{652}\u{623}\u{64e}\u{628}\u{652}\u{62a}\u{64e}\u{631}\u{64f}" ])
+Quran-S108-v3 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 2}
+
+pub Quran-S108-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ "\u{641}\u{64e}\u{635}\u{64e}\u{644}\u{651}\u{650}",
+       "\u{644}\u{650}\u{631}\u{64e}\u{628}\u{651}\u{650}\u{643}\u{64e}",
+       "\u{648}\u{64e}\u{671}\u{646}\u{652}\u{62d}\u{64e}\u{631}\u{652}" ])
+Quran-S108-v2 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 1}
+
+pub Quran-S108-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} ayahs) 3
+Quran-S108-count = rfl {0} {α = ℕ} {a = List-length {0} {α = List {0} String} ayahs}
+
+pub Quran-S108-v1 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con [ "\u{625}\u{650}\u{646}\u{651}\u{64e}\u{627}\u{653}",
+       "\u{623}\u{64e}\u{639}\u{652}\u{637}\u{64e}\u{64a}\u{652}\u{646}\u{64e}\u{640}\u{670}\u{643}\u{64e}",
+       "\u{671}\u{644}\u{652}\u{643}\u{64e}\u{648}\u{652}\u{62b}\u{64e}\u{631}\u{64e}" ])
+Quran-S108-v1 = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ ayahs 0}

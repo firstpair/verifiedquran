@@ -1,0 +1,148 @@
+[
+ {
+  "theorem": "Quran.S099.count",
+  "kind": "text",
+  "title": "Surah 99 has 8 numbered verses",
+  "source": "Quran 99:1-8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v1",
+  "kind": "text",
+  "title": "The wording of 99:1",
+  "source": "Quran 99:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:1",
+  "span": {
+   "surah": 99,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v2",
+  "kind": "text",
+  "title": "The wording of 99:2",
+  "source": "Quran 99:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:2",
+  "span": {
+   "surah": 99,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 3,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v3",
+  "kind": "text",
+  "title": "The wording of 99:3",
+  "source": "Quran 99:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:3",
+  "span": {
+   "surah": 99,
+   "ayah": 3,
+   "token_start": 7,
+   "token_count": 4,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v4",
+  "kind": "text",
+  "title": "The wording of 99:4",
+  "source": "Quran 99:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:4",
+  "span": {
+   "surah": 99,
+   "ayah": 4,
+   "token_start": 11,
+   "token_count": 3,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v5",
+  "kind": "text",
+  "title": "The wording of 99:5",
+  "source": "Quran 99:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:5",
+  "span": {
+   "surah": 99,
+   "ayah": 5,
+   "token_start": 14,
+   "token_count": 4,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v6",
+  "kind": "text",
+  "title": "The wording of 99:6",
+  "source": "Quran 99:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:6",
+  "span": {
+   "surah": 99,
+   "ayah": 6,
+   "token_start": 18,
+   "token_count": 6,
+   "scalars": 66
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v7",
+  "kind": "text",
+  "title": "The wording of 99:7",
+  "source": "Quran 99:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:7",
+  "span": {
+   "surah": 99,
+   "ayah": 7,
+   "token_start": 24,
+   "token_count": 6,
+   "scalars": 48
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S099.v8",
+  "kind": "text",
+  "title": "The wording of 99:8",
+  "source": "Quran 99:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#99:8",
+  "span": {
+   "surah": 99,
+   "ayah": 8,
+   "token_start": 30,
+   "token_count": 6,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

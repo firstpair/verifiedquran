@@ -1,0 +1,12 @@
+{
+ "policy": {
+  "kinds": ["person", "group", "place", "divine", "other"],
+  "counting": "A mention is one token span in one verse of one witness. Divine names and titles are kept under the kind divine and are left out of person totals. Unnamed participants and pronoun references get mention records with no entity until a cited reading proposes one. A name match nominates an identity for review and establishes none.",
+  "ids": "The id never changes. A slug may gain a redirect."
+ },
+ "entities": [
+  {"id": "QE000001", "slug": "yusuf", "kind": "person", "arabic": "يوسف", "english": "Yusuf", "translated": ["Joseph"], "russian": "Юсуф", "aliases": ["Yūsuf"], "redirects": [], "status": "named in the witness"},
+  {"id": "QE000002", "slug": "yaqub", "kind": "person", "arabic": "يعقوب", "english": "Yaqub", "translated": ["Jacob"], "russian": "Якуб", "aliases": ["Yaʿqūb"], "redirects": [], "status": "named in the witness"},
+  {"id": "QE000003", "slug": "sulayman", "kind": "person", "arabic": "سليمان", "english": "Sulayman", "translated": ["Solomon"], "russian": "Сулейман", "aliases": ["Sulaymān"], "redirects": [], "status": "named in the witness"}
+ ]
+}

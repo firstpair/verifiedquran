@@ -1,0 +1,63 @@
+[
+ {
+  "theorem": "Quran.S108.count",
+  "kind": "text",
+  "title": "Surah 108 has 3 numbered verses",
+  "source": "Quran 108:1-3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#108:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S108.v1",
+  "kind": "text",
+  "title": "The wording of 108:1",
+  "source": "Quran 108:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#108:1",
+  "span": {
+   "surah": 108,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 3,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S108.v2",
+  "kind": "text",
+  "title": "The wording of 108:2",
+  "source": "Quran 108:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#108:2",
+  "span": {
+   "surah": 108,
+   "ayah": 2,
+   "token_start": 3,
+   "token_count": 3,
+   "scalars": 27
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S108.v3",
+  "kind": "text",
+  "title": "The wording of 108:3",
+  "source": "Quran 108:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#108:3",
+  "span": {
+   "surah": 108,
+   "ayah": 3,
+   "token_start": 6,
+   "token_count": 4,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

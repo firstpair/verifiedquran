@@ -1,0 +1,16 @@
+{
+ "policy": "One reviewed row per link between an entity here and an independent profile on a sibling site. The relation says what is claimed. same-figure: the two traditions speak of one figure under two names. proposed: an identification some readers make. A row links names. It claims no shared wording, no dependence of one text on the other and no agreement about what the figure did.",
+ "sites": {
+  "talmud": {"title": "Talmud.name", "profile": "https://talmud.name/#person/{id}"},
+  "tanakh": {"title": "Tanakh on Bible.yachts", "profile": "https://bible.yachts/tanakh#person/{id}"},
+  "bible": {"title": "Bible.yachts", "profile": "https://bible.yachts/#person/{id}"}
+ },
+ "links": [
+  {"entity": "yusuf", "site": "talmud", "id": "joseph", "relation": "same-figure", "basis": "Yusuf son of Yaqub in surah 12 and Joseph son of Jacob.", "reviewed": "2026-12-21"},
+  {"entity": "yusuf", "site": "tanakh", "id": "joseph", "relation": "same-figure", "basis": "Bible profile: son of Jacob, ruler in Egypt. Other Josephs have other ids.", "reviewed": "2026-12-21"},
+  {"entity": "yaqub", "site": "talmud", "id": "jacob", "relation": "same-figure", "basis": "Yaqub father of Yusuf and Jacob father of Joseph.", "reviewed": "2026-12-21"},
+  {"entity": "yaqub", "site": "tanakh", "id": "israel", "relation": "same-figure", "basis": "The Bible site files the patriarch under Israel. Its id jacob is a different man, the father of Joseph the husband of Mary. That profile also covers the nation, which this link does not claim.", "reviewed": "2026-12-21"},
+  {"entity": "sulayman", "site": "talmud", "id": "king-solomon", "relation": "same-figure", "basis": "Sulayman son of Dawud and Solomon son of David.", "reviewed": "2026-12-21"},
+  {"entity": "sulayman", "site": "tanakh", "id": "solomon", "relation": "same-figure", "basis": "Bible profile: son of David, king of Israel.", "reviewed": "2026-12-21"}
+ ]
+}

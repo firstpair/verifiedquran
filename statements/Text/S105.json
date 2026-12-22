@@ -1,0 +1,97 @@
+[
+ {
+  "theorem": "Quran.S105.count",
+  "kind": "text",
+  "title": "Surah 105 has 5 numbered verses",
+  "source": "Quran 105:1-5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#105:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S105.v1",
+  "kind": "text",
+  "title": "The wording of 105:1",
+  "source": "Quran 105:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#105:1",
+  "span": {
+   "surah": 105,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 7,
+   "scalars": 55
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S105.v2",
+  "kind": "text",
+  "title": "The wording of 105:2",
+  "source": "Quran 105:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#105:2",
+  "span": {
+   "surah": 105,
+   "ayah": 2,
+   "token_start": 7,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S105.v3",
+  "kind": "text",
+  "title": "The wording of 105:3",
+  "source": "Quran 105:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#105:3",
+  "span": {
+   "surah": 105,
+   "ayah": 3,
+   "token_start": 12,
+   "token_count": 4,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S105.v4",
+  "kind": "text",
+  "title": "The wording of 105:4",
+  "source": "Quran 105:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#105:4",
+  "span": {
+   "surah": 105,
+   "ayah": 4,
+   "token_start": 16,
+   "token_count": 4,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S105.v5",
+  "kind": "text",
+  "title": "The wording of 105:5",
+  "source": "Quran 105:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#105:5",
+  "span": {
+   "surah": 105,
+   "ayah": 5,
+   "token_start": 20,
+   "token_count": 3,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

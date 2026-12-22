@@ -1,0 +1,114 @@
+[
+ {
+  "theorem": "Quran.S109.count",
+  "kind": "text",
+  "title": "Surah 109 has 6 numbered verses",
+  "source": "Quran 109:1-6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S109.v1",
+  "kind": "text",
+  "title": "The wording of 109:1",
+  "source": "Quran 109:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:1",
+  "span": {
+   "surah": 109,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 3,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S109.v2",
+  "kind": "text",
+  "title": "The wording of 109:2",
+  "source": "Quran 109:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:2",
+  "span": {
+   "surah": 109,
+   "ayah": 2,
+   "token_start": 3,
+   "token_count": 4,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S109.v3",
+  "kind": "text",
+  "title": "The wording of 109:3",
+  "source": "Quran 109:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:3",
+  "span": {
+   "surah": 109,
+   "ayah": 3,
+   "token_start": 7,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S109.v4",
+  "kind": "text",
+  "title": "The wording of 109:4",
+  "source": "Quran 109:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:4",
+  "span": {
+   "surah": 109,
+   "ayah": 4,
+   "token_start": 12,
+   "token_count": 5,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S109.v5",
+  "kind": "text",
+  "title": "The wording of 109:5",
+  "source": "Quran 109:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:5",
+  "span": {
+   "surah": 109,
+   "ayah": 5,
+   "token_start": 17,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S109.v6",
+  "kind": "text",
+  "title": "The wording of 109:6",
+  "source": "Quran 109:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#109:6",
+  "span": {
+   "surah": 109,
+   "ayah": 6,
+   "token_start": 22,
+   "token_count": 4,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

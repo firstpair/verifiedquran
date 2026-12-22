@@ -1,0 +1,199 @@
+[
+ {
+  "theorem": "Quran.S093.count",
+  "kind": "text",
+  "title": "Surah 93 has 11 numbered verses",
+  "source": "Quran 93:1-11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v1",
+  "kind": "text",
+  "title": "The wording of 93:1",
+  "source": "Quran 93:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:1",
+  "span": {
+   "surah": 93,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": 11
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v2",
+  "kind": "text",
+  "title": "The wording of 93:2",
+  "source": "Quran 93:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:2",
+  "span": {
+   "surah": 93,
+   "ayah": 2,
+   "token_start": 1,
+   "token_count": 3,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v3",
+  "kind": "text",
+  "title": "The wording of 93:3",
+  "source": "Quran 93:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:3",
+  "span": {
+   "surah": 93,
+   "ayah": 3,
+   "token_start": 4,
+   "token_count": 5,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v4",
+  "kind": "text",
+  "title": "The wording of 93:4",
+  "source": "Quran 93:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:4",
+  "span": {
+   "surah": 93,
+   "ayah": 4,
+   "token_start": 9,
+   "token_count": 5,
+   "scalars": 45
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v5",
+  "kind": "text",
+  "title": "The wording of 93:5",
+  "source": "Quran 93:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:5",
+  "span": {
+   "surah": 93,
+   "ayah": 5,
+   "token_start": 14,
+   "token_count": 4,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v6",
+  "kind": "text",
+  "title": "The wording of 93:6",
+  "source": "Quran 93:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:6",
+  "span": {
+   "surah": 93,
+   "ayah": 6,
+   "token_start": 18,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v7",
+  "kind": "text",
+  "title": "The wording of 93:7",
+  "source": "Quran 93:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:7",
+  "span": {
+   "surah": 93,
+   "ayah": 7,
+   "token_start": 22,
+   "token_count": 3,
+   "scalars": 28
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v8",
+  "kind": "text",
+  "title": "The wording of 93:8",
+  "source": "Quran 93:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:8",
+  "span": {
+   "surah": 93,
+   "ayah": 8,
+   "token_start": 25,
+   "token_count": 3,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v9",
+  "kind": "text",
+  "title": "The wording of 93:9",
+  "source": "Quran 93:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:9",
+  "span": {
+   "surah": 93,
+   "ayah": 9,
+   "token_start": 28,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v10",
+  "kind": "text",
+  "title": "The wording of 93:10",
+  "source": "Quran 93:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:10",
+  "span": {
+   "surah": 93,
+   "ayah": 10,
+   "token_start": 32,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S093.v11",
+  "kind": "text",
+  "title": "The wording of 93:11",
+  "source": "Quran 93:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#93:11",
+  "span": {
+   "surah": 93,
+   "ayah": 11,
+   "token_start": 36,
+   "token_count": 4,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

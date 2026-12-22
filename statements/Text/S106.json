@@ -1,0 +1,80 @@
+[
+ {
+  "theorem": "Quran.S106.count",
+  "kind": "text",
+  "title": "Surah 106 has 4 numbered verses",
+  "source": "Quran 106:1-4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#106:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S106.v1",
+  "kind": "text",
+  "title": "The wording of 106:1",
+  "source": "Quran 106:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#106:1",
+  "span": {
+   "surah": 106,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 2,
+   "scalars": 20
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S106.v2",
+  "kind": "text",
+  "title": "The wording of 106:2",
+  "source": "Quran 106:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#106:2",
+  "span": {
+   "surah": 106,
+   "ayah": 2,
+   "token_start": 2,
+   "token_count": 4,
+   "scalars": 46
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S106.v3",
+  "kind": "text",
+  "title": "The wording of 106:3",
+  "source": "Quran 106:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#106:3",
+  "span": {
+   "surah": 106,
+   "ayah": 3,
+   "token_start": 6,
+   "token_count": 4,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S106.v4",
+  "kind": "text",
+  "title": "The wording of 106:4",
+  "source": "Quran 106:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#106:4",
+  "span": {
+   "surah": 106,
+   "ayah": 4,
+   "token_start": 10,
+   "token_count": 7,
+   "scalars": 58
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

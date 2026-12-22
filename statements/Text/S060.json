@@ -1,0 +1,233 @@
+[
+ {
+  "theorem": "Quran.S060.count",
+  "kind": "text",
+  "title": "Surah 60 has 13 numbered verses",
+  "source": "Quran 60:1-13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v1",
+  "kind": "text",
+  "title": "The wording of 60:1",
+  "source": "Quran 60:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:1",
+  "span": {
+   "surah": 60,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 51,
+   "scalars": 470
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v2",
+  "kind": "text",
+  "title": "The wording of 60:2",
+  "source": "Quran 60:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:2",
+  "span": {
+   "surah": 60,
+   "ayah": 2,
+   "token_start": 51,
+   "token_count": 13,
+   "scalars": 141
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v3",
+  "kind": "text",
+  "title": "The wording of 60:3",
+  "source": "Quran 60:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:3",
+  "span": {
+   "surah": 60,
+   "ayah": 3,
+   "token_start": 64,
+   "token_count": 15,
+   "scalars": 132
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v4",
+  "kind": "text",
+  "title": "The wording of 60:4",
+  "source": "Quran 60:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:4",
+  "span": {
+   "surah": 60,
+   "ayah": 4,
+   "token_start": 79,
+   "token_count": 53,
+   "scalars": 478
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v5",
+  "kind": "text",
+  "title": "The wording of 60:5",
+  "source": "Quran 60:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:5",
+  "span": {
+   "surah": 60,
+   "ayah": 5,
+   "token_start": 132,
+   "token_count": 14,
+   "scalars": 119
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v6",
+  "kind": "text",
+  "title": "The wording of 60:6",
+  "source": "Quran 60:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:6",
+  "span": {
+   "surah": 60,
+   "ayah": 6,
+   "token_start": 146,
+   "token_count": 20,
+   "scalars": 161
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v7",
+  "kind": "text",
+  "title": "The wording of 60:7",
+  "source": "Quran 60:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:7",
+  "span": {
+   "surah": 60,
+   "ayah": 7,
+   "token_start": 166,
+   "token_count": 18,
+   "scalars": 138
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v8",
+  "kind": "text",
+  "title": "The wording of 60:8",
+  "source": "Quran 60:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:8",
+  "span": {
+   "surah": 60,
+   "ayah": 8,
+   "token_start": 184,
+   "token_count": 22,
+   "scalars": 194
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v9",
+  "kind": "text",
+  "title": "The wording of 60:9",
+  "source": "Quran 60:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:9",
+  "span": {
+   "surah": 60,
+   "ayah": 9,
+   "token_start": 206,
+   "token_count": 22,
+   "scalars": 216
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v10",
+  "kind": "text",
+  "title": "The wording of 60:10",
+  "source": "Quran 60:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:10",
+  "span": {
+   "surah": 60,
+   "ayah": 10,
+   "token_start": 228,
+   "token_count": 64,
+   "scalars": 566
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v11",
+  "kind": "text",
+  "title": "The wording of 60:11",
+  "source": "Quran 60:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:11",
+  "span": {
+   "surah": 60,
+   "ayah": 11,
+   "token_start": 292,
+   "token_count": 22,
+   "scalars": 198
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v12",
+  "kind": "text",
+  "title": "The wording of 60:12",
+  "source": "Quran 60:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:12",
+  "span": {
+   "surah": 60,
+   "ayah": 12,
+   "token_start": 314,
+   "token_count": 40,
+   "scalars": 374
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S060.v13",
+  "kind": "text",
+  "title": "The wording of 60:13",
+  "source": "Quran 60:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#60:13",
+  "span": {
+   "surah": 60,
+   "ayah": 13,
+   "token_start": 354,
+   "token_count": 19,
+   "scalars": 172
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

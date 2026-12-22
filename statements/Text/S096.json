@@ -1,0 +1,335 @@
+[
+ {
+  "theorem": "Quran.S096.count",
+  "kind": "text",
+  "title": "Surah 96 has 19 numbered verses",
+  "source": "Quran 96:1-19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v1",
+  "kind": "text",
+  "title": "The wording of 96:1",
+  "source": "Quran 96:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:1",
+  "span": {
+   "surah": 96,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 5,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v2",
+  "kind": "text",
+  "title": "The wording of 96:2",
+  "source": "Quran 96:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:2",
+  "span": {
+   "surah": 96,
+   "ayah": 2,
+   "token_start": 5,
+   "token_count": 4,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v3",
+  "kind": "text",
+  "title": "The wording of 96:3",
+  "source": "Quran 96:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:3",
+  "span": {
+   "surah": 96,
+   "ayah": 3,
+   "token_start": 9,
+   "token_count": 3,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v4",
+  "kind": "text",
+  "title": "The wording of 96:4",
+  "source": "Quran 96:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:4",
+  "span": {
+   "surah": 96,
+   "ayah": 4,
+   "token_start": 12,
+   "token_count": 3,
+   "scalars": 27
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v5",
+  "kind": "text",
+  "title": "The wording of 96:5",
+  "source": "Quran 96:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:5",
+  "span": {
+   "surah": 96,
+   "ayah": 5,
+   "token_start": 15,
+   "token_count": 5,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v6",
+  "kind": "text",
+  "title": "The wording of 96:6",
+  "source": "Quran 96:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:6",
+  "span": {
+   "surah": 96,
+   "ayah": 6,
+   "token_start": 20,
+   "token_count": 4,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v7",
+  "kind": "text",
+  "title": "The wording of 96:7",
+  "source": "Quran 96:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:7",
+  "span": {
+   "surah": 96,
+   "ayah": 7,
+   "token_start": 24,
+   "token_count": 3,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v8",
+  "kind": "text",
+  "title": "The wording of 96:8",
+  "source": "Quran 96:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:8",
+  "span": {
+   "surah": 96,
+   "ayah": 8,
+   "token_start": 27,
+   "token_count": 4,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v9",
+  "kind": "text",
+  "title": "The wording of 96:9",
+  "source": "Quran 96:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:9",
+  "span": {
+   "surah": 96,
+   "ayah": 9,
+   "token_start": 31,
+   "token_count": 3,
+   "scalars": 27
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v10",
+  "kind": "text",
+  "title": "The wording of 96:10",
+  "source": "Quran 96:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:10",
+  "span": {
+   "surah": 96,
+   "ayah": 10,
+   "token_start": 34,
+   "token_count": 3,
+   "scalars": 22
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v11",
+  "kind": "text",
+  "title": "The wording of 96:11",
+  "source": "Quran 96:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:11",
+  "span": {
+   "surah": 96,
+   "ayah": 11,
+   "token_start": 37,
+   "token_count": 5,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v12",
+  "kind": "text",
+  "title": "The wording of 96:12",
+  "source": "Quran 96:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:12",
+  "span": {
+   "surah": 96,
+   "ayah": 12,
+   "token_start": 42,
+   "token_count": 3,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v13",
+  "kind": "text",
+  "title": "The wording of 96:13",
+  "source": "Quran 96:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:13",
+  "span": {
+   "surah": 96,
+   "ayah": 13,
+   "token_start": 45,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v14",
+  "kind": "text",
+  "title": "The wording of 96:14",
+  "source": "Quran 96:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:14",
+  "span": {
+   "surah": 96,
+   "ayah": 14,
+   "token_start": 49,
+   "token_count": 5,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v15",
+  "kind": "text",
+  "title": "The wording of 96:15",
+  "source": "Quran 96:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:15",
+  "span": {
+   "surah": 96,
+   "ayah": 15,
+   "token_start": 54,
+   "token_count": 6,
+   "scalars": 54
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v16",
+  "kind": "text",
+  "title": "The wording of 96:16",
+  "source": "Quran 96:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:16",
+  "span": {
+   "surah": 96,
+   "ayah": 16,
+   "token_start": 60,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v17",
+  "kind": "text",
+  "title": "The wording of 96:17",
+  "source": "Quran 96:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:17",
+  "span": {
+   "surah": 96,
+   "ayah": 17,
+   "token_start": 63,
+   "token_count": 2,
+   "scalars": 21
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v18",
+  "kind": "text",
+  "title": "The wording of 96:18",
+  "source": "Quran 96:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:18",
+  "span": {
+   "surah": 96,
+   "ayah": 18,
+   "token_start": 65,
+   "token_count": 2,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S096.v19",
+  "kind": "text",
+  "title": "The wording of 96:19",
+  "source": "Quran 96:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:19",
+  "span": {
+   "surah": 96,
+   "ayah": 19,
+   "token_start": 67,
+   "token_count": 6,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

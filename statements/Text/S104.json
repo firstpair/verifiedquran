@@ -1,0 +1,165 @@
+[
+ {
+  "theorem": "Quran.S104.count",
+  "kind": "text",
+  "title": "Surah 104 has 9 numbered verses",
+  "source": "Quran 104:1-9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v1",
+  "kind": "text",
+  "title": "The wording of 104:1",
+  "source": "Quran 104:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:1",
+  "span": {
+   "surah": 104,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v2",
+  "kind": "text",
+  "title": "The wording of 104:2",
+  "source": "Quran 104:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:2",
+  "span": {
+   "surah": 104,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v3",
+  "kind": "text",
+  "title": "The wording of 104:3",
+  "source": "Quran 104:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:3",
+  "span": {
+   "surah": 104,
+   "ayah": 3,
+   "token_start": 8,
+   "token_count": 4,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v4",
+  "kind": "text",
+  "title": "The wording of 104:4",
+  "source": "Quran 104:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:4",
+  "span": {
+   "surah": 104,
+   "ayah": 4,
+   "token_start": 12,
+   "token_count": 5,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v5",
+  "kind": "text",
+  "title": "The wording of 104:5",
+  "source": "Quran 104:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:5",
+  "span": {
+   "surah": 104,
+   "ayah": 5,
+   "token_start": 17,
+   "token_count": 4,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v6",
+  "kind": "text",
+  "title": "The wording of 104:6",
+  "source": "Quran 104:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:6",
+  "span": {
+   "surah": 104,
+   "ayah": 6,
+   "token_start": 21,
+   "token_count": 3,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v7",
+  "kind": "text",
+  "title": "The wording of 104:7",
+  "source": "Quran 104:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:7",
+  "span": {
+   "surah": 104,
+   "ayah": 7,
+   "token_start": 24,
+   "token_count": 4,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v8",
+  "kind": "text",
+  "title": "The wording of 104:8",
+  "source": "Quran 104:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:8",
+  "span": {
+   "surah": 104,
+   "ayah": 8,
+   "token_start": 28,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S104.v9",
+  "kind": "text",
+  "title": "The wording of 104:9",
+  "source": "Quran 104:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#104:9",
+  "span": {
+   "surah": 104,
+   "ayah": 9,
+   "token_start": 31,
+   "token_count": 3,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

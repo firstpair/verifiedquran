@@ -1,0 +1,97 @@
+[
+ {
+  "theorem": "Quran.S111.count",
+  "kind": "text",
+  "title": "Surah 111 has 5 numbered verses",
+  "source": "Quran 111:1-5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S111.v1",
+  "kind": "text",
+  "title": "The wording of 111:1",
+  "source": "Quran 111:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:1",
+  "span": {
+   "surah": 111,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 5,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S111.v2",
+  "kind": "text",
+  "title": "The wording of 111:2",
+  "source": "Quran 111:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:2",
+  "span": {
+   "surah": 111,
+   "ayah": 2,
+   "token_start": 5,
+   "token_count": 6,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S111.v3",
+  "kind": "text",
+  "title": "The wording of 111:3",
+  "source": "Quran 111:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:3",
+  "span": {
+   "surah": 111,
+   "ayah": 3,
+   "token_start": 11,
+   "token_count": 4,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S111.v4",
+  "kind": "text",
+  "title": "The wording of 111:4",
+  "source": "Quran 111:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:4",
+  "span": {
+   "surah": 111,
+   "ayah": 4,
+   "token_start": 15,
+   "token_count": 3,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S111.v5",
+  "kind": "text",
+  "title": "The wording of 111:5",
+  "source": "Quran 111:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:5",
+  "span": {
+   "surah": 111,
+   "ayah": 5,
+   "token_start": 18,
+   "token_count": 5,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

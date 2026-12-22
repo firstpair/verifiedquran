@@ -1,0 +1,131 @@
+[
+ {
+  "theorem": "Quran.S001.count",
+  "kind": "text",
+  "title": "Surah 1 has 7 numbered verses",
+  "source": "Quran 1:1-7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v1",
+  "kind": "text",
+  "title": "The wording of 1:1",
+  "source": "Quran 1:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:1",
+  "span": {
+   "surah": 1,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v2",
+  "kind": "text",
+  "title": "The wording of 1:2",
+  "source": "Quran 1:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:2",
+  "span": {
+   "surah": 1,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 4,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v3",
+  "kind": "text",
+  "title": "The wording of 1:3",
+  "source": "Quran 1:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:3",
+  "span": {
+   "surah": 1,
+   "ayah": 3,
+   "token_start": 8,
+   "token_count": 2,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v4",
+  "kind": "text",
+  "title": "The wording of 1:4",
+  "source": "Quran 1:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:4",
+  "span": {
+   "surah": 1,
+   "ayah": 4,
+   "token_start": 10,
+   "token_count": 3,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v5",
+  "kind": "text",
+  "title": "The wording of 1:5",
+  "source": "Quran 1:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:5",
+  "span": {
+   "surah": 1,
+   "ayah": 5,
+   "token_start": 13,
+   "token_count": 4,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v6",
+  "kind": "text",
+  "title": "The wording of 1:6",
+  "source": "Quran 1:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:6",
+  "span": {
+   "surah": 1,
+   "ayah": 6,
+   "token_start": 17,
+   "token_count": 3,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S001.v7",
+  "kind": "text",
+  "title": "The wording of 1:7",
+  "source": "Quran 1:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#1:7",
+  "span": {
+   "surah": 1,
+   "ayah": 7,
+   "token_start": 20,
+   "token_count": 9,
+   "scalars": 90
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

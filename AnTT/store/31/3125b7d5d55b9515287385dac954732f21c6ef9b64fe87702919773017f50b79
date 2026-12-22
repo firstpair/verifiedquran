@@ -1,0 +1,4 @@
+from ml.Init.Prelude use String
+
+pub record Entity : Type 0 where
+  pub slug : String

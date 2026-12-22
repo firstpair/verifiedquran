@@ -1,0 +1,352 @@
+[
+ {
+  "theorem": "Quran.S090.count",
+  "kind": "text",
+  "title": "Surah 90 has 20 numbered verses",
+  "source": "Quran 90:1-20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v1",
+  "kind": "text",
+  "title": "The wording of 90:1",
+  "source": "Quran 90:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:1",
+  "span": {
+   "surah": 90,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v2",
+  "kind": "text",
+  "title": "The wording of 90:2",
+  "source": "Quran 90:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:2",
+  "span": {
+   "surah": 90,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v3",
+  "kind": "text",
+  "title": "The wording of 90:3",
+  "source": "Quran 90:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:3",
+  "span": {
+   "surah": 90,
+   "ayah": 3,
+   "token_start": 8,
+   "token_count": 3,
+   "scalars": 22
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v4",
+  "kind": "text",
+  "title": "The wording of 90:4",
+  "source": "Quran 90:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:4",
+  "span": {
+   "surah": 90,
+   "ayah": 4,
+   "token_start": 11,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v5",
+  "kind": "text",
+  "title": "The wording of 90:5",
+  "source": "Quran 90:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:5",
+  "span": {
+   "surah": 90,
+   "ayah": 5,
+   "token_start": 16,
+   "token_count": 6,
+   "scalars": 44
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v6",
+  "kind": "text",
+  "title": "The wording of 90:6",
+  "source": "Quran 90:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:6",
+  "span": {
+   "surah": 90,
+   "ayah": 6,
+   "token_start": 22,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v7",
+  "kind": "text",
+  "title": "The wording of 90:7",
+  "source": "Quran 90:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:7",
+  "span": {
+   "surah": 90,
+   "ayah": 7,
+   "token_start": 26,
+   "token_count": 5,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v8",
+  "kind": "text",
+  "title": "The wording of 90:8",
+  "source": "Quran 90:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:8",
+  "span": {
+   "surah": 90,
+   "ayah": 8,
+   "token_start": 31,
+   "token_count": 4,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v9",
+  "kind": "text",
+  "title": "The wording of 90:9",
+  "source": "Quran 90:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:9",
+  "span": {
+   "surah": 90,
+   "ayah": 9,
+   "token_start": 35,
+   "token_count": 2,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v10",
+  "kind": "text",
+  "title": "The wording of 90:10",
+  "source": "Quran 90:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:10",
+  "span": {
+   "surah": 90,
+   "ayah": 10,
+   "token_start": 37,
+   "token_count": 2,
+   "scalars": 28
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v11",
+  "kind": "text",
+  "title": "The wording of 90:11",
+  "source": "Quran 90:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:11",
+  "span": {
+   "surah": 90,
+   "ayah": 11,
+   "token_start": 39,
+   "token_count": 3,
+   "scalars": 27
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v12",
+  "kind": "text",
+  "title": "The wording of 90:12",
+  "source": "Quran 90:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:12",
+  "span": {
+   "surah": 90,
+   "ayah": 12,
+   "token_start": 42,
+   "token_count": 4,
+   "scalars": 33
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v13",
+  "kind": "text",
+  "title": "The wording of 90:13",
+  "source": "Quran 90:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:13",
+  "span": {
+   "surah": 90,
+   "ayah": 13,
+   "token_start": 46,
+   "token_count": 2,
+   "scalars": 14
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v14",
+  "kind": "text",
+  "title": "The wording of 90:14",
+  "source": "Quran 90:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:14",
+  "span": {
+   "surah": 90,
+   "ayah": 14,
+   "token_start": 48,
+   "token_count": 6,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v15",
+  "kind": "text",
+  "title": "The wording of 90:15",
+  "source": "Quran 90:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:15",
+  "span": {
+   "surah": 90,
+   "ayah": 15,
+   "token_start": 54,
+   "token_count": 3,
+   "scalars": 23
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v16",
+  "kind": "text",
+  "title": "The wording of 90:16",
+  "source": "Quran 90:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:16",
+  "span": {
+   "surah": 90,
+   "ayah": 16,
+   "token_start": 57,
+   "token_count": 4,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v17",
+  "kind": "text",
+  "title": "The wording of 90:17",
+  "source": "Quran 90:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:17",
+  "span": {
+   "surah": 90,
+   "ayah": 17,
+   "token_start": 61,
+   "token_count": 9,
+   "scalars": 93
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v18",
+  "kind": "text",
+  "title": "The wording of 90:18",
+  "source": "Quran 90:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:18",
+  "span": {
+   "surah": 90,
+   "ayah": 18,
+   "token_start": 70,
+   "token_count": 3,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v19",
+  "kind": "text",
+  "title": "The wording of 90:19",
+  "source": "Quran 90:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:19",
+  "span": {
+   "surah": 90,
+   "ayah": 19,
+   "token_start": 73,
+   "token_count": 6,
+   "scalars": 68
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S090.v20",
+  "kind": "text",
+  "title": "The wording of 90:20",
+  "source": "Quran 90:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#90:20",
+  "span": {
+   "surah": 90,
+   "ayah": 20,
+   "token_start": 79,
+   "token_count": 3,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

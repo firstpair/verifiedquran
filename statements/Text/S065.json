@@ -1,0 +1,216 @@
+[
+ {
+  "theorem": "Quran.S065.count",
+  "kind": "text",
+  "title": "Surah 65 has 12 numbered verses",
+  "source": "Quran 65:1-12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v1",
+  "kind": "text",
+  "title": "The wording of 65:1",
+  "source": "Quran 65:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:1",
+  "span": {
+   "surah": 65,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 46,
+   "scalars": 391
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v2",
+  "kind": "text",
+  "title": "The wording of 65:2",
+  "source": "Quran 65:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:2",
+  "span": {
+   "surah": 65,
+   "ayah": 2,
+   "token_start": 46,
+   "token_count": 32,
+   "scalars": 288
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v3",
+  "kind": "text",
+  "title": "The wording of 65:3",
+  "source": "Quran 65:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:3",
+  "span": {
+   "surah": 65,
+   "ayah": 3,
+   "token_start": 78,
+   "token_count": 24,
+   "scalars": 171
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v4",
+  "kind": "text",
+  "title": "The wording of 65:4",
+  "source": "Quran 65:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:4",
+  "span": {
+   "surah": 65,
+   "ayah": 4,
+   "token_start": 102,
+   "token_count": 30,
+   "scalars": 263
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v5",
+  "kind": "text",
+  "title": "The wording of 65:5",
+  "source": "Quran 65:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:5",
+  "span": {
+   "surah": 65,
+   "ayah": 5,
+   "token_start": 132,
+   "token_count": 15,
+   "scalars": 127
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v6",
+  "kind": "text",
+  "title": "The wording of 65:6",
+  "source": "Quran 65:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:6",
+  "span": {
+   "surah": 65,
+   "ayah": 6,
+   "token_start": 147,
+   "token_count": 36,
+   "scalars": 330
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v7",
+  "kind": "text",
+  "title": "The wording of 65:7",
+  "source": "Quran 65:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:7",
+  "span": {
+   "surah": 65,
+   "ayah": 7,
+   "token_start": 183,
+   "token_count": 28,
+   "scalars": 205
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v8",
+  "kind": "text",
+  "title": "The wording of 65:8",
+  "source": "Quran 65:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:8",
+  "span": {
+   "surah": 65,
+   "ayah": 8,
+   "token_start": 211,
+   "token_count": 14,
+   "scalars": 134
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v9",
+  "kind": "text",
+  "title": "The wording of 65:9",
+  "source": "Quran 65:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:9",
+  "span": {
+   "surah": 65,
+   "ayah": 9,
+   "token_start": 225,
+   "token_count": 7,
+   "scalars": 64
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v10",
+  "kind": "text",
+  "title": "The wording of 65:10",
+  "source": "Quran 65:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:10",
+  "span": {
+   "surah": 65,
+   "ayah": 10,
+   "token_start": 232,
+   "token_count": 18,
+   "scalars": 152
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v11",
+  "kind": "text",
+  "title": "The wording of 65:11",
+  "source": "Quran 65:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:11",
+  "span": {
+   "surah": 65,
+   "ayah": 11,
+   "token_start": 250,
+   "token_count": 36,
+   "scalars": 328
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S065.v12",
+  "kind": "text",
+  "title": "The wording of 65:12",
+  "source": "Quran 65:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#65:12",
+  "span": {
+   "surah": 65,
+   "ayah": 12,
+   "token_start": 286,
+   "token_count": 25,
+   "scalars": 214
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

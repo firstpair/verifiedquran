@@ -1,0 +1,131 @@
+[
+ {
+  "theorem": "Quran.S107.count",
+  "kind": "text",
+  "title": "Surah 107 has 7 numbered verses",
+  "source": "Quran 107:1-7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v1",
+  "kind": "text",
+  "title": "The wording of 107:1",
+  "source": "Quran 107:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:1",
+  "span": {
+   "surah": 107,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v2",
+  "kind": "text",
+  "title": "The wording of 107:2",
+  "source": "Quran 107:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:2",
+  "span": {
+   "surah": 107,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 4,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v3",
+  "kind": "text",
+  "title": "The wording of 107:3",
+  "source": "Quran 107:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:3",
+  "span": {
+   "surah": 107,
+   "ayah": 3,
+   "token_start": 8,
+   "token_count": 5,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v4",
+  "kind": "text",
+  "title": "The wording of 107:4",
+  "source": "Quran 107:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:4",
+  "span": {
+   "surah": 107,
+   "ayah": 4,
+   "token_start": 13,
+   "token_count": 2,
+   "scalars": 24
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v5",
+  "kind": "text",
+  "title": "The wording of 107:5",
+  "source": "Quran 107:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:5",
+  "span": {
+   "surah": 107,
+   "ayah": 5,
+   "token_start": 15,
+   "token_count": 5,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v6",
+  "kind": "text",
+  "title": "The wording of 107:6",
+  "source": "Quran 107:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:6",
+  "span": {
+   "surah": 107,
+   "ayah": 6,
+   "token_start": 20,
+   "token_count": 3,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S107.v7",
+  "kind": "text",
+  "title": "The wording of 107:7",
+  "source": "Quran 107:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#107:7",
+  "span": {
+   "surah": 107,
+   "ayah": 7,
+   "token_start": 23,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

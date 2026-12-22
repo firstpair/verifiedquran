@@ -1,0 +1,148 @@
+[
+ {
+  "theorem": "Quran.S102.count",
+  "kind": "text",
+  "title": "Surah 102 has 8 numbered verses",
+  "source": "Quran 102:1-8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v1",
+  "kind": "text",
+  "title": "The wording of 102:1",
+  "source": "Quran 102:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:1",
+  "span": {
+   "surah": 102,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v2",
+  "kind": "text",
+  "title": "The wording of 102:2",
+  "source": "Quran 102:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:2",
+  "span": {
+   "surah": 102,
+   "ayah": 2,
+   "token_start": 2,
+   "token_count": 3,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v3",
+  "kind": "text",
+  "title": "The wording of 102:3",
+  "source": "Quran 102:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:3",
+  "span": {
+   "surah": 102,
+   "ayah": 3,
+   "token_start": 5,
+   "token_count": 3,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v4",
+  "kind": "text",
+  "title": "The wording of 102:4",
+  "source": "Quran 102:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:4",
+  "span": {
+   "surah": 102,
+   "ayah": 4,
+   "token_start": 8,
+   "token_count": 4,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v5",
+  "kind": "text",
+  "title": "The wording of 102:5",
+  "source": "Quran 102:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:5",
+  "span": {
+   "surah": 102,
+   "ayah": 5,
+   "token_start": 12,
+   "token_count": 5,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v6",
+  "kind": "text",
+  "title": "The wording of 102:6",
+  "source": "Quran 102:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:6",
+  "span": {
+   "surah": 102,
+   "ayah": 6,
+   "token_start": 17,
+   "token_count": 2,
+   "scalars": 22
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v7",
+  "kind": "text",
+  "title": "The wording of 102:7",
+  "source": "Quran 102:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:7",
+  "span": {
+   "surah": 102,
+   "ayah": 7,
+   "token_start": 19,
+   "token_count": 4,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S102.v8",
+  "kind": "text",
+  "title": "The wording of 102:8",
+  "source": "Quran 102:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#102:8",
+  "span": {
+   "surah": 102,
+   "ayah": 8,
+   "token_start": 23,
+   "token_count": 5,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

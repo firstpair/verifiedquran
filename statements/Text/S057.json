@@ -1,0 +1,505 @@
+[
+ {
+  "theorem": "Quran.S057.count",
+  "kind": "text",
+  "title": "Surah 57 has 29 numbered verses",
+  "source": "Quran 57:1-29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v1",
+  "kind": "text",
+  "title": "The wording of 57:1",
+  "source": "Quran 57:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:1",
+  "span": {
+   "surah": 57,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 10,
+   "scalars": 81
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v2",
+  "kind": "text",
+  "title": "The wording of 57:2",
+  "source": "Quran 57:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:2",
+  "span": {
+   "surah": 57,
+   "ayah": 2,
+   "token_start": 10,
+   "token_count": 13,
+   "scalars": 96
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v3",
+  "kind": "text",
+  "title": "The wording of 57:3",
+  "source": "Quran 57:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:3",
+  "span": {
+   "surah": 57,
+   "ayah": 3,
+   "token_start": 23,
+   "token_count": 10,
+   "scalars": 88
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v4",
+  "kind": "text",
+  "title": "The wording of 57:4",
+  "source": "Quran 57:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:4",
+  "span": {
+   "surah": 57,
+   "ayah": 4,
+   "token_start": 33,
+   "token_count": 39,
+   "scalars": 286
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v5",
+  "kind": "text",
+  "title": "The wording of 57:5",
+  "source": "Quran 57:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:5",
+  "span": {
+   "surah": 57,
+   "ayah": 5,
+   "token_start": 72,
+   "token_count": 9,
+   "scalars": 78
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v6",
+  "kind": "text",
+  "title": "The wording of 57:6",
+  "source": "Quran 57:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:6",
+  "span": {
+   "surah": 57,
+   "ayah": 6,
+   "token_start": 81,
+   "token_count": 13,
+   "scalars": 102
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v7",
+  "kind": "text",
+  "title": "The wording of 57:7",
+  "source": "Quran 57:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:7",
+  "span": {
+   "surah": 57,
+   "ayah": 7,
+   "token_start": 94,
+   "token_count": 16,
+   "scalars": 154
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v8",
+  "kind": "text",
+  "title": "The wording of 57:8",
+  "source": "Quran 57:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:8",
+  "span": {
+   "surah": 57,
+   "ayah": 8,
+   "token_start": 110,
+   "token_count": 16,
+   "scalars": 143
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v9",
+  "kind": "text",
+  "title": "The wording of 57:9",
+  "source": "Quran 57:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:9",
+  "span": {
+   "surah": 57,
+   "ayah": 9,
+   "token_start": 126,
+   "token_count": 18,
+   "scalars": 157
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v10",
+  "kind": "text",
+  "title": "The wording of 57:10",
+  "source": "Quran 57:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:10",
+  "span": {
+   "surah": 57,
+   "ayah": 10,
+   "token_start": 144,
+   "token_count": 41,
+   "scalars": 328
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v11",
+  "kind": "text",
+  "title": "The wording of 57:11",
+  "source": "Quran 57:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:11",
+  "span": {
+   "surah": 57,
+   "ayah": 11,
+   "token_start": 185,
+   "token_count": 12,
+   "scalars": 95
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v12",
+  "kind": "text",
+  "title": "The wording of 57:12",
+  "source": "Quran 57:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:12",
+  "span": {
+   "surah": 57,
+   "ayah": 12,
+   "token_start": 197,
+   "token_count": 23,
+   "scalars": 224
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v13",
+  "kind": "text",
+  "title": "The wording of 57:13",
+  "source": "Quran 57:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:13",
+  "span": {
+   "surah": 57,
+   "ayah": 13,
+   "token_start": 220,
+   "token_count": 27,
+   "scalars": 270
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v14",
+  "kind": "text",
+  "title": "The wording of 57:14",
+  "source": "Quran 57:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:14",
+  "span": {
+   "surah": 57,
+   "ayah": 14,
+   "token_start": 247,
+   "token_count": 21,
+   "scalars": 213
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v15",
+  "kind": "text",
+  "title": "The wording of 57:15",
+  "source": "Quran 57:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:15",
+  "span": {
+   "surah": 57,
+   "ayah": 15,
+   "token_start": 268,
+   "token_count": 18,
+   "scalars": 138
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v16",
+  "kind": "text",
+  "title": "The wording of 57:16",
+  "source": "Quran 57:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:16",
+  "span": {
+   "surah": 57,
+   "ayah": 16,
+   "token_start": 286,
+   "token_count": 30,
+   "scalars": 252
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v17",
+  "kind": "text",
+  "title": "The wording of 57:17",
+  "source": "Quran 57:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:17",
+  "span": {
+   "surah": 57,
+   "ayah": 17,
+   "token_start": 316,
+   "token_count": 14,
+   "scalars": 121
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v18",
+  "kind": "text",
+  "title": "The wording of 57:18",
+  "source": "Quran 57:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:18",
+  "span": {
+   "surah": 57,
+   "ayah": 18,
+   "token_start": 330,
+   "token_count": 12,
+   "scalars": 122
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v19",
+  "kind": "text",
+  "title": "The wording of 57:19",
+  "source": "Quran 57:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:19",
+  "span": {
+   "surah": 57,
+   "ayah": 19,
+   "token_start": 342,
+   "token_count": 22,
+   "scalars": 233
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v20",
+  "kind": "text",
+  "title": "The wording of 57:20",
+  "source": "Quran 57:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:20",
+  "span": {
+   "surah": 57,
+   "ayah": 20,
+   "token_start": 364,
+   "token_count": 42,
+   "scalars": 384
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v21",
+  "kind": "text",
+  "title": "The wording of 57:21",
+  "source": "Quran 57:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:21",
+  "span": {
+   "surah": 57,
+   "ayah": 21,
+   "token_start": 406,
+   "token_count": 27,
+   "scalars": 237
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v22",
+  "kind": "text",
+  "title": "The wording of 57:22",
+  "source": "Quran 57:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:22",
+  "span": {
+   "surah": 57,
+   "ayah": 22,
+   "token_start": 433,
+   "token_count": 22,
+   "scalars": 152
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v23",
+  "kind": "text",
+  "title": "The wording of 57:23",
+  "source": "Quran 57:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:23",
+  "span": {
+   "surah": 57,
+   "ayah": 23,
+   "token_start": 455,
+   "token_count": 16,
+   "scalars": 127
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v24",
+  "kind": "text",
+  "title": "The wording of 57:24",
+  "source": "Quran 57:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:24",
+  "span": {
+   "surah": 57,
+   "ayah": 24,
+   "token_start": 471,
+   "token_count": 13,
+   "scalars": 117
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v25",
+  "kind": "text",
+  "title": "The wording of 57:25",
+  "source": "Quran 57:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:25",
+  "span": {
+   "surah": 57,
+   "ayah": 25,
+   "token_start": 484,
+   "token_count": 30,
+   "scalars": 286
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v26",
+  "kind": "text",
+  "title": "The wording of 57:26",
+  "source": "Quran 57:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:26",
+  "span": {
+   "surah": 57,
+   "ayah": 26,
+   "token_start": 514,
+   "token_count": 16,
+   "scalars": 157
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v27",
+  "kind": "text",
+  "title": "The wording of 57:27",
+  "source": "Quran 57:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:27",
+  "span": {
+   "surah": 57,
+   "ayah": 27,
+   "token_start": 530,
+   "token_count": 41,
+   "scalars": 403
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v28",
+  "kind": "text",
+  "title": "The wording of 57:28",
+  "source": "Quran 57:28",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:28",
+  "span": {
+   "surah": 57,
+   "ayah": 28,
+   "token_start": 571,
+   "token_count": 22,
+   "scalars": 205
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S057.v29",
+  "kind": "text",
+  "title": "The wording of 57:29",
+  "source": "Quran 57:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#57:29",
+  "span": {
+   "surah": 57,
+   "ayah": 29,
+   "token_start": 593,
+   "token_count": 24,
+   "scalars": 185
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

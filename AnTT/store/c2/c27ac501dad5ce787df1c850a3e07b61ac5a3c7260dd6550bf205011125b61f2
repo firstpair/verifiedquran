@@ -1,0 +1,9 @@
+from ml.Init.Prelude use List, Option, Option-none-con, String
+
+abbrev pub Quran-S009-invocation : Option {0} (List {0} String)
+Quran-S009-invocation = Option-none-con
+
+abbrev pub Quran-S009-a1 : List {0} String
+Quran-S009-a1 =
+  [ "بَرَآءَةٌ", "مِّنَ", "ٱللَّهِ", "وَرَسُولِهِۦٓ", "إِلَى", "ٱلَّذِينَ", "عَـٰهَدتُّم",
+       "مِّنَ", "ٱلْمُشْرِكِينَ" ]

@@ -1,0 +1,760 @@
+[
+ {
+  "theorem": "Quran.S070.count",
+  "kind": "text",
+  "title": "Surah 70 has 44 numbered verses",
+  "source": "Quran 70:1-44",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v1",
+  "kind": "text",
+  "title": "The wording of 70:1",
+  "source": "Quran 70:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:1",
+  "span": {
+   "surah": 70,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v2",
+  "kind": "text",
+  "title": "The wording of 70:2",
+  "source": "Quran 70:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:2",
+  "span": {
+   "surah": 70,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 4,
+   "scalars": 37
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v3",
+  "kind": "text",
+  "title": "The wording of 70:3",
+  "source": "Quran 70:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:3",
+  "span": {
+   "surah": 70,
+   "ayah": 3,
+   "token_start": 8,
+   "token_count": 4,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v4",
+  "kind": "text",
+  "title": "The wording of 70:4",
+  "source": "Quran 70:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:4",
+  "span": {
+   "surah": 70,
+   "ayah": 4,
+   "token_start": 12,
+   "token_count": 11,
+   "scalars": 99
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v5",
+  "kind": "text",
+  "title": "The wording of 70:5",
+  "source": "Quran 70:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:5",
+  "span": {
+   "surah": 70,
+   "ayah": 5,
+   "token_start": 23,
+   "token_count": 3,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v6",
+  "kind": "text",
+  "title": "The wording of 70:6",
+  "source": "Quran 70:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:6",
+  "span": {
+   "surah": 70,
+   "ayah": 6,
+   "token_start": 26,
+   "token_count": 3,
+   "scalars": 30
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v7",
+  "kind": "text",
+  "title": "The wording of 70:7",
+  "source": "Quran 70:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:7",
+  "span": {
+   "surah": 70,
+   "ayah": 7,
+   "token_start": 29,
+   "token_count": 2,
+   "scalars": 19
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v8",
+  "kind": "text",
+  "title": "The wording of 70:8",
+  "source": "Quran 70:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:8",
+  "span": {
+   "surah": 70,
+   "ayah": 8,
+   "token_start": 31,
+   "token_count": 4,
+   "scalars": 38
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v9",
+  "kind": "text",
+  "title": "The wording of 70:9",
+  "source": "Quran 70:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:9",
+  "span": {
+   "surah": 70,
+   "ayah": 9,
+   "token_start": 35,
+   "token_count": 3,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v10",
+  "kind": "text",
+  "title": "The wording of 70:10",
+  "source": "Quran 70:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:10",
+  "span": {
+   "surah": 70,
+   "ayah": 10,
+   "token_start": 38,
+   "token_count": 4,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v11",
+  "kind": "text",
+  "title": "The wording of 70:11",
+  "source": "Quran 70:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:11",
+  "span": {
+   "surah": 70,
+   "ayah": 11,
+   "token_start": 42,
+   "token_count": 10,
+   "scalars": 88
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v12",
+  "kind": "text",
+  "title": "The wording of 70:12",
+  "source": "Quran 70:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:12",
+  "span": {
+   "surah": 70,
+   "ayah": 12,
+   "token_start": 52,
+   "token_count": 2,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v13",
+  "kind": "text",
+  "title": "The wording of 70:13",
+  "source": "Quran 70:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:13",
+  "span": {
+   "surah": 70,
+   "ayah": 13,
+   "token_start": 54,
+   "token_count": 3,
+   "scalars": 32
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v14",
+  "kind": "text",
+  "title": "The wording of 70:14",
+  "source": "Quran 70:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:14",
+  "span": {
+   "surah": 70,
+   "ayah": 14,
+   "token_start": 57,
+   "token_count": 6,
+   "scalars": 43
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v15",
+  "kind": "text",
+  "title": "The wording of 70:15",
+  "source": "Quran 70:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:15",
+  "span": {
+   "surah": 70,
+   "ayah": 15,
+   "token_start": 63,
+   "token_count": 4,
+   "scalars": 25
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v16",
+  "kind": "text",
+  "title": "The wording of 70:16",
+  "source": "Quran 70:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:16",
+  "span": {
+   "surah": 70,
+   "ayah": 16,
+   "token_start": 67,
+   "token_count": 2,
+   "scalars": 22
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v17",
+  "kind": "text",
+  "title": "The wording of 70:17",
+  "source": "Quran 70:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:17",
+  "span": {
+   "surah": 70,
+   "ayah": 17,
+   "token_start": 69,
+   "token_count": 4,
+   "scalars": 35
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v18",
+  "kind": "text",
+  "title": "The wording of 70:18",
+  "source": "Quran 70:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:18",
+  "span": {
+   "surah": 70,
+   "ayah": 18,
+   "token_start": 73,
+   "token_count": 2,
+   "scalars": 20
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v19",
+  "kind": "text",
+  "title": "The wording of 70:19",
+  "source": "Quran 70:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:19",
+  "span": {
+   "surah": 70,
+   "ayah": 19,
+   "token_start": 75,
+   "token_count": 5,
+   "scalars": 36
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v20",
+  "kind": "text",
+  "title": "The wording of 70:20",
+  "source": "Quran 70:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:20",
+  "span": {
+   "surah": 70,
+   "ayah": 20,
+   "token_start": 80,
+   "token_count": 4,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v21",
+  "kind": "text",
+  "title": "The wording of 70:21",
+  "source": "Quran 70:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:21",
+  "span": {
+   "surah": 70,
+   "ayah": 21,
+   "token_start": 84,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v22",
+  "kind": "text",
+  "title": "The wording of 70:22",
+  "source": "Quran 70:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:22",
+  "span": {
+   "surah": 70,
+   "ayah": 22,
+   "token_start": 88,
+   "token_count": 2,
+   "scalars": 20
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v23",
+  "kind": "text",
+  "title": "The wording of 70:23",
+  "source": "Quran 70:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:23",
+  "span": {
+   "surah": 70,
+   "ayah": 23,
+   "token_start": 90,
+   "token_count": 5,
+   "scalars": 45
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v24",
+  "kind": "text",
+  "title": "The wording of 70:24",
+  "source": "Quran 70:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:24",
+  "span": {
+   "surah": 70,
+   "ayah": 24,
+   "token_start": 95,
+   "token_count": 5,
+   "scalars": 47
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v25",
+  "kind": "text",
+  "title": "The wording of 70:25",
+  "source": "Quran 70:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:25",
+  "span": {
+   "surah": 70,
+   "ayah": 25,
+   "token_start": 100,
+   "token_count": 2,
+   "scalars": 28
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v26",
+  "kind": "text",
+  "title": "The wording of 70:26",
+  "source": "Quran 70:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:26",
+  "span": {
+   "surah": 70,
+   "ayah": 26,
+   "token_start": 102,
+   "token_count": 4,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v27",
+  "kind": "text",
+  "title": "The wording of 70:27",
+  "source": "Quran 70:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:27",
+  "span": {
+   "surah": 70,
+   "ayah": 27,
+   "token_start": 106,
+   "token_count": 6,
+   "scalars": 51
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v28",
+  "kind": "text",
+  "title": "The wording of 70:28",
+  "source": "Quran 70:28",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:28",
+  "span": {
+   "surah": 70,
+   "ayah": 28,
+   "token_start": 112,
+   "token_count": 5,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v29",
+  "kind": "text",
+  "title": "The wording of 70:29",
+  "source": "Quran 70:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:29",
+  "span": {
+   "surah": 70,
+   "ayah": 29,
+   "token_start": 117,
+   "token_count": 4,
+   "scalars": 42
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v30",
+  "kind": "text",
+  "title": "The wording of 70:30",
+  "source": "Quran 70:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:30",
+  "span": {
+   "surah": 70,
+   "ayah": 30,
+   "token_start": 121,
+   "token_count": 10,
+   "scalars": 91
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v31",
+  "kind": "text",
+  "title": "The wording of 70:31",
+  "source": "Quran 70:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:31",
+  "span": {
+   "surah": 70,
+   "ayah": 31,
+   "token_start": 131,
+   "token_count": 7,
+   "scalars": 66
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v32",
+  "kind": "text",
+  "title": "The wording of 70:32",
+  "source": "Quran 70:32",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:32",
+  "span": {
+   "surah": 70,
+   "ayah": 32,
+   "token_start": 138,
+   "token_count": 5,
+   "scalars": 57
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v33",
+  "kind": "text",
+  "title": "The wording of 70:33",
+  "source": "Quran 70:33",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:33",
+  "span": {
+   "surah": 70,
+   "ayah": 33,
+   "token_start": 143,
+   "token_count": 4,
+   "scalars": 45
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v34",
+  "kind": "text",
+  "title": "The wording of 70:34",
+  "source": "Quran 70:34",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:34",
+  "span": {
+   "surah": 70,
+   "ayah": 34,
+   "token_start": 147,
+   "token_count": 5,
+   "scalars": 48
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v35",
+  "kind": "text",
+  "title": "The wording of 70:35",
+  "source": "Quran 70:35",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:35",
+  "span": {
+   "surah": 70,
+   "ayah": 35,
+   "token_start": 152,
+   "token_count": 4,
+   "scalars": 40
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v36",
+  "kind": "text",
+  "title": "The wording of 70:36",
+  "source": "Quran 70:36",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:36",
+  "span": {
+   "surah": 70,
+   "ayah": 36,
+   "token_start": 156,
+   "token_count": 5,
+   "scalars": 48
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v37",
+  "kind": "text",
+  "title": "The wording of 70:37",
+  "source": "Quran 70:37",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:37",
+  "span": {
+   "surah": 70,
+   "ayah": 37,
+   "token_start": 161,
+   "token_count": 5,
+   "scalars": 41
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v38",
+  "kind": "text",
+  "title": "The wording of 70:38",
+  "source": "Quran 70:38",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:38",
+  "span": {
+   "surah": 70,
+   "ayah": 38,
+   "token_start": 166,
+   "token_count": 8,
+   "scalars": 63
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v39",
+  "kind": "text",
+  "title": "The wording of 70:39",
+  "source": "Quran 70:39",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:39",
+  "span": {
+   "surah": 70,
+   "ayah": 39,
+   "token_start": 174,
+   "token_count": 6,
+   "scalars": 50
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v40",
+  "kind": "text",
+  "title": "The wording of 70:40",
+  "source": "Quran 70:40",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:40",
+  "span": {
+   "surah": 70,
+   "ayah": 40,
+   "token_start": 180,
+   "token_count": 7,
+   "scalars": 74
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v41",
+  "kind": "text",
+  "title": "The wording of 70:41",
+  "source": "Quran 70:41",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:41",
+  "span": {
+   "surah": 70,
+   "ayah": 41,
+   "token_start": 187,
+   "token_count": 8,
+   "scalars": 68
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v42",
+  "kind": "text",
+  "title": "The wording of 70:42",
+  "source": "Quran 70:42",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:42",
+  "span": {
+   "surah": 70,
+   "ayah": 42,
+   "token_start": 195,
+   "token_count": 8,
+   "scalars": 85
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v43",
+  "kind": "text",
+  "title": "The wording of 70:43",
+  "source": "Quran 70:43",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:43",
+  "span": {
+   "surah": 70,
+   "ayah": 43,
+   "token_start": 203,
+   "token_count": 9,
+   "scalars": 82
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S070.v44",
+  "kind": "text",
+  "title": "The wording of 70:44",
+  "source": "Quran 70:44",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#70:44",
+  "span": {
+   "surah": 70,
+   "ayah": 44,
+   "token_start": 212,
+   "token_count": 10,
+   "scalars": 94
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

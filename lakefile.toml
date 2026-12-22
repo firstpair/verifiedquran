@@ -1,0 +1,5 @@
+name = "VerifiedQuran"
+defaultTargets = ["VerifiedQuran"]
+
+[[lean_lib]]
+name = "VerifiedQuran"

@@ -1,0 +1,63 @@
+[
+ {
+  "theorem": "Quran.S103.count",
+  "kind": "text",
+  "title": "Surah 103 has 3 numbered verses",
+  "source": "Quran 103:1-3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#103:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S103.v1",
+  "kind": "text",
+  "title": "The wording of 103:1",
+  "source": "Quran 103:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#103:1",
+  "span": {
+   "surah": 103,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": 11
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S103.v2",
+  "kind": "text",
+  "title": "The wording of 103:2",
+  "source": "Quran 103:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#103:2",
+  "span": {
+   "surah": 103,
+   "ayah": 2,
+   "token_start": 1,
+   "token_count": 4,
+   "scalars": 31
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S103.v3",
+  "kind": "text",
+  "title": "The wording of 103:3",
+  "source": "Quran 103:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#103:3",
+  "span": {
+   "surah": 103,
+   "ayah": 3,
+   "token_start": 5,
+   "token_count": 9,
+   "scalars": 106
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

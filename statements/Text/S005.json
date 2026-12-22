@@ -1,0 +1,2052 @@
+[
+ {
+  "theorem": "Quran.S005.count",
+  "kind": "text",
+  "title": "Surah 5 has 120 numbered verses",
+  "source": "Quran 5:1-120",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v1",
+  "kind": "text",
+  "title": "The wording of 5:1",
+  "source": "Quran 5:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:1",
+  "span": {
+   "surah": 5,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 25,
+   "scalars": 211
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v2",
+  "kind": "text",
+  "title": "The wording of 5:2",
+  "source": "Quran 5:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:2",
+  "span": {
+   "surah": 5,
+   "ayah": 2,
+   "token_start": 25,
+   "token_count": 58,
+   "scalars": 512
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v3",
+  "kind": "text",
+  "title": "The wording of 5:3",
+  "source": "Quran 5:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:3",
+  "span": {
+   "surah": 5,
+   "ayah": 3,
+   "token_start": 83,
+   "token_count": 66,
+   "scalars": 596
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v4",
+  "kind": "text",
+  "title": "The wording of 5:4",
+  "source": "Quran 5:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:4",
+  "span": {
+   "surah": 5,
+   "ayah": 4,
+   "token_start": 149,
+   "token_count": 36,
+   "scalars": 305
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v5",
+  "kind": "text",
+  "title": "The wording of 5:5",
+  "source": "Quran 5:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:5",
+  "span": {
+   "surah": 5,
+   "ayah": 5,
+   "token_start": 185,
+   "token_count": 46,
+   "scalars": 434
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v6",
+  "kind": "text",
+  "title": "The wording of 5:6",
+  "source": "Quran 5:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:6",
+  "span": {
+   "surah": 5,
+   "ayah": 6,
+   "token_start": 231,
+   "token_count": 64,
+   "scalars": 602
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v7",
+  "kind": "text",
+  "title": "The wording of 5:7",
+  "source": "Quran 5:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:7",
+  "span": {
+   "surah": 5,
+   "ayah": 7,
+   "token_start": 295,
+   "token_count": 21,
+   "scalars": 182
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v8",
+  "kind": "text",
+  "title": "The wording of 5:8",
+  "source": "Quran 5:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:8",
+  "span": {
+   "surah": 5,
+   "ayah": 8,
+   "token_start": 316,
+   "token_count": 30,
+   "scalars": 260
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v9",
+  "kind": "text",
+  "title": "The wording of 5:9",
+  "source": "Quran 5:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:9",
+  "span": {
+   "surah": 5,
+   "ayah": 9,
+   "token_start": 346,
+   "token_count": 11,
+   "scalars": 100
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v10",
+  "kind": "text",
+  "title": "The wording of 5:10",
+  "source": "Quran 5:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:10",
+  "span": {
+   "surah": 5,
+   "ayah": 10,
+   "token_start": 357,
+   "token_count": 7,
+   "scalars": 87
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v11",
+  "kind": "text",
+  "title": "The wording of 5:11",
+  "source": "Quran 5:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:11",
+  "span": {
+   "surah": 5,
+   "ayah": 11,
+   "token_start": 364,
+   "token_count": 25,
+   "scalars": 232
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v12",
+  "kind": "text",
+  "title": "The wording of 5:12",
+  "source": "Quran 5:12",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:12",
+  "span": {
+   "surah": 5,
+   "ayah": 12,
+   "token_start": 389,
+   "token_count": 49,
+   "scalars": 450
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v13",
+  "kind": "text",
+  "title": "The wording of 5:13",
+  "source": "Quran 5:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:13",
+  "span": {
+   "surah": 5,
+   "ayah": 13,
+   "token_start": 438,
+   "token_count": 37,
+   "scalars": 316
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v14",
+  "kind": "text",
+  "title": "The wording of 5:14",
+  "source": "Quran 5:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:14",
+  "span": {
+   "surah": 5,
+   "ayah": 14,
+   "token_start": 475,
+   "token_count": 26,
+   "scalars": 253
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v15",
+  "kind": "text",
+  "title": "The wording of 5:15",
+  "source": "Quran 5:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:15",
+  "span": {
+   "surah": 5,
+   "ayah": 15,
+   "token_start": 501,
+   "token_count": 24,
+   "scalars": 200
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v16",
+  "kind": "text",
+  "title": "The wording of 5:16",
+  "source": "Quran 5:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:16",
+  "span": {
+   "surah": 5,
+   "ayah": 16,
+   "token_start": 525,
+   "token_count": 18,
+   "scalars": 169
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v17",
+  "kind": "text",
+  "title": "The wording of 5:17",
+  "source": "Quran 5:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:17",
+  "span": {
+   "surah": 5,
+   "ayah": 17,
+   "token_start": 543,
+   "token_count": 46,
+   "scalars": 343
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v18",
+  "kind": "text",
+  "title": "The wording of 5:18",
+  "source": "Quran 5:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:18",
+  "span": {
+   "surah": 5,
+   "ayah": 18,
+   "token_start": 589,
+   "token_count": 35,
+   "scalars": 299
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v19",
+  "kind": "text",
+  "title": "The wording of 5:19",
+  "source": "Quran 5:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:19",
+  "span": {
+   "surah": 5,
+   "ayah": 19,
+   "token_start": 624,
+   "token_count": 30,
+   "scalars": 232
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v20",
+  "kind": "text",
+  "title": "The wording of 5:20",
+  "source": "Quran 5:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:20",
+  "span": {
+   "surah": 5,
+   "ayah": 20,
+   "token_start": 654,
+   "token_count": 22,
+   "scalars": 196
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v21",
+  "kind": "text",
+  "title": "The wording of 5:21",
+  "source": "Quran 5:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:21",
+  "span": {
+   "surah": 5,
+   "ayah": 21,
+   "token_start": 676,
+   "token_count": 14,
+   "scalars": 144
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v22",
+  "kind": "text",
+  "title": "The wording of 5:22",
+  "source": "Quran 5:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:22",
+  "span": {
+   "surah": 5,
+   "ayah": 22,
+   "token_start": 690,
+   "token_count": 17,
+   "scalars": 154
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v23",
+  "kind": "text",
+  "title": "The wording of 5:23",
+  "source": "Quran 5:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:23",
+  "span": {
+   "surah": 5,
+   "ayah": 23,
+   "token_start": 707,
+   "token_count": 22,
+   "scalars": 205
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v24",
+  "kind": "text",
+  "title": "The wording of 5:24",
+  "source": "Quran 5:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:24",
+  "span": {
+   "surah": 5,
+   "ayah": 24,
+   "token_start": 729,
+   "token_count": 17,
+   "scalars": 145
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v25",
+  "kind": "text",
+  "title": "The wording of 5:25",
+  "source": "Quran 5:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:25",
+  "span": {
+   "surah": 5,
+   "ayah": 25,
+   "token_start": 746,
+   "token_count": 14,
+   "scalars": 111
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v26",
+  "kind": "text",
+  "title": "The wording of 5:26",
+  "source": "Quran 5:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:26",
+  "span": {
+   "surah": 5,
+   "ayah": 26,
+   "token_start": 760,
+   "token_count": 17,
+   "scalars": 133
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v27",
+  "kind": "text",
+  "title": "The wording of 5:27",
+  "source": "Quran 5:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:27",
+  "span": {
+   "surah": 5,
+   "ayah": 27,
+   "token_start": 777,
+   "token_count": 26,
+   "scalars": 222
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v28",
+  "kind": "text",
+  "title": "The wording of 5:28",
+  "source": "Quran 5:28",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:28",
+  "span": {
+   "surah": 5,
+   "ayah": 28,
+   "token_start": 803,
+   "token_count": 17,
+   "scalars": 141
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v29",
+  "kind": "text",
+  "title": "The wording of 5:29",
+  "source": "Quran 5:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:29",
+  "span": {
+   "surah": 5,
+   "ayah": 29,
+   "token_start": 820,
+   "token_count": 14,
+   "scalars": 122
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v30",
+  "kind": "text",
+  "title": "The wording of 5:30",
+  "source": "Quran 5:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:30",
+  "span": {
+   "surah": 5,
+   "ayah": 30,
+   "token_start": 834,
+   "token_count": 9,
+   "scalars": 85
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v31",
+  "kind": "text",
+  "title": "The wording of 5:31",
+  "source": "Quran 5:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:31",
+  "span": {
+   "surah": 5,
+   "ayah": 31,
+   "token_start": 843,
+   "token_count": 27,
+   "scalars": 227
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v32",
+  "kind": "text",
+  "title": "The wording of 5:32",
+  "source": "Quran 5:32",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:32",
+  "span": {
+   "surah": 5,
+   "ayah": 32,
+   "token_start": 870,
+   "token_count": 41,
+   "scalars": 349
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v33",
+  "kind": "text",
+  "title": "The wording of 5:33",
+  "source": "Quran 5:33",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:33",
+  "span": {
+   "surah": 5,
+   "ayah": 33,
+   "token_start": 911,
+   "token_count": 36,
+   "scalars": 306
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v34",
+  "kind": "text",
+  "title": "The wording of 5:34",
+  "source": "Quran 5:34",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:34",
+  "span": {
+   "surah": 5,
+   "ayah": 34,
+   "token_start": 947,
+   "token_count": 14,
+   "scalars": 110
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v35",
+  "kind": "text",
+  "title": "The wording of 5:35",
+  "source": "Quran 5:35",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:35",
+  "span": {
+   "surah": 5,
+   "ayah": 35,
+   "token_start": 961,
+   "token_count": 13,
+   "scalars": 141
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v36",
+  "kind": "text",
+  "title": "The wording of 5:36",
+  "source": "Quran 5:36",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:36",
+  "span": {
+   "surah": 5,
+   "ayah": 36,
+   "token_start": 974,
+   "token_count": 25,
+   "scalars": 194
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v37",
+  "kind": "text",
+  "title": "The wording of 5:37",
+  "source": "Quran 5:37",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:37",
+  "span": {
+   "surah": 5,
+   "ayah": 37,
+   "token_start": 999,
+   "token_count": 13,
+   "scalars": 100
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v38",
+  "kind": "text",
+  "title": "The wording of 5:38",
+  "source": "Quran 5:38",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:38",
+  "span": {
+   "surah": 5,
+   "ayah": 38,
+   "token_start": 1012,
+   "token_count": 14,
+   "scalars": 131
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v39",
+  "kind": "text",
+  "title": "The wording of 5:39",
+  "source": "Quran 5:39",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:39",
+  "span": {
+   "surah": 5,
+   "ayah": 39,
+   "token_start": 1026,
+   "token_count": 15,
+   "scalars": 110
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v40",
+  "kind": "text",
+  "title": "The wording of 5:40",
+  "source": "Quran 5:40",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:40",
+  "span": {
+   "surah": 5,
+   "ayah": 40,
+   "token_start": 1041,
+   "token_count": 20,
+   "scalars": 158
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v41",
+  "kind": "text",
+  "title": "The wording of 5:41",
+  "source": "Quran 5:41",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:41",
+  "span": {
+   "surah": 5,
+   "ayah": 41,
+   "token_start": 1061,
+   "token_count": 76,
+   "scalars": 617
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v42",
+  "kind": "text",
+  "title": "The wording of 5:42",
+  "source": "Quran 5:42",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:42",
+  "span": {
+   "surah": 5,
+   "ayah": 42,
+   "token_start": 1137,
+   "token_count": 30,
+   "scalars": 248
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v43",
+  "kind": "text",
+  "title": "The wording of 5:43",
+  "source": "Quran 5:43",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:43",
+  "span": {
+   "surah": 5,
+   "ayah": 43,
+   "token_start": 1167,
+   "token_count": 16,
+   "scalars": 151
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v44",
+  "kind": "text",
+  "title": "The wording of 5:44",
+  "source": "Quran 5:44",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:44",
+  "span": {
+   "surah": 5,
+   "ayah": 44,
+   "token_start": 1183,
+   "token_count": 44,
+   "scalars": 405
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v45",
+  "kind": "text",
+  "title": "The wording of 5:45",
+  "source": "Quran 5:45",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:45",
+  "span": {
+   "surah": 5,
+   "ayah": 45,
+   "token_start": 1227,
+   "token_count": 33,
+   "scalars": 301
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v46",
+  "kind": "text",
+  "title": "The wording of 5:46",
+  "source": "Quran 5:46",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:46",
+  "span": {
+   "surah": 5,
+   "ayah": 46,
+   "token_start": 1260,
+   "token_count": 27,
+   "scalars": 252
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v47",
+  "kind": "text",
+  "title": "The wording of 5:47",
+  "source": "Quran 5:47",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:47",
+  "span": {
+   "surah": 5,
+   "ayah": 47,
+   "token_start": 1287,
+   "token_count": 17,
+   "scalars": 141
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v48",
+  "kind": "text",
+  "title": "The wording of 5:48",
+  "source": "Quran 5:48",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:48",
+  "span": {
+   "surah": 5,
+   "ayah": 48,
+   "token_start": 1304,
+   "token_count": 57,
+   "scalars": 495
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v49",
+  "kind": "text",
+  "title": "The wording of 5:49",
+  "source": "Quran 5:49",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:49",
+  "span": {
+   "surah": 5,
+   "ayah": 49,
+   "token_start": 1361,
+   "token_count": 35,
+   "scalars": 288
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v50",
+  "kind": "text",
+  "title": "The wording of 5:50",
+  "source": "Quran 5:50",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:50",
+  "span": {
+   "surah": 5,
+   "ayah": 50,
+   "token_start": 1396,
+   "token_count": 11,
+   "scalars": 97
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v51",
+  "kind": "text",
+  "title": "The wording of 5:51",
+  "source": "Quran 5:51",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:51",
+  "span": {
+   "surah": 5,
+   "ayah": 51,
+   "token_start": 1407,
+   "token_count": 26,
+   "scalars": 230
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v52",
+  "kind": "text",
+  "title": "The wording of 5:52",
+  "source": "Quran 5:52",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:52",
+  "span": {
+   "surah": 5,
+   "ayah": 52,
+   "token_start": 1433,
+   "token_count": 29,
+   "scalars": 245
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v53",
+  "kind": "text",
+  "title": "The wording of 5:53",
+  "source": "Quran 5:53",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:53",
+  "span": {
+   "surah": 5,
+   "ayah": 53,
+   "token_start": 1462,
+   "token_count": 17,
+   "scalars": 176
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v54",
+  "kind": "text",
+  "title": "The wording of 5:54",
+  "source": "Quran 5:54",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:54",
+  "span": {
+   "surah": 5,
+   "ayah": 54,
+   "token_start": 1479,
+   "token_count": 39,
+   "scalars": 339
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v55",
+  "kind": "text",
+  "title": "The wording of 5:55",
+  "source": "Quran 5:55",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:55",
+  "span": {
+   "surah": 5,
+   "ayah": 55,
+   "token_start": 1518,
+   "token_count": 13,
+   "scalars": 139
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v56",
+  "kind": "text",
+  "title": "The wording of 5:56",
+  "source": "Quran 5:56",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:56",
+  "span": {
+   "surah": 5,
+   "ayah": 56,
+   "token_start": 1531,
+   "token_count": 11,
+   "scalars": 102
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v57",
+  "kind": "text",
+  "title": "The wording of 5:57",
+  "source": "Quran 5:57",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:57",
+  "span": {
+   "surah": 5,
+   "ayah": 57,
+   "token_start": 1542,
+   "token_count": 24,
+   "scalars": 226
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v58",
+  "kind": "text",
+  "title": "The wording of 5:58",
+  "source": "Quran 5:58",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:58",
+  "span": {
+   "surah": 5,
+   "ayah": 58,
+   "token_start": 1566,
+   "token_count": 13,
+   "scalars": 114
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v59",
+  "kind": "text",
+  "title": "The wording of 5:59",
+  "source": "Quran 5:59",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:59",
+  "span": {
+   "surah": 5,
+   "ayah": 59,
+   "token_start": 1579,
+   "token_count": 20,
+   "scalars": 169
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v60",
+  "kind": "text",
+  "title": "The wording of 5:60",
+  "source": "Quran 5:60",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:60",
+  "span": {
+   "surah": 5,
+   "ayah": 60,
+   "token_start": 1599,
+   "token_count": 29,
+   "scalars": 243
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v61",
+  "kind": "text",
+  "title": "The wording of 5:61",
+  "source": "Quran 5:61",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:61",
+  "span": {
+   "surah": 5,
+   "ayah": 61,
+   "token_start": 1628,
+   "token_count": 17,
+   "scalars": 144
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v62",
+  "kind": "text",
+  "title": "The wording of 5:62",
+  "source": "Quran 5:62",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:62",
+  "span": {
+   "surah": 5,
+   "ayah": 62,
+   "token_start": 1645,
+   "token_count": 14,
+   "scalars": 129
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v63",
+  "kind": "text",
+  "title": "The wording of 5:63",
+  "source": "Quran 5:63",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:63",
+  "span": {
+   "surah": 5,
+   "ayah": 63,
+   "token_start": 1659,
+   "token_count": 14,
+   "scalars": 138
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v64",
+  "kind": "text",
+  "title": "The wording of 5:64",
+  "source": "Quran 5:64",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:64",
+  "span": {
+   "surah": 5,
+   "ayah": 64,
+   "token_start": 1673,
+   "token_count": 54,
+   "scalars": 465
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v65",
+  "kind": "text",
+  "title": "The wording of 5:65",
+  "source": "Quran 5:65",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:65",
+  "span": {
+   "surah": 5,
+   "ayah": 65,
+   "token_start": 1727,
+   "token_count": 12,
+   "scalars": 135
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v66",
+  "kind": "text",
+  "title": "The wording of 5:66",
+  "source": "Quran 5:66",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:66",
+  "span": {
+   "surah": 5,
+   "ayah": 66,
+   "token_start": 1739,
+   "token_count": 26,
+   "scalars": 227
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v67",
+  "kind": "text",
+  "title": "The wording of 5:67",
+  "source": "Quran 5:67",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:67",
+  "span": {
+   "surah": 5,
+   "ayah": 67,
+   "token_start": 1765,
+   "token_count": 28,
+   "scalars": 211
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v68",
+  "kind": "text",
+  "title": "The wording of 5:68",
+  "source": "Quran 5:68",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:68",
+  "span": {
+   "surah": 5,
+   "ayah": 68,
+   "token_start": 1793,
+   "token_count": 32,
+   "scalars": 278
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v69",
+  "kind": "text",
+  "title": "The wording of 5:69",
+  "source": "Quran 5:69",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:69",
+  "span": {
+   "surah": 5,
+   "ayah": 69,
+   "token_start": 1825,
+   "token_count": 20,
+   "scalars": 194
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v70",
+  "kind": "text",
+  "title": "The wording of 5:70",
+  "source": "Quran 5:70",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:70",
+  "span": {
+   "surah": 5,
+   "ayah": 70,
+   "token_start": 1845,
+   "token_count": 20,
+   "scalars": 187
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v71",
+  "kind": "text",
+  "title": "The wording of 5:71",
+  "source": "Quran 5:71",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:71",
+  "span": {
+   "surah": 5,
+   "ayah": 71,
+   "token_start": 1865,
+   "token_count": 20,
+   "scalars": 170
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v72",
+  "kind": "text",
+  "title": "The wording of 5:72",
+  "source": "Quran 5:72",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:72",
+  "span": {
+   "surah": 5,
+   "ayah": 72,
+   "token_start": 1885,
+   "token_count": 36,
+   "scalars": 299
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v73",
+  "kind": "text",
+  "title": "The wording of 5:73",
+  "source": "Quran 5:73",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:73",
+  "span": {
+   "surah": 5,
+   "ayah": 73,
+   "token_start": 1921,
+   "token_count": 27,
+   "scalars": 215
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v74",
+  "kind": "text",
+  "title": "The wording of 5:74",
+  "source": "Quran 5:74",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:74",
+  "span": {
+   "surah": 5,
+   "ayah": 74,
+   "token_start": 1948,
+   "token_count": 9,
+   "scalars": 82
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v75",
+  "kind": "text",
+  "title": "The wording of 5:75",
+  "source": "Quran 5:75",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:75",
+  "span": {
+   "surah": 5,
+   "ayah": 75,
+   "token_start": 1957,
+   "token_count": 27,
+   "scalars": 214
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v76",
+  "kind": "text",
+  "title": "The wording of 5:76",
+  "source": "Quran 5:76",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:76",
+  "span": {
+   "surah": 5,
+   "ayah": 76,
+   "token_start": 1984,
+   "token_count": 17,
+   "scalars": 120
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v77",
+  "kind": "text",
+  "title": "The wording of 5:77",
+  "source": "Quran 5:77",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:77",
+  "span": {
+   "surah": 5,
+   "ayah": 77,
+   "token_start": 2001,
+   "token_count": 23,
+   "scalars": 192
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v78",
+  "kind": "text",
+  "title": "The wording of 5:78",
+  "source": "Quran 5:78",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:78",
+  "span": {
+   "surah": 5,
+   "ayah": 78,
+   "token_start": 2024,
+   "token_count": 18,
+   "scalars": 148
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v79",
+  "kind": "text",
+  "title": "The wording of 5:79",
+  "source": "Quran 5:79",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:79",
+  "span": {
+   "surah": 5,
+   "ayah": 79,
+   "token_start": 2042,
+   "token_count": 11,
+   "scalars": 85
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v80",
+  "kind": "text",
+  "title": "The wording of 5:80",
+  "source": "Quran 5:80",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:80",
+  "span": {
+   "surah": 5,
+   "ayah": 80,
+   "token_start": 2053,
+   "token_count": 20,
+   "scalars": 167
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v81",
+  "kind": "text",
+  "title": "The wording of 5:81",
+  "source": "Quran 5:81",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:81",
+  "span": {
+   "surah": 5,
+   "ayah": 81,
+   "token_start": 2073,
+   "token_count": 15,
+   "scalars": 148
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v82",
+  "kind": "text",
+  "title": "The wording of 5:82",
+  "source": "Quran 5:82",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:82",
+  "span": {
+   "surah": 5,
+   "ayah": 82,
+   "token_start": 2088,
+   "token_count": 29,
+   "scalars": 282
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v83",
+  "kind": "text",
+  "title": "The wording of 5:83",
+  "source": "Quran 5:83",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:83",
+  "span": {
+   "surah": 5,
+   "ayah": 83,
+   "token_start": 2117,
+   "token_count": 22,
+   "scalars": 188
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v84",
+  "kind": "text",
+  "title": "The wording of 5:84",
+  "source": "Quran 5:84",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:84",
+  "span": {
+   "surah": 5,
+   "ayah": 84,
+   "token_start": 2139,
+   "token_count": 16,
+   "scalars": 130
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v85",
+  "kind": "text",
+  "title": "The wording of 5:85",
+  "source": "Quran 5:85",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:85",
+  "span": {
+   "surah": 5,
+   "ayah": 85,
+   "token_start": 2155,
+   "token_count": 15,
+   "scalars": 138
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v86",
+  "kind": "text",
+  "title": "The wording of 5:86",
+  "source": "Quran 5:86",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:86",
+  "span": {
+   "surah": 5,
+   "ayah": 86,
+   "token_start": 2170,
+   "token_count": 7,
+   "scalars": 87
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v87",
+  "kind": "text",
+  "title": "The wording of 5:87",
+  "source": "Quran 5:87",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:87",
+  "span": {
+   "surah": 5,
+   "ayah": 87,
+   "token_start": 2177,
+   "token_count": 18,
+   "scalars": 153
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v88",
+  "kind": "text",
+  "title": "The wording of 5:88",
+  "source": "Quran 5:88",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:88",
+  "span": {
+   "surah": 5,
+   "ayah": 88,
+   "token_start": 2195,
+   "token_count": 13,
+   "scalars": 110
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v89",
+  "kind": "text",
+  "title": "The wording of 5:89",
+  "source": "Quran 5:89",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:89",
+  "span": {
+   "surah": 5,
+   "ayah": 89,
+   "token_start": 2208,
+   "token_count": 50,
+   "scalars": 457
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v90",
+  "kind": "text",
+  "title": "The wording of 5:90",
+  "source": "Quran 5:90",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:90",
+  "span": {
+   "surah": 5,
+   "ayah": 90,
+   "token_start": 2258,
+   "token_count": 15,
+   "scalars": 171
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v91",
+  "kind": "text",
+  "title": "The wording of 5:91",
+  "source": "Quran 5:91",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:91",
+  "span": {
+   "surah": 5,
+   "ayah": 91,
+   "token_start": 2273,
+   "token_count": 21,
+   "scalars": 190
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v92",
+  "kind": "text",
+  "title": "The wording of 5:92",
+  "source": "Quran 5:92",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:92",
+  "span": {
+   "surah": 5,
+   "ayah": 92,
+   "token_start": 2294,
+   "token_count": 14,
+   "scalars": 143
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v93",
+  "kind": "text",
+  "title": "The wording of 5:93",
+  "source": "Quran 5:93",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:93",
+  "span": {
+   "surah": 5,
+   "ayah": 93,
+   "token_start": 2308,
+   "token_count": 25,
+   "scalars": 245
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v94",
+  "kind": "text",
+  "title": "The wording of 5:94",
+  "source": "Quran 5:94",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:94",
+  "span": {
+   "surah": 5,
+   "ayah": 94,
+   "token_start": 2333,
+   "token_count": 24,
+   "scalars": 227
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v95",
+  "kind": "text",
+  "title": "The wording of 5:95",
+  "source": "Quran 5:95",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:95",
+  "span": {
+   "surah": 5,
+   "ayah": 95,
+   "token_start": 2357,
+   "token_count": 54,
+   "scalars": 429
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v96",
+  "kind": "text",
+  "title": "The wording of 5:96",
+  "source": "Quran 5:96",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:96",
+  "span": {
+   "surah": 5,
+   "ayah": 96,
+   "token_start": 2411,
+   "token_count": 22,
+   "scalars": 191
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v97",
+  "kind": "text",
+  "title": "The wording of 5:97",
+  "source": "Quran 5:97",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:97",
+  "span": {
+   "surah": 5,
+   "ayah": 97,
+   "token_start": 2433,
+   "token_count": 29,
+   "scalars": 252
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v98",
+  "kind": "text",
+  "title": "The wording of 5:98",
+  "source": "Quran 5:98",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:98",
+  "span": {
+   "surah": 5,
+   "ayah": 98,
+   "token_start": 2462,
+   "token_count": 9,
+   "scalars": 77
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v99",
+  "kind": "text",
+  "title": "The wording of 5:99",
+  "source": "Quran 5:99",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:99",
+  "span": {
+   "surah": 5,
+   "ayah": 99,
+   "token_start": 2471,
+   "token_count": 12,
+   "scalars": 93
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v100",
+  "kind": "text",
+  "title": "The wording of 5:100",
+  "source": "Quran 5:100",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:100",
+  "span": {
+   "surah": 5,
+   "ayah": 100,
+   "token_start": 2483,
+   "token_count": 16,
+   "scalars": 153
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v101",
+  "kind": "text",
+  "title": "The wording of 5:101",
+  "source": "Quran 5:101",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:101",
+  "span": {
+   "surah": 5,
+   "ayah": 101,
+   "token_start": 2499,
+   "token_count": 26,
+   "scalars": 216
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v102",
+  "kind": "text",
+  "title": "The wording of 5:102",
+  "source": "Quran 5:102",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:102",
+  "span": {
+   "surah": 5,
+   "ayah": 102,
+   "token_start": 2525,
+   "token_count": 9,
+   "scalars": 73
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v103",
+  "kind": "text",
+  "title": "The wording of 5:103",
+  "source": "Quran 5:103",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:103",
+  "span": {
+   "surah": 5,
+   "ayah": 103,
+   "token_start": 2534,
+   "token_count": 23,
+   "scalars": 181
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v104",
+  "kind": "text",
+  "title": "The wording of 5:104",
+  "source": "Quran 5:104",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:104",
+  "span": {
+   "surah": 5,
+   "ayah": 104,
+   "token_start": 2557,
+   "token_count": 25,
+   "scalars": 209
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v105",
+  "kind": "text",
+  "title": "The wording of 5:105",
+  "source": "Quran 5:105",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:105",
+  "span": {
+   "surah": 5,
+   "ayah": 105,
+   "token_start": 2582,
+   "token_count": 21,
+   "scalars": 184
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v106",
+  "kind": "text",
+  "title": "The wording of 5:106",
+  "source": "Quran 5:106",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:106",
+  "span": {
+   "surah": 5,
+   "ayah": 106,
+   "token_start": 2603,
+   "token_count": 53,
+   "scalars": 458
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v107",
+  "kind": "text",
+  "title": "The wording of 5:107",
+  "source": "Quran 5:107",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:107",
+  "span": {
+   "surah": 5,
+   "ayah": 107,
+   "token_start": 2656,
+   "token_count": 26,
+   "scalars": 270
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v108",
+  "kind": "text",
+  "title": "The wording of 5:108",
+  "source": "Quran 5:108",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:108",
+  "span": {
+   "surah": 5,
+   "ayah": 108,
+   "token_start": 2682,
+   "token_count": 24,
+   "scalars": 212
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v109",
+  "kind": "text",
+  "title": "The wording of 5:109",
+  "source": "Quran 5:109",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:109",
+  "span": {
+   "surah": 5,
+   "ayah": 109,
+   "token_start": 2706,
+   "token_count": 18,
+   "scalars": 130
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v110",
+  "kind": "text",
+  "title": "The wording of 5:110",
+  "source": "Quran 5:110",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:110",
+  "span": {
+   "surah": 5,
+   "ayah": 110,
+   "token_start": 2724,
+   "token_count": 68,
+   "scalars": 597
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v111",
+  "kind": "text",
+  "title": "The wording of 5:111",
+  "source": "Quran 5:111",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:111",
+  "span": {
+   "surah": 5,
+   "ayah": 111,
+   "token_start": 2792,
+   "token_count": 13,
+   "scalars": 127
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v112",
+  "kind": "text",
+  "title": "The wording of 5:112",
+  "source": "Quran 5:112",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:112",
+  "span": {
+   "surah": 5,
+   "ayah": 112,
+   "token_start": 2805,
+   "token_count": 22,
+   "scalars": 181
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v113",
+  "kind": "text",
+  "title": "The wording of 5:113",
+  "source": "Quran 5:113",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:113",
+  "span": {
+   "surah": 5,
+   "ayah": 113,
+   "token_start": 2827,
+   "token_count": 15,
+   "scalars": 135
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v114",
+  "kind": "text",
+  "title": "The wording of 5:114",
+  "source": "Quran 5:114",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:114",
+  "span": {
+   "surah": 5,
+   "ayah": 114,
+   "token_start": 2842,
+   "token_count": 23,
+   "scalars": 204
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v115",
+  "kind": "text",
+  "title": "The wording of 5:115",
+  "source": "Quran 5:115",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:115",
+  "span": {
+   "surah": 5,
+   "ayah": 115,
+   "token_start": 2865,
+   "token_count": 18,
+   "scalars": 157
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v116",
+  "kind": "text",
+  "title": "The wording of 5:116",
+  "source": "Quran 5:116",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:116",
+  "span": {
+   "surah": 5,
+   "ayah": 116,
+   "token_start": 2883,
+   "token_count": 48,
+   "scalars": 337
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v117",
+  "kind": "text",
+  "title": "The wording of 5:117",
+  "source": "Quran 5:117",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:117",
+  "span": {
+   "surah": 5,
+   "ayah": 117,
+   "token_start": 2931,
+   "token_count": 32,
+   "scalars": 239
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v118",
+  "kind": "text",
+  "title": "The wording of 5:118",
+  "source": "Quran 5:118",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:118",
+  "span": {
+   "surah": 5,
+   "ayah": 118,
+   "token_start": 2963,
+   "token_count": 12,
+   "scalars": 101
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v119",
+  "kind": "text",
+  "title": "The wording of 5:119",
+  "source": "Quran 5:119",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:119",
+  "span": {
+   "surah": 5,
+   "ayah": 119,
+   "token_start": 2975,
+   "token_count": 27,
+   "scalars": 220
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S005.v120",
+  "kind": "text",
+  "title": "The wording of 5:120",
+  "source": "Quran 5:120",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:120",
+  "span": {
+   "surah": 5,
+   "ayah": 120,
+   "token_start": 3002,
+   "token_count": 12,
+   "scalars": 94
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]

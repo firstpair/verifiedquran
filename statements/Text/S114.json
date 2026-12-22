@@ -1,0 +1,114 @@
+[
+ {
+  "theorem": "Quran.S114.count",
+  "kind": "text",
+  "title": "Surah 114 has 6 numbered verses",
+  "source": "Quran 114:1-6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:1",
+  "note": "The count follows the numbering printed in the witness. An invocation printed before verse 1 is outside it.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S114.v1",
+  "kind": "text",
+  "title": "The wording of 114:1",
+  "source": "Quran 114:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:1",
+  "span": {
+   "surah": 114,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 4,
+   "scalars": 29
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S114.v2",
+  "kind": "text",
+  "title": "The wording of 114:2",
+  "source": "Quran 114:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:2",
+  "span": {
+   "surah": 114,
+   "ayah": 2,
+   "token_start": 4,
+   "token_count": 2,
+   "scalars": 15
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S114.v3",
+  "kind": "text",
+  "title": "The wording of 114:3",
+  "source": "Quran 114:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:3",
+  "span": {
+   "surah": 114,
+   "ayah": 3,
+   "token_start": 6,
+   "token_count": 2,
+   "scalars": 17
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S114.v4",
+  "kind": "text",
+  "title": "The wording of 114:4",
+  "source": "Quran 114:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:4",
+  "span": {
+   "surah": 114,
+   "ayah": 4,
+   "token_start": 8,
+   "token_count": 4,
+   "scalars": 34
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S114.v5",
+  "kind": "text",
+  "title": "The wording of 114:5",
+  "source": "Quran 114:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:5",
+  "span": {
+   "surah": 114,
+   "ayah": 5,
+   "token_start": 12,
+   "token_count": 5,
+   "scalars": 39
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ },
+ {
+  "theorem": "Quran.S114.v6",
+  "kind": "text",
+  "title": "The wording of 114:6",
+  "source": "Quran 114:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#114:6",
+  "span": {
+   "surah": 114,
+   "ayah": 6,
+   "token_start": 17,
+   "token_count": 3,
+   "scalars": 26
+  },
+  "note": "The verse at this position in the surah is exactly these tokens, in the order the witness prints them.",
+  "entities": []
+ }
+]
