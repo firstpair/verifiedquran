@@ -38,7 +38,7 @@ Kernel acceptance establishes the translated statements under the listed axioms 
 
 The two binaries are the same files used by the Verified Bible and Verified Talmud workers. [Dockerfile](Dockerfile) builds the worker image from a context holding the Lean release archive, the `antt` folder of the Rattle checkout (`lib` and `mathlib/tools`) and a `bin` folder with the two binaries. Each batch manifest records the SHA-256 of every tool it used.
 
-The layout driver (`check_parallel.py`, `kernel_pair.py`, `quoted_check.py`, `lean_strings.py`, `quote_project.py`) comes from the [layout tools](https://github.com/alexy/rattle/tree/main/antt/mathlib/tools) and is not vendored here. Put those five files in `AnTT/worker` to translate new modules. `AnTT/replay.py` needs none of them.
+The layout driver (`check_parallel.py`, `kernel_pair.py`, `quoted_check.py`, `lean_strings.py`, `quote_project.py`) is the one the Verified Bible and Verified Talmud workers use. It derives from Rattle's `mathlib/tools/check.py` and is not vendored here. Put those five files in `AnTT/worker` to translate new modules. Each batch manifest records their SHA-256. `AnTT/replay.py` needs none of them.
 
 ## Translate a new module
 
