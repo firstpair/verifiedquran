@@ -1,0 +1,29 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S108-a2 : List String
+Quran-S108-a2 = [ "فَصَلِّ", "لِرَبِّكَ", "وَٱنْحَرْ" ]
+
+abbrev pub Quran-S108-a1 : List String
+Quran-S108-a1 = [ "إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ" ]
+
+abbrev pub Quran-S108-a3 : List String
+Quran-S108-a3 = [ "إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs = [ Quran-S108-a1, Quran-S108-a2, Quran-S108-a3 ]
+
+pub Quran-S108-v3 : get? ayahs 2 ≡ some [ "إِنَّ", "شَانِئَكَ", "هُوَ", "ٱلْأَبْتَرُ" ]
+Quran-S108-v3 = rfl
+
+pub Quran-S108-v2 : get? ayahs 1 ≡ some [ "فَصَلِّ", "لِرَبِّكَ", "وَٱنْحَرْ" ]
+Quran-S108-v2 = rfl
+
+pub Quran-S108-count : length ayahs ≡ 3
+Quran-S108-count = rfl
+
+pub Quran-S108-v1 : get? ayahs 0 ≡ some [ "إِنَّآ", "أَعْطَيْنَـٰكَ", "ٱلْكَوْثَرَ" ]
+Quran-S108-v1 = rfl

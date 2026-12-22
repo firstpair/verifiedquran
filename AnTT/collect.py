@@ -44,7 +44,7 @@ def locate(text, name):
 
 def main():
     store = OUT / "store"
-    batches = OUT / "batches"
+    batches = OUT / "translated"
     store.mkdir(parents=True, exist_ok=True)
     batches.mkdir(exist_ok=True)
     theorems, totals = {}, {"batches": 0, "targets": 0, "items": 0}
@@ -106,13 +106,13 @@ def main():
         totals["batches"] += 1
         totals["targets"] += len(receipt["targets"])
         totals["items"] += receipt["items"]
-    (OUT / "theorems.json").write_text(json.dumps(dict(sorted(theorems.items())), ensure_ascii=False, indent=0) + "\n")
+    (OUT / "translated" / "theorems.json").write_text(json.dumps(dict(sorted(theorems.items())), ensure_ascii=False, indent=0) + "\n")
     by_axioms = {}
     for t in theorems.values():
         key = t["axioms"] if isinstance(t["axioms"], str) else json.dumps(t["axioms"])
         by_axioms[key] = by_axioms.get(key, 0) + 1
     summary = {**totals, "store_files": sum(1 for _ in store.glob("*/*")), "by_axioms": by_axioms}
-    (OUT / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
+    (OUT / "translated" / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     print(json.dumps(summary))
 
 

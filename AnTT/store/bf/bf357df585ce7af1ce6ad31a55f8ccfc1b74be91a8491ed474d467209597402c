@@ -1,0 +1,464 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-cons, List-cons-con, List-length as length, Option-some-con as
+    some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S053-a62 : List String
+Quran-S053-a62 = [ "فَٱسْجُدُوا۟", "لِلَّهِ", "وَٱعْبُدُوا۟", "۩" ]
+
+abbrev pub Quran-S053-a7 : List String
+Quran-S053-a7 = [ "وَهُوَ", "بِٱلْأُفُقِ", "ٱلْأَعْلَىٰ" ]
+
+abbrev pub Quran-S053-a59 : List String
+Quran-S053-a59 = [ "أَفَمِنْ", "هَـٰذَا", "ٱلْحَدِيثِ", "تَعْجَبُونَ" ]
+
+abbrev pub Quran-S053-a60 : List String
+Quran-S053-a60 = [ "وَتَضْحَكُونَ", "وَلَا", "تَبْكُونَ" ]
+
+abbrev pub Quran-S053-a61 : List String
+Quran-S053-a61 = [ "وَأَنتُمْ", "سَـٰمِدُونَ" ]
+
+abbrev pub Quran-S053-a55 : List String
+Quran-S053-a55 = [ "فَبِأَىِّ", "ءَالَآءِ", "رَبِّكَ", "تَتَمَارَىٰ" ]
+
+abbrev pub Quran-S053-a56 : List String
+Quran-S053-a56 = [ "هَـٰذَا", "نَذِيرٌ", "مِّنَ", "ٱلنُّذُرِ", "ٱلْأُولَىٰٓ" ]
+
+abbrev pub Quran-S053-a57 : List String
+Quran-S053-a57 = [ "أَزِفَتِ", "ٱلْـَٔازِفَةُ" ]
+
+abbrev pub Quran-S053-a58 : List String
+Quran-S053-a58 = [ "لَيْسَ", "لَهَا", "مِن", "دُونِ", "ٱللَّهِ", "كَاشِفَةٌ" ]
+
+abbrev pub Quran-S053-a51 : List String
+Quran-S053-a51 = [ "وَثَمُودَا۟", "فَمَآ", "أَبْقَىٰ" ]
+
+abbrev pub Quran-S053-a52 : List String
+Quran-S053-a52 =
+  [ "وَقَوْمَ", "نُوحٍ", "مِّن", "قَبْلُ", "ۖ", "إِنَّهُمْ", "كَانُوا۟", "هُمْ", "أَظْلَمَ",
+  "وَأَطْغَىٰ" ]
+
+abbrev pub Quran-S053-a53 : List String
+Quran-S053-a53 = [ "وَٱلْمُؤْتَفِكَةَ", "أَهْوَىٰ" ]
+
+abbrev pub Quran-S053-a54 : List String
+Quran-S053-a54 = [ "فَغَشَّىٰهَا", "مَا", "غَشَّىٰ" ]
+
+abbrev pub Quran-S053-a47 : List String
+Quran-S053-a47 = [ "وَأَنَّ", "عَلَيْهِ", "ٱلنَّشْأَةَ", "ٱلْأُخْرَىٰ" ]
+
+abbrev pub Quran-S053-a48 : List String
+Quran-S053-a48 = [ "وَأَنَّهُۥ", "هُوَ", "أَغْنَىٰ", "وَأَقْنَىٰ" ]
+
+abbrev pub Quran-S053-a49 : List String
+Quran-S053-a49 = [ "وَأَنَّهُۥ", "هُوَ", "رَبُّ", "ٱلشِّعْرَىٰ" ]
+
+abbrev pub Quran-S053-a50 : List String
+Quran-S053-a50 = [ "وَأَنَّهُۥٓ", "أَهْلَكَ", "عَادًا", "ٱلْأُولَىٰ" ]
+
+abbrev pub Quran-S053-a43 : List String
+Quran-S053-a43 = [ "وَأَنَّهُۥ", "هُوَ", "أَضْحَكَ", "وَأَبْكَىٰ" ]
+
+abbrev pub Quran-S053-a44 : List String
+Quran-S053-a44 = [ "وَأَنَّهُۥ", "هُوَ", "أَمَاتَ", "وَأَحْيَا" ]
+
+abbrev pub Quran-S053-a45 : List String
+Quran-S053-a45 = [ "وَأَنَّهُۥ", "خَلَقَ", "ٱلزَّوْجَيْنِ", "ٱلذَّكَرَ", "وَٱلْأُنثَىٰ" ]
+
+abbrev pub Quran-S053-a46 : List String
+Quran-S053-a46 = [ "مِن", "نُّطْفَةٍ", "إِذَا", "تُمْنَىٰ" ]
+
+abbrev pub Quran-S053-a39 : List String
+Quran-S053-a39 = [ "وَأَن", "لَّيْسَ", "لِلْإِنسَـٰنِ", "إِلَّا", "مَا", "سَعَىٰ" ]
+
+abbrev pub Quran-S053-a40 : List String
+Quran-S053-a40 = [ "وَأَنَّ", "سَعْيَهُۥ", "سَوْفَ", "يُرَىٰ" ]
+
+abbrev pub Quran-S053-a41 : List String
+Quran-S053-a41 = [ "ثُمَّ", "يُجْزَىٰهُ", "ٱلْجَزَآءَ", "ٱلْأَوْفَىٰ" ]
+
+abbrev pub Quran-S053-a42 : List String
+Quran-S053-a42 = [ "وَأَنَّ", "إِلَىٰ", "رَبِّكَ", "ٱلْمُنتَهَىٰ" ]
+
+abbrev pub Quran-S053-a32 : List String
+Quran-S053-a32 =
+  [ "ٱلَّذِينَ", "يَجْتَنِبُونَ", "كَبَـٰٓئِرَ", "ٱلْإِثْمِ", "وَٱلْفَوَٰحِشَ", "إِلَّا",
+  "ٱللَّمَمَ", "ۚ", "إِنَّ", "رَبَّكَ", "وَٰسِعُ", "ٱلْمَغْفِرَةِ", "ۚ", "هُوَ", "أَعْلَمُ",
+  "بِكُمْ", "إِذْ", "أَنشَأَكُم", "مِّنَ", "ٱلْأَرْضِ", "وَإِذْ", "أَنتُمْ", "أَجِنَّةٌ", "فِى",
+  "بُطُونِ", "أُمَّهَـٰتِكُمْ", "ۖ", "فَلَا", "تُزَكُّوٓا۟", "أَنفُسَكُمْ", "ۖ", "هُوَ", "أَعْلَمُ",
+  "بِمَنِ", "ٱتَّقَىٰٓ" ]
+
+abbrev pub Quran-S053-a33 : List String
+Quran-S053-a33 = [ "أَفَرَءَيْتَ", "ٱلَّذِى", "تَوَلَّىٰ" ]
+
+abbrev pub Quran-S053-a34 : List String
+Quran-S053-a34 = [ "وَأَعْطَىٰ", "قَلِيلًا", "وَأَكْدَىٰٓ" ]
+
+abbrev pub Quran-S053-a35 : List String
+Quran-S053-a35 = [ "أَعِندَهُۥ", "عِلْمُ", "ٱلْغَيْبِ", "فَهُوَ", "يَرَىٰٓ" ]
+
+abbrev pub Quran-S053-a36 : List String
+Quran-S053-a36 = [ "أَمْ", "لَمْ", "يُنَبَّأْ", "بِمَا", "فِى", "صُحُفِ", "مُوسَىٰ" ]
+
+abbrev pub Quran-S053-a37 : List String
+Quran-S053-a37 = [ "وَإِبْرَٰهِيمَ", "ٱلَّذِى", "وَفَّىٰٓ" ]
+
+abbrev pub Quran-S053-a38 : List String
+Quran-S053-a38 = [ "أَلَّا", "تَزِرُ", "وَازِرَةٌ", "وِزْرَ", "أُخْرَىٰ" ]
+
+abbrev pub Quran-S053-a28 : List String
+Quran-S053-a28 =
+  [ "وَمَا", "لَهُم", "بِهِۦ", "مِنْ", "عِلْمٍ", "ۖ", "إِن", "يَتَّبِعُونَ", "إِلَّا", "ٱلظَّنَّ",
+  "ۖ", "وَإِنَّ", "ٱلظَّنَّ", "لَا", "يُغْنِى", "مِنَ", "ٱلْحَقِّ", "شَيْـًٔا" ]
+
+abbrev pub Quran-S053-a29 : List String
+Quran-S053-a29 =
+  [ "فَأَعْرِضْ", "عَن", "مَّن", "تَوَلَّىٰ", "عَن", "ذِكْرِنَا", "وَلَمْ", "يُرِدْ", "إِلَّا",
+  "ٱلْحَيَوٰةَ", "ٱلدُّنْيَا" ]
+
+abbrev pub Quran-S053-a30 : List String
+Quran-S053-a30 =
+  [ "ذَٰلِكَ", "مَبْلَغُهُم", "مِّنَ", "ٱلْعِلْمِ", "ۚ", "إِنَّ", "رَبَّكَ", "هُوَ", "أَعْلَمُ",
+  "بِمَن", "ضَلَّ", "عَن", "سَبِيلِهِۦ", "وَهُوَ", "أَعْلَمُ", "بِمَنِ", "ٱهْتَدَىٰ" ]
+
+abbrev pub Quran-S053-a31 : List String
+Quran-S053-a31 =
+  [ "وَلِلَّهِ", "مَا", "فِى", "ٱلسَّمَـٰوَٰتِ", "وَمَا", "فِى", "ٱلْأَرْضِ", "لِيَجْزِىَ",
+  "ٱلَّذِينَ", "أَسَـٰٓـُٔوا۟", "بِمَا", "عَمِلُوا۟", "وَيَجْزِىَ", "ٱلَّذِينَ", "أَحْسَنُوا۟",
+  "بِٱلْحُسْنَى" ]
+
+abbrev pub Quran-S053-a24 : List String
+Quran-S053-a24 = [ "أَمْ", "لِلْإِنسَـٰنِ", "مَا", "تَمَنَّىٰ" ]
+
+abbrev pub Quran-S053-a25 : List String
+Quran-S053-a25 = [ "فَلِلَّهِ", "ٱلْـَٔاخِرَةُ", "وَٱلْأُولَىٰ" ]
+
+abbrev pub Quran-S053-a26 : List String
+Quran-S053-a26 =
+  [ "۞", "وَكَم", "مِّن", "مَّلَكٍ", "فِى", "ٱلسَّمَـٰوَٰتِ", "لَا", "تُغْنِى", "شَفَـٰعَتُهُمْ",
+  "شَيْـًٔا", "إِلَّا", "مِنۢ", "بَعْدِ", "أَن", "يَأْذَنَ", "ٱللَّهُ", "لِمَن", "يَشَآءُ",
+  "وَيَرْضَىٰٓ" ]
+
+abbrev pub Quran-S053-a27 : List String
+Quran-S053-a27 =
+  [ "إِنَّ", "ٱلَّذِينَ", "لَا", "يُؤْمِنُونَ", "بِٱلْـَٔاخِرَةِ", "لَيُسَمُّونَ",
+  "ٱلْمَلَـٰٓئِكَةَ", "تَسْمِيَةَ", "ٱلْأُنثَىٰ" ]
+
+abbrev pub Quran-S053-a20 : List String
+Quran-S053-a20 = [ "وَمَنَوٰةَ", "ٱلثَّالِثَةَ", "ٱلْأُخْرَىٰٓ" ]
+
+abbrev pub Quran-S053-a21 : List String
+Quran-S053-a21 = [ "أَلَكُمُ", "ٱلذَّكَرُ", "وَلَهُ", "ٱلْأُنثَىٰ" ]
+
+abbrev pub Quran-S053-a22 : List String
+Quran-S053-a22 = [ "تِلْكَ", "إِذًا", "قِسْمَةٌ", "ضِيزَىٰٓ" ]
+
+abbrev pub Quran-S053-a23 : List String
+Quran-S053-a23 =
+  [ "إِنْ", "هِىَ", "إِلَّآ", "أَسْمَآءٌ", "سَمَّيْتُمُوهَآ", "أَنتُمْ", "وَءَابَآؤُكُم",
+  "مَّآ", "أَنزَلَ", "ٱللَّهُ", "بِهَا", "مِن", "سُلْطَـٰنٍ", "ۚ", "إِن", "يَتَّبِعُونَ", "إِلَّا",
+  "ٱلظَّنَّ", "وَمَا", "تَهْوَى", "ٱلْأَنفُسُ", "ۖ", "وَلَقَدْ", "جَآءَهُم", "مِّن", "رَّبِّهِمُ",
+  "ٱلْهُدَىٰٓ" ]
+
+abbrev pub Quran-S053-a16 : List String
+Quran-S053-a16 = [ "إِذْ", "يَغْشَى", "ٱلسِّدْرَةَ", "مَا", "يَغْشَىٰ" ]
+
+abbrev pub Quran-S053-a17 : List String
+Quran-S053-a17 = [ "مَا", "زَاغَ", "ٱلْبَصَرُ", "وَمَا", "طَغَىٰ" ]
+
+abbrev pub Quran-S053-a18 : List String
+Quran-S053-a18 = [ "لَقَدْ", "رَأَىٰ", "مِنْ", "ءَايَـٰتِ", "رَبِّهِ", "ٱلْكُبْرَىٰٓ" ]
+
+abbrev pub Quran-S053-a19 : List String
+Quran-S053-a19 = [ "أَفَرَءَيْتُمُ", "ٱللَّـٰتَ", "وَٱلْعُزَّىٰ" ]
+
+abbrev pub Quran-S053-a12 : List String
+Quran-S053-a12 = [ "أَفَتُمَـٰرُونَهُۥ", "عَلَىٰ", "مَا", "يَرَىٰ" ]
+
+abbrev pub Quran-S053-a13 : List String
+Quran-S053-a13 = [ "وَلَقَدْ", "رَءَاهُ", "نَزْلَةً", "أُخْرَىٰ" ]
+
+abbrev pub Quran-S053-a14 : List String
+Quran-S053-a14 = [ "عِندَ", "سِدْرَةِ", "ٱلْمُنتَهَىٰ" ]
+
+abbrev pub Quran-S053-a15 : List String
+Quran-S053-a15 = [ "عِندَهَا", "جَنَّةُ", "ٱلْمَأْوَىٰٓ" ]
+
+abbrev pub Quran-S053-a8 : List String
+Quran-S053-a8 = [ "ثُمَّ", "دَنَا", "فَتَدَلَّىٰ" ]
+
+abbrev pub Quran-S053-a9 : List String
+Quran-S053-a9 = [ "فَكَانَ", "قَابَ", "قَوْسَيْنِ", "أَوْ", "أَدْنَىٰ" ]
+
+abbrev pub Quran-S053-a10 : List String
+Quran-S053-a10 = [ "فَأَوْحَىٰٓ", "إِلَىٰ", "عَبْدِهِۦ", "مَآ", "أَوْحَىٰ" ]
+
+abbrev pub Quran-S053-a11 : List String
+Quran-S053-a11 = [ "مَا", "كَذَبَ", "ٱلْفُؤَادُ", "مَا", "رَأَىٰٓ" ]
+
+abbrev pub Quran-S053-a1 : List String
+Quran-S053-a1 = [ "وَٱلنَّجْمِ", "إِذَا", "هَوَىٰ" ]
+
+abbrev pub Quran-S053-a2 : List String
+Quran-S053-a2 = [ "مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ" ]
+
+abbrev pub Quran-S053-a3 : List String
+Quran-S053-a3 = [ "وَمَا", "يَنطِقُ", "عَنِ", "ٱلْهَوَىٰٓ" ]
+
+abbrev pub Quran-S053-a4 : List String
+Quran-S053-a4 = [ "إِنْ", "هُوَ", "إِلَّا", "وَحْىٌ", "يُوحَىٰ" ]
+
+abbrev pub Quran-S053-a5 : List String
+Quran-S053-a5 = [ "عَلَّمَهُۥ", "شَدِيدُ", "ٱلْقُوَىٰ" ]
+
+abbrev pub Quran-S053-a6 : List String
+Quran-S053-a6 = [ "ذُو", "مِرَّةٍ", "فَٱسْتَوَىٰ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  List-cons Quran-S053-a1 (List-cons-con Quran-S053-a2 (List-cons-con Quran-S053-a3 (List-cons-con
+  Quran-S053-a4 (List-cons-con Quran-S053-a5 (List-cons-con Quran-S053-a6 (List-cons-con
+  Quran-S053-a7 (List-cons Quran-S053-a8 (List-cons-con Quran-S053-a9 (List-cons-con Quran-S053-a10
+  (List-cons-con Quran-S053-a11 (List-cons-con Quran-S053-a12 (List-cons-con Quran-S053-a13
+  (List-cons-con Quran-S053-a14 (List-cons-con Quran-S053-a15 (List-cons Quran-S053-a16
+  (List-cons-con Quran-S053-a17 (List-cons-con Quran-S053-a18 (List-cons-con Quran-S053-a19
+  (List-cons-con Quran-S053-a20 (List-cons-con Quran-S053-a21 (List-cons-con Quran-S053-a22
+  (List-cons-con Quran-S053-a23 (List-cons Quran-S053-a24 (List-cons-con Quran-S053-a25
+  (List-cons-con Quran-S053-a26 (List-cons-con Quran-S053-a27 (List-cons-con Quran-S053-a28
+  (List-cons-con Quran-S053-a29 (List-cons-con Quran-S053-a30 (List-cons-con Quran-S053-a31
+  (List-cons Quran-S053-a32 (List-cons-con Quran-S053-a33 (List-cons-con Quran-S053-a34
+  (List-cons-con Quran-S053-a35 (List-cons-con Quran-S053-a36 (List-cons-con Quran-S053-a37
+  (List-cons-con Quran-S053-a38 (List-cons Quran-S053-a39 (List-cons-con Quran-S053-a40
+  (List-cons-con Quran-S053-a41 (List-cons-con Quran-S053-a42 (List-cons-con Quran-S053-a43
+  (List-cons-con Quran-S053-a44 (List-cons-con Quran-S053-a45 (List-cons-con Quran-S053-a46
+  (List-cons Quran-S053-a47 (List-cons-con Quran-S053-a48 (List-cons-con Quran-S053-a49
+  (List-cons-con Quran-S053-a50 (List-cons-con Quran-S053-a51 (List-cons-con Quran-S053-a52
+  (List-cons-con Quran-S053-a53 (List-cons-con Quran-S053-a54 (List-cons Quran-S053-a55 [
+  Quran-S053-a56, Quran-S053-a57, Quran-S053-a58, Quran-S053-a59, Quran-S053-a60, Quran-S053-a61,
+  Quran-S053-a62 ]))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+pub Quran-S053-v8 : get? ayahs 7 ≡ some [ "ثُمَّ", "دَنَا", "فَتَدَلَّىٰ" ]
+Quran-S053-v8 = rfl
+
+pub Quran-S053-v22 : get? ayahs 21 ≡ some [ "تِلْكَ", "إِذًا", "قِسْمَةٌ", "ضِيزَىٰٓ" ]
+Quran-S053-v22 = rfl
+
+pub Quran-S053-v44 : get? ayahs 43 ≡ some [ "وَأَنَّهُۥ", "هُوَ", "أَمَاتَ", "وَأَحْيَا" ]
+Quran-S053-v44 = rfl
+
+pub Quran-S053-v41 : get? ayahs 40 ≡ some [ "ثُمَّ", "يُجْزَىٰهُ", "ٱلْجَزَآءَ", "ٱلْأَوْفَىٰ" ]
+Quran-S053-v41 = rfl
+
+pub Quran-S053-v45 :
+  get? ayahs 44 ≡ some [ "وَأَنَّهُۥ", "خَلَقَ", "ٱلزَّوْجَيْنِ", "ٱلذَّكَرَ", "وَٱلْأُنثَىٰ" ]
+Quran-S053-v45 = rfl
+
+pub Quran-S053-v54 : get? ayahs 53 ≡ some [ "فَغَشَّىٰهَا", "مَا", "غَشَّىٰ" ]
+Quran-S053-v54 = rfl
+
+pub Quran-S053-v2 : get? ayahs 1 ≡ some [ "مَا", "ضَلَّ", "صَاحِبُكُمْ", "وَمَا", "غَوَىٰ" ]
+Quran-S053-v2 = rfl
+
+pub Quran-S053-v62 : get? ayahs 61 ≡ some [ "فَٱسْجُدُوا۟", "لِلَّهِ", "وَٱعْبُدُوا۟", "۩" ]
+Quran-S053-v62 = rfl
+
+pub Quran-S053-v24 : get? ayahs 23 ≡ some [ "أَمْ", "لِلْإِنسَـٰنِ", "مَا", "تَمَنَّىٰ" ]
+Quran-S053-v24 = rfl
+
+pub Quran-S053-v26 :
+  get? ayahs 25 ≡ some [ "۞", "وَكَم", "مِّن", "مَّلَكٍ", "فِى", "ٱلسَّمَـٰوَٰتِ", "لَا", "تُغْنِى",
+    "شَفَـٰعَتُهُمْ", "شَيْـًٔا", "إِلَّا", "مِنۢ", "بَعْدِ", "أَن", "يَأْذَنَ", "ٱللَّهُ", "لِمَن",
+    "يَشَآءُ", "وَيَرْضَىٰٓ" ]
+Quran-S053-v26 = rfl
+
+pub Quran-S053-v43 : get? ayahs 42 ≡ some [ "وَأَنَّهُۥ", "هُوَ", "أَضْحَكَ", "وَأَبْكَىٰ" ]
+Quran-S053-v43 = rfl
+
+pub Quran-S053-v9 : get? ayahs 8 ≡ some [ "فَكَانَ", "قَابَ", "قَوْسَيْنِ", "أَوْ", "أَدْنَىٰ" ]
+Quran-S053-v9 = rfl
+
+pub Quran-S053-v57 : get? ayahs 56 ≡ some [ "أَزِفَتِ", "ٱلْـَٔازِفَةُ" ]
+Quran-S053-v57 = rfl
+
+pub Quran-S053-v23 :
+  get? ayahs 22 ≡ some [ "إِنْ", "هِىَ", "إِلَّآ", "أَسْمَآءٌ", "سَمَّيْتُمُوهَآ", "أَنتُمْ",
+    "وَءَابَآؤُكُم", "مَّآ", "أَنزَلَ", "ٱللَّهُ", "بِهَا", "مِن", "سُلْطَـٰنٍ", "ۚ", "إِن",
+    "يَتَّبِعُونَ", "إِلَّا", "ٱلظَّنَّ", "وَمَا", "تَهْوَى", "ٱلْأَنفُسُ", "ۖ", "وَلَقَدْ",
+    "جَآءَهُم", "مِّن", "رَّبِّهِمُ", "ٱلْهُدَىٰٓ" ]
+Quran-S053-v23 = rfl
+
+pub Quran-S053-v34 : get? ayahs 33 ≡ some [ "وَأَعْطَىٰ", "قَلِيلًا", "وَأَكْدَىٰٓ" ]
+Quran-S053-v34 = rfl
+
+pub Quran-S053-v42 : get? ayahs 41 ≡ some [ "وَأَنَّ", "إِلَىٰ", "رَبِّكَ", "ٱلْمُنتَهَىٰ" ]
+Quran-S053-v42 = rfl
+
+pub Quran-S053-v20 : get? ayahs 19 ≡ some [ "وَمَنَوٰةَ", "ٱلثَّالِثَةَ", "ٱلْأُخْرَىٰٓ" ]
+Quran-S053-v20 = rfl
+
+pub Quran-S053-v10 :
+  get? ayahs 9 ≡ some [ "فَأَوْحَىٰٓ", "إِلَىٰ", "عَبْدِهِۦ", "مَآ", "أَوْحَىٰ" ]
+Quran-S053-v10 = rfl
+
+pub Quran-S053-v25 : get? ayahs 24 ≡ some [ "فَلِلَّهِ", "ٱلْـَٔاخِرَةُ", "وَٱلْأُولَىٰ" ]
+Quran-S053-v25 = rfl
+
+pub Quran-S053-v33 : get? ayahs 32 ≡ some [ "أَفَرَءَيْتَ", "ٱلَّذِى", "تَوَلَّىٰ" ]
+Quran-S053-v33 = rfl
+
+pub Quran-S053-v35 :
+  get? ayahs 34 ≡ some [ "أَعِندَهُۥ", "عِلْمُ", "ٱلْغَيْبِ", "فَهُوَ", "يَرَىٰٓ" ]
+Quran-S053-v35 = rfl
+
+pub Quran-S053-v50 : get? ayahs 49 ≡ some [ "وَأَنَّهُۥٓ", "أَهْلَكَ", "عَادًا", "ٱلْأُولَىٰ" ]
+Quran-S053-v50 = rfl
+
+pub Quran-S053-v3 : get? ayahs 2 ≡ some [ "وَمَا", "يَنطِقُ", "عَنِ", "ٱلْهَوَىٰٓ" ]
+Quran-S053-v3 = rfl
+
+pub Quran-S053-v5 : get? ayahs 4 ≡ some [ "عَلَّمَهُۥ", "شَدِيدُ", "ٱلْقُوَىٰ" ]
+Quran-S053-v5 = rfl
+
+pub Quran-S053-v37 : get? ayahs 36 ≡ some [ "وَإِبْرَٰهِيمَ", "ٱلَّذِى", "وَفَّىٰٓ" ]
+Quran-S053-v37 = rfl
+
+pub Quran-S053-v58 :
+  get? ayahs 57 ≡ some [ "لَيْسَ", "لَهَا", "مِن", "دُونِ", "ٱللَّهِ", "كَاشِفَةٌ" ]
+Quran-S053-v58 = rfl
+
+pub Quran-S053-v47 : get? ayahs 46 ≡ some [ "وَأَنَّ", "عَلَيْهِ", "ٱلنَّشْأَةَ", "ٱلْأُخْرَىٰ" ]
+Quran-S053-v47 = rfl
+
+pub Quran-S053-v48 : get? ayahs 47 ≡ some [ "وَأَنَّهُۥ", "هُوَ", "أَغْنَىٰ", "وَأَقْنَىٰ" ]
+Quran-S053-v48 = rfl
+
+pub Quran-S053-v17 : get? ayahs 16 ≡ some [ "مَا", "زَاغَ", "ٱلْبَصَرُ", "وَمَا", "طَغَىٰ" ]
+Quran-S053-v17 = rfl
+
+pub Quran-S053-v21 : get? ayahs 20 ≡ some [ "أَلَكُمُ", "ٱلذَّكَرُ", "وَلَهُ", "ٱلْأُنثَىٰ" ]
+Quran-S053-v21 = rfl
+
+pub Quran-S053-v6 : get? ayahs 5 ≡ some [ "ذُو", "مِرَّةٍ", "فَٱسْتَوَىٰ" ]
+Quran-S053-v6 = rfl
+
+pub Quran-S053-v30 :
+  get? ayahs 29 ≡ some [ "ذَٰلِكَ", "مَبْلَغُهُم", "مِّنَ", "ٱلْعِلْمِ", "ۚ", "إِنَّ", "رَبَّكَ",
+    "هُوَ", "أَعْلَمُ", "بِمَن", "ضَلَّ", "عَن", "سَبِيلِهِۦ", "وَهُوَ", "أَعْلَمُ", "بِمَنِ",
+    "ٱهْتَدَىٰ" ]
+Quran-S053-v30 = rfl
+
+pub Quran-S053-v15 : get? ayahs 14 ≡ some [ "عِندَهَا", "جَنَّةُ", "ٱلْمَأْوَىٰٓ" ]
+Quran-S053-v15 = rfl
+
+pub Quran-S053-v56 :
+  get? ayahs 55 ≡ some [ "هَـٰذَا", "نَذِيرٌ", "مِّنَ", "ٱلنُّذُرِ", "ٱلْأُولَىٰٓ" ]
+Quran-S053-v56 = rfl
+
+pub Quran-S053-v60 : get? ayahs 59 ≡ some [ "وَتَضْحَكُونَ", "وَلَا", "تَبْكُونَ" ]
+Quran-S053-v60 = rfl
+
+pub Quran-S053-v27 :
+  get? ayahs 26 ≡ some [ "إِنَّ", "ٱلَّذِينَ", "لَا", "يُؤْمِنُونَ", "بِٱلْـَٔاخِرَةِ",
+    "لَيُسَمُّونَ", "ٱلْمَلَـٰٓئِكَةَ", "تَسْمِيَةَ", "ٱلْأُنثَىٰ" ]
+Quran-S053-v27 = rfl
+
+pub Quran-S053-v36 :
+  get? ayahs 35 ≡ some [ "أَمْ", "لَمْ", "يُنَبَّأْ", "بِمَا", "فِى", "صُحُفِ", "مُوسَىٰ" ]
+Quran-S053-v36 = rfl
+
+pub Quran-S053-v31 :
+  get? ayahs 30 ≡ some [ "وَلِلَّهِ", "مَا", "فِى", "ٱلسَّمَـٰوَٰتِ", "وَمَا", "فِى", "ٱلْأَرْضِ",
+    "لِيَجْزِىَ", "ٱلَّذِينَ", "أَسَـٰٓـُٔوا۟", "بِمَا", "عَمِلُوا۟", "وَيَجْزِىَ", "ٱلَّذِينَ",
+    "أَحْسَنُوا۟", "بِٱلْحُسْنَى" ]
+Quran-S053-v31 = rfl
+
+pub Quran-S053-v4 : get? ayahs 3 ≡ some [ "إِنْ", "هُوَ", "إِلَّا", "وَحْىٌ", "يُوحَىٰ" ]
+Quran-S053-v4 = rfl
+
+pub Quran-S053-v13 : get? ayahs 12 ≡ some [ "وَلَقَدْ", "رَءَاهُ", "نَزْلَةً", "أُخْرَىٰ" ]
+Quran-S053-v13 = rfl
+
+pub Quran-S053-v18 :
+  get? ayahs 17 ≡ some [ "لَقَدْ", "رَأَىٰ", "مِنْ", "ءَايَـٰتِ", "رَبِّهِ", "ٱلْكُبْرَىٰٓ" ]
+Quran-S053-v18 = rfl
+
+pub Quran-S053-v59 : get? ayahs 58 ≡ some [ "أَفَمِنْ", "هَـٰذَا", "ٱلْحَدِيثِ", "تَعْجَبُونَ" ]
+Quran-S053-v59 = rfl
+
+pub Quran-S053-v40 : get? ayahs 39 ≡ some [ "وَأَنَّ", "سَعْيَهُۥ", "سَوْفَ", "يُرَىٰ" ]
+Quran-S053-v40 = rfl
+
+pub Quran-S053-v61 : get? ayahs 60 ≡ some [ "وَأَنتُمْ", "سَـٰمِدُونَ" ]
+Quran-S053-v61 = rfl
+
+pub Quran-S053-v32 :
+  get? ayahs 31 ≡ some [ "ٱلَّذِينَ", "يَجْتَنِبُونَ", "كَبَـٰٓئِرَ", "ٱلْإِثْمِ", "وَٱلْفَوَٰحِشَ",
+    "إِلَّا", "ٱللَّمَمَ", "ۚ", "إِنَّ", "رَبَّكَ", "وَٰسِعُ", "ٱلْمَغْفِرَةِ", "ۚ", "هُوَ",
+    "أَعْلَمُ", "بِكُمْ", "إِذْ", "أَنشَأَكُم", "مِّنَ", "ٱلْأَرْضِ", "وَإِذْ", "أَنتُمْ",
+    "أَجِنَّةٌ", "فِى", "بُطُونِ", "أُمَّهَـٰتِكُمْ", "ۖ", "فَلَا", "تُزَكُّوٓا۟", "أَنفُسَكُمْ",
+    "ۖ", "هُوَ", "أَعْلَمُ", "بِمَنِ", "ٱتَّقَىٰٓ" ]
+Quran-S053-v32 = rfl
+
+pub Quran-S053-v49 : get? ayahs 48 ≡ some [ "وَأَنَّهُۥ", "هُوَ", "رَبُّ", "ٱلشِّعْرَىٰ" ]
+Quran-S053-v49 = rfl
+
+pub Quran-S053-v11 : get? ayahs 10 ≡ some [ "مَا", "كَذَبَ", "ٱلْفُؤَادُ", "مَا", "رَأَىٰٓ" ]
+Quran-S053-v11 = rfl
+
+pub Quran-S053-v55 : get? ayahs 54 ≡ some [ "فَبِأَىِّ", "ءَالَآءِ", "رَبِّكَ", "تَتَمَارَىٰ" ]
+Quran-S053-v55 = rfl
+
+pub Quran-S053-v16 : get? ayahs 15 ≡ some [ "إِذْ", "يَغْشَى", "ٱلسِّدْرَةَ", "مَا", "يَغْشَىٰ" ]
+Quran-S053-v16 = rfl
+
+pub Quran-S053-v7 : get? ayahs 6 ≡ some [ "وَهُوَ", "بِٱلْأُفُقِ", "ٱلْأَعْلَىٰ" ]
+Quran-S053-v7 = rfl
+
+pub Quran-S053-v52 :
+  get? ayahs 51 ≡ some [ "وَقَوْمَ", "نُوحٍ", "مِّن", "قَبْلُ", "ۖ", "إِنَّهُمْ", "كَانُوا۟",
+    "هُمْ", "أَظْلَمَ", "وَأَطْغَىٰ" ]
+Quran-S053-v52 = rfl
+
+pub Quran-S053-v38 : get? ayahs 37 ≡ some [ "أَلَّا", "تَزِرُ", "وَازِرَةٌ", "وِزْرَ", "أُخْرَىٰ" ]
+Quran-S053-v38 = rfl
+
+pub Quran-S053-v29 :
+  get? ayahs 28 ≡ some [ "فَأَعْرِضْ", "عَن", "مَّن", "تَوَلَّىٰ", "عَن", "ذِكْرِنَا", "وَلَمْ",
+    "يُرِدْ", "إِلَّا", "ٱلْحَيَوٰةَ", "ٱلدُّنْيَا" ]
+Quran-S053-v29 = rfl
+
+pub Quran-S053-v53 : get? ayahs 52 ≡ some [ "وَٱلْمُؤْتَفِكَةَ", "أَهْوَىٰ" ]
+Quran-S053-v53 = rfl
+
+pub Quran-S053-v19 : get? ayahs 18 ≡ some [ "أَفَرَءَيْتُمُ", "ٱللَّـٰتَ", "وَٱلْعُزَّىٰ" ]
+Quran-S053-v19 = rfl
+
+pub Quran-S053-count : length ayahs ≡ 62
+Quran-S053-count = rfl
+
+pub Quran-S053-v12 : get? ayahs 11 ≡ some [ "أَفَتُمَـٰرُونَهُۥ", "عَلَىٰ", "مَا", "يَرَىٰ" ]
+Quran-S053-v12 = rfl
+
+pub Quran-S053-v46 : get? ayahs 45 ≡ some [ "مِن", "نُّطْفَةٍ", "إِذَا", "تُمْنَىٰ" ]
+Quran-S053-v46 = rfl
+
+pub Quran-S053-v28 :
+  get? ayahs 27 ≡ some [ "وَمَا", "لَهُم", "بِهِۦ", "مِنْ", "عِلْمٍ", "ۖ", "إِن", "يَتَّبِعُونَ",
+    "إِلَّا", "ٱلظَّنَّ", "ۖ", "وَإِنَّ", "ٱلظَّنَّ", "لَا", "يُغْنِى", "مِنَ", "ٱلْحَقِّ",
+    "شَيْـًٔا" ]
+Quran-S053-v28 = rfl
+
+pub Quran-S053-v51 : get? ayahs 50 ≡ some [ "وَثَمُودَا۟", "فَمَآ", "أَبْقَىٰ" ]
+Quran-S053-v51 = rfl
+
+pub Quran-S053-v14 : get? ayahs 13 ≡ some [ "عِندَ", "سِدْرَةِ", "ٱلْمُنتَهَىٰ" ]
+Quran-S053-v14 = rfl
+
+pub Quran-S053-v39 :
+  get? ayahs 38 ≡ some [ "وَأَن", "لَّيْسَ", "لِلْإِنسَـٰنِ", "إِلَّا", "مَا", "سَعَىٰ" ]
+Quran-S053-v39 = rfl
+
+pub Quran-S053-v1 : get? ayahs 0 ≡ some [ "وَٱلنَّجْمِ", "إِذَا", "هَوَىٰ" ]
+Quran-S053-v1 = rfl

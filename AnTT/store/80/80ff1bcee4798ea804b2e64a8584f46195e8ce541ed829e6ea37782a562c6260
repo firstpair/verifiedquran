@@ -1,0 +1,82 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S100-a4 : List String
+Quran-S100-a4 = [ "فَأَثَرْنَ", "بِهِۦ", "نَقْعًا" ]
+
+abbrev pub Quran-S100-a8 : List String
+Quran-S100-a8 = [ "وَإِنَّهُۥ", "لِحُبِّ", "ٱلْخَيْرِ", "لَشَدِيدٌ" ]
+
+abbrev pub Quran-S100-a1 : List String
+Quran-S100-a1 = [ "وَٱلْعَـٰدِيَـٰتِ", "ضَبْحًا" ]
+
+abbrev pub Quran-S100-a2 : List String
+Quran-S100-a2 = [ "فَٱلْمُورِيَـٰتِ", "قَدْحًا" ]
+
+abbrev pub Quran-S100-a3 : List String
+Quran-S100-a3 = [ "فَٱلْمُغِيرَٰتِ", "صُبْحًا" ]
+
+abbrev pub Quran-S100-a5 : List String
+Quran-S100-a5 = [ "فَوَسَطْنَ", "بِهِۦ", "جَمْعًا" ]
+
+abbrev pub Quran-S100-a6 : List String
+Quran-S100-a6 = [ "إِنَّ", "ٱلْإِنسَـٰنَ", "لِرَبِّهِۦ", "لَكَنُودٌ" ]
+
+abbrev pub Quran-S100-a7 : List String
+Quran-S100-a7 = [ "وَإِنَّهُۥ", "عَلَىٰ", "ذَٰلِكَ", "لَشَهِيدٌ" ]
+
+abbrev pub Quran-S100-a9 : List String
+Quran-S100-a9 = [ "۞", "أَفَلَا", "يَعْلَمُ", "إِذَا", "بُعْثِرَ", "مَا", "فِى", "ٱلْقُبُورِ" ]
+
+abbrev pub Quran-S100-a10 : List String
+Quran-S100-a10 = [ "وَحُصِّلَ", "مَا", "فِى", "ٱلصُّدُورِ" ]
+
+abbrev pub Quran-S100-a11 : List String
+Quran-S100-a11 = [ "إِنَّ", "رَبَّهُم", "بِهِمْ", "يَوْمَئِذٍ", "لَّخَبِيرٌۢ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S100-a1, Quran-S100-a2, Quran-S100-a3, Quran-S100-a4, Quran-S100-a5, Quran-S100-a6,
+  Quran-S100-a7, Quran-S100-a8, Quran-S100-a9, Quran-S100-a10, Quran-S100-a11 ]
+
+pub Quran-S100-v10 : get? ayahs 9 ≡ some [ "وَحُصِّلَ", "مَا", "فِى", "ٱلصُّدُورِ" ]
+Quran-S100-v10 = rfl
+
+pub Quran-S100-v1 : get? ayahs 0 ≡ some [ "وَٱلْعَـٰدِيَـٰتِ", "ضَبْحًا" ]
+Quran-S100-v1 = rfl
+
+pub Quran-S100-count : length ayahs ≡ 11
+Quran-S100-count = rfl
+
+pub Quran-S100-v9 :
+  get? ayahs 8 ≡ some [ "۞", "أَفَلَا", "يَعْلَمُ", "إِذَا", "بُعْثِرَ", "مَا", "فِى", "ٱلْقُبُورِ"
+    ]
+Quran-S100-v9 = rfl
+
+pub Quran-S100-v2 : get? ayahs 1 ≡ some [ "فَٱلْمُورِيَـٰتِ", "قَدْحًا" ]
+Quran-S100-v2 = rfl
+
+pub Quran-S100-v4 : get? ayahs 3 ≡ some [ "فَأَثَرْنَ", "بِهِۦ", "نَقْعًا" ]
+Quran-S100-v4 = rfl
+
+pub Quran-S100-v8 : get? ayahs 7 ≡ some [ "وَإِنَّهُۥ", "لِحُبِّ", "ٱلْخَيْرِ", "لَشَدِيدٌ" ]
+Quran-S100-v8 = rfl
+
+pub Quran-S100-v6 : get? ayahs 5 ≡ some [ "إِنَّ", "ٱلْإِنسَـٰنَ", "لِرَبِّهِۦ", "لَكَنُودٌ" ]
+Quran-S100-v6 = rfl
+
+pub Quran-S100-v7 : get? ayahs 6 ≡ some [ "وَإِنَّهُۥ", "عَلَىٰ", "ذَٰلِكَ", "لَشَهِيدٌ" ]
+Quran-S100-v7 = rfl
+
+pub Quran-S100-v5 : get? ayahs 4 ≡ some [ "فَوَسَطْنَ", "بِهِۦ", "جَمْعًا" ]
+Quran-S100-v5 = rfl
+
+pub Quran-S100-v3 : get? ayahs 2 ≡ some [ "فَٱلْمُغِيرَٰتِ", "صُبْحًا" ]
+Quran-S100-v3 = rfl
+
+pub Quran-S100-v11 :
+  get? ayahs 10 ≡ some [ "إِنَّ", "رَبَّهُم", "بِهِمْ", "يَوْمَئِذٍ", "لَّخَبِيرٌۢ" ]
+Quran-S100-v11 = rfl

@@ -1,0 +1,29 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S108-a2 : List String
+Quran-S108-a2 = [ "\u{641}\u{64e}\u{635}\u{64e}\u{644}\u{651}\u{650}", "\u{644}\u{650}\u{631}\u{64e}\u{628}\u{651}\u{650}\u{643}\u{64e}", "\u{648}\u{64e}\u{671}\u{646}\u{652}\u{62d}\u{64e}\u{631}\u{652}" ]
+
+abbrev pub Quran-S108-a1 : List String
+Quran-S108-a1 = [ "\u{625}\u{650}\u{646}\u{651}\u{64e}\u{627}\u{653}", "\u{623}\u{64e}\u{639}\u{652}\u{637}\u{64e}\u{64a}\u{652}\u{646}\u{64e}\u{640}\u{670}\u{643}\u{64e}", "\u{671}\u{644}\u{652}\u{643}\u{64e}\u{648}\u{652}\u{62b}\u{64e}\u{631}\u{64e}" ]
+
+abbrev pub Quran-S108-a3 : List String
+Quran-S108-a3 = [ "\u{625}\u{650}\u{646}\u{651}\u{64e}", "\u{634}\u{64e}\u{627}\u{646}\u{650}\u{626}\u{64e}\u{643}\u{64e}", "\u{647}\u{64f}\u{648}\u{64e}", "\u{671}\u{644}\u{652}\u{623}\u{64e}\u{628}\u{652}\u{62a}\u{64e}\u{631}\u{64f}" ]
+
+abbrev pub ayahs : List (List String)
+ayahs = [ Quran-S108-a1, Quran-S108-a2, Quran-S108-a3 ]
+
+pub Quran-S108-v3 : get? ayahs 2 ≡ some [ "\u{625}\u{650}\u{646}\u{651}\u{64e}", "\u{634}\u{64e}\u{627}\u{646}\u{650}\u{626}\u{64e}\u{643}\u{64e}", "\u{647}\u{64f}\u{648}\u{64e}", "\u{671}\u{644}\u{652}\u{623}\u{64e}\u{628}\u{652}\u{62a}\u{64e}\u{631}\u{64f}" ]
+Quran-S108-v3 = rfl
+
+pub Quran-S108-v2 : get? ayahs 1 ≡ some [ "\u{641}\u{64e}\u{635}\u{64e}\u{644}\u{651}\u{650}", "\u{644}\u{650}\u{631}\u{64e}\u{628}\u{651}\u{650}\u{643}\u{64e}", "\u{648}\u{64e}\u{671}\u{646}\u{652}\u{62d}\u{64e}\u{631}\u{652}" ]
+Quran-S108-v2 = rfl
+
+pub Quran-S108-count : length ayahs ≡ 3
+Quran-S108-count = rfl
+
+pub Quran-S108-v1 : get? ayahs 0 ≡ some [ "\u{625}\u{650}\u{646}\u{651}\u{64e}\u{627}\u{653}", "\u{623}\u{64e}\u{639}\u{652}\u{637}\u{64e}\u{64a}\u{652}\u{646}\u{64e}\u{640}\u{670}\u{643}\u{64e}", "\u{671}\u{644}\u{652}\u{643}\u{64e}\u{648}\u{652}\u{62b}\u{64e}\u{631}\u{64e}" ]
+Quran-S108-v1 = rfl

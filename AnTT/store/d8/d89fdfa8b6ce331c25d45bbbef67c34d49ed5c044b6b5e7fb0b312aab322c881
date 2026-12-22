@@ -1,0 +1,5 @@
+from ml.Init.Prelude use List, Option, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+
+abbrev pub Quran-S095-invocation : Option (List String)
+Quran-S095-invocation = some [ "\u{628}\u{651}\u{650}\u{633}\u{652}\u{645}\u{650}", "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}", "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{650}", "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{650}\u{64a}\u{645}\u{650}" ]

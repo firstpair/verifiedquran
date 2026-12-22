@@ -1,0 +1,67 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S104-a6 : List String
+Quran-S104-a6 = [ "نَارُ", "ٱللَّهِ", "ٱلْمُوقَدَةُ" ]
+
+abbrev pub Quran-S104-a1 : List String
+Quran-S104-a1 = [ "وَيْلٌ", "لِّكُلِّ", "هُمَزَةٍ", "لُّمَزَةٍ" ]
+
+abbrev pub Quran-S104-a2 : List String
+Quran-S104-a2 = [ "ٱلَّذِى", "جَمَعَ", "مَالًا", "وَعَدَّدَهُۥ" ]
+
+abbrev pub Quran-S104-a3 : List String
+Quran-S104-a3 = [ "يَحْسَبُ", "أَنَّ", "مَالَهُۥٓ", "أَخْلَدَهُۥ" ]
+
+abbrev pub Quran-S104-a4 : List String
+Quran-S104-a4 = [ "كَلَّا", "ۖ", "لَيُنۢبَذَنَّ", "فِى", "ٱلْحُطَمَةِ" ]
+
+abbrev pub Quran-S104-a5 : List String
+Quran-S104-a5 = [ "وَمَآ", "أَدْرَىٰكَ", "مَا", "ٱلْحُطَمَةُ" ]
+
+abbrev pub Quran-S104-a7 : List String
+Quran-S104-a7 = [ "ٱلَّتِى", "تَطَّلِعُ", "عَلَى", "ٱلْأَفْـِٔدَةِ" ]
+
+abbrev pub Quran-S104-a8 : List String
+Quran-S104-a8 = [ "إِنَّهَا", "عَلَيْهِم", "مُّؤْصَدَةٌ" ]
+
+abbrev pub Quran-S104-a9 : List String
+Quran-S104-a9 = [ "فِى", "عَمَدٍ", "مُّمَدَّدَةٍۭ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S104-a1, Quran-S104-a2, Quran-S104-a3, Quran-S104-a4, Quran-S104-a5, Quran-S104-a6,
+  Quran-S104-a7, Quran-S104-a8, Quran-S104-a9 ]
+
+pub Quran-S104-v1 : get? ayahs 0 ≡ some [ "وَيْلٌ", "لِّكُلِّ", "هُمَزَةٍ", "لُّمَزَةٍ" ]
+Quran-S104-v1 = rfl
+
+pub Quran-S104-v8 : get? ayahs 7 ≡ some [ "إِنَّهَا", "عَلَيْهِم", "مُّؤْصَدَةٌ" ]
+Quran-S104-v8 = rfl
+
+pub Quran-S104-v2 : get? ayahs 1 ≡ some [ "ٱلَّذِى", "جَمَعَ", "مَالًا", "وَعَدَّدَهُۥ" ]
+Quran-S104-v2 = rfl
+
+pub Quran-S104-v3 : get? ayahs 2 ≡ some [ "يَحْسَبُ", "أَنَّ", "مَالَهُۥٓ", "أَخْلَدَهُۥ" ]
+Quran-S104-v3 = rfl
+
+pub Quran-S104-v9 : get? ayahs 8 ≡ some [ "فِى", "عَمَدٍ", "مُّمَدَّدَةٍۭ" ]
+Quran-S104-v9 = rfl
+
+pub Quran-S104-v6 : get? ayahs 5 ≡ some [ "نَارُ", "ٱللَّهِ", "ٱلْمُوقَدَةُ" ]
+Quran-S104-v6 = rfl
+
+pub Quran-S104-v4 : get? ayahs 3 ≡ some [ "كَلَّا", "ۖ", "لَيُنۢبَذَنَّ", "فِى", "ٱلْحُطَمَةِ" ]
+Quran-S104-v4 = rfl
+
+pub Quran-S104-v5 : get? ayahs 4 ≡ some [ "وَمَآ", "أَدْرَىٰكَ", "مَا", "ٱلْحُطَمَةُ" ]
+Quran-S104-v5 = rfl
+
+pub Quran-S104-v7 : get? ayahs 6 ≡ some [ "ٱلَّتِى", "تَطَّلِعُ", "عَلَى", "ٱلْأَفْـِٔدَةِ" ]
+Quran-S104-v7 = rfl
+
+pub Quran-S104-count : length ayahs ≡ 9
+Quran-S104-count = rfl

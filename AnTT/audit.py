@@ -11,7 +11,12 @@ Checks that
   - the registered theorems and the AnTT index name exactly the same set,
   - for every verse, the strings in the exact AnTT input the kernels read
     decode to the witness's tokens, in order, and the readable source holds
-    the same tokens written out. Marks are compared scalar by scalar.
+    the same tokens written out. Marks are compared scalar by scalar,
+  - every readable file is the kernels' input with the scalar escapes inside
+    string literals decoded, and nothing else changed,
+  - for every theorem, the companion module the kernels checked holds the
+    translator's own statement, byte for byte as in AnTT/translated, proved
+    by the short theorem.
 To check the proofs themselves, replay a batch with AnTT/replay.py.
 """
 
@@ -34,6 +39,10 @@ def decode(literal):
             return chr(int(m[1], 16))
         return {"n": "\n", "t": "\t", "r": "\r", "0": "\0", '"': '"', "\\": "\\"}[m[2]]
     return re.sub(r"\\u\{([0-9a-fA-F]+)\}|\\(.)", one, literal)
+
+
+def decode_escapes(literal):
+    return re.sub(r"\\u\{([0-9a-fA-F]+)\}", lambda m: chr(int(m[1], 16)), literal)
 
 
 def declaration(lines, line):
@@ -76,6 +85,32 @@ def main():
         h = batches[label]["files"][rel]
         return (store / h[:2] / h).read_text(encoding="utf-8").split("\n")
 
+    for label, b in batches.items():
+        for rel, h in b["files"].items():
+            if rel.startswith("reading/"):
+                exact = "\n".join(text(label, rel.removeprefix("reading/").removesuffix(".in")))
+                if STRING.sub(lambda m: '"' + decode_escapes(m[1]) + '"', exact) != "\n".join(text(label, rel)):
+                    raise SystemExit(f"{label}: {rel} is not the checked input with its escapes decoded")
+    stock_index = json.loads((here / "translated" / "theorems.json").read_text())
+    stock_batches, companions = {}, {}
+    for name, entry in theorems.items():
+        old = stock_index[name]
+        if old["batch"] not in stock_batches:
+            stock_batches[old["batch"]] = json.loads((here / "translated" / (old["batch"] + ".json")).read_text())
+        h = stock_batches[old["batch"]]["files"][old["file"]]
+        if h not in companions:
+            companions.clear()
+            companions[h] = ((store / h[:2] / h).read_text(encoding="utf-8").split("\n"),
+                             "\n".join(text(entry["batch"], entry["translated"])) + "\n")
+        lines, companion = companions[h]
+        kept = []
+        for row in declaration(lines, old["line"]).split("\n"):
+            if row.startswith(old["symbol"] + " ") or row.startswith("unfolding "):
+                break
+            kept.append(row)
+        statement = "\n".join(kept)
+        if not statement.startswith("pub " + old["symbol"] + " ") or statement + "\n" + entry["symbol"] + " = " + entry["symbol"] + "′\n" not in companion:
+            raise SystemExit(f"{name}: the companion does not prove the translator's statement")
     verses = 0
     for s in import_tanzil.read():
         label = f"S{s['surah']:03d}"
@@ -96,7 +131,7 @@ def main():
                 raise SystemExit(f"{entry['symbol']}: the readable source differs from the witness")
             verses += 1
     print(json.dumps({"batches": len(batches), "theorems": len(theorems), "stored_files": sum(1 for _ in store.glob('*/*')),
-                      "verses_spelled_as_witness": verses, "items_per_kernel": sum(b["items"] for b in batches.values())}))
+                      "verses_spelled_as_witness": verses, "statements_matched_to_translator": len(theorems), "items_per_kernel": sum(b["items"] for b in batches.values())}))
 
 
 if __name__ == "__main__":

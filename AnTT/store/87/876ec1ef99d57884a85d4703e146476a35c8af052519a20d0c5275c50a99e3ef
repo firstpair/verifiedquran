@@ -1,0 +1,33 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S103-a1 : List String
+Quran-S103-a1 = [ "وَٱلْعَصْرِ" ]
+
+abbrev pub Quran-S103-a2 : List String
+Quran-S103-a2 = [ "إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ" ]
+
+abbrev pub Quran-S103-a3 : List String
+Quran-S103-a3 =
+  [ "إِلَّا", "ٱلَّذِينَ", "ءَامَنُوا۟", "وَعَمِلُوا۟", "ٱلصَّـٰلِحَـٰتِ", "وَتَوَاصَوْا۟",
+  "بِٱلْحَقِّ", "وَتَوَاصَوْا۟", "بِٱلصَّبْرِ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs = [ Quran-S103-a1, Quran-S103-a2, Quran-S103-a3 ]
+
+pub Quran-S103-v3 :
+  get? ayahs 2 ≡ some [ "إِلَّا", "ٱلَّذِينَ", "ءَامَنُوا۟", "وَعَمِلُوا۟", "ٱلصَّـٰلِحَـٰتِ",
+    "وَتَوَاصَوْا۟", "بِٱلْحَقِّ", "وَتَوَاصَوْا۟", "بِٱلصَّبْرِ" ]
+Quran-S103-v3 = rfl
+
+pub Quran-S103-v2 : get? ayahs 1 ≡ some [ "إِنَّ", "ٱلْإِنسَـٰنَ", "لَفِى", "خُسْرٍ" ]
+Quran-S103-v2 = rfl
+
+pub Quran-S103-v1 : get? ayahs 0 ≡ some [ "وَٱلْعَصْرِ" ]
+Quran-S103-v1 = rfl
+
+pub Quran-S103-count : length ayahs ≡ 3
+Quran-S103-count = rfl

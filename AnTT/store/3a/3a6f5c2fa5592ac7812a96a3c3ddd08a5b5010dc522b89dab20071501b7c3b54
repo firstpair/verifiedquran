@@ -1,0 +1,116 @@
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use true, ℕ
+from ml.Base.Explicit use Falseᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-add
+from ml.Base.Notation use ◌<◌
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-drop as drop, List-elem,
+    List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-take as take
+from ml.Init.Prelude use Bool-beq, Bool-not, Nat-dec_lt, String, inst_b_eq_of_decidable_eq,
+    inst_decidable_eq_string, inst_decidable_not, inst_lt_nat, of_decide-eq_true
+from ml.LeanText use strLit
+from ml.VerifiedQuran.Catalog use yusuf
+from ml.VerifiedQuran.Entity use Entity
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from ml.VerifiedQuran.Text.S012 use Quran-S012-a4, Quran-S012-a6
+from std.Path use ◌≡◌
+
+abbrev pub stars : ℕ
+stars = 11
+
+abbrev pub bodies : ℕ
+bodies = Nat-add (Nat-add stars 1) 1
+
+pub record Account : Type 0 where
+  pub told : Entity → Entity → Ω
+  pub saw : Entity → Ω
+  pub occurred : Entity → Ω
+
+abbrev pub Account-Toldᵖ : (self : Account) (a a' : Entity) → Ω
+Account-Toldᵖ self a a' = self.told a a'
+
+pub record Account-Told (self : Account) (a a' : Entity) : Type 0 where
+  pub out : El (Account-Toldᵖ self a a')
+
+abbrev pub Account-Sawᵖ : (self : Account) (a : Entity) → Ω
+Account-Sawᵖ self a = self.saw a
+
+pub record Account-Saw (self : Account) (a : Entity) : Type 0 where
+  pub out : El (Account-Sawᵖ self a)
+
+abbrev pub Sincereᵖ : (m : Account) (speaker addressee : Entity) → Ω
+Sincereᵖ m speaker addressee = Allᵖ (El (m.told speaker addressee)) (λ _. m.saw speaker)
+
+pub record Sincere (m : Account) (speaker addressee : Entity) : Type 0 where
+  pub out : El (Sincereᵖ m speaker addressee)
+
+abbrev pub Account-Occurredᵖ : (self : Account) (a : Entity) → Ω
+Account-Occurredᵖ self a = self.occurred a
+
+pub record Account-Occurred (self : Account) (a : Entity) : Type 0 where
+  pub out : El (Account-Occurredᵖ self a)
+
+abbrev pub Veridicalᵖ : (m : Account) (speaker : Entity) → Ω
+Veridicalᵖ m speaker = Allᵖ (El (m.saw speaker)) (λ _. m.occurred speaker)
+
+pub record Veridical (m : Account) (speaker : Entity) : Type 0 where
+  pub out : El (Veridicalᵖ m speaker)
+
+pub event_from_both_premises :
+  (m : Account) (father : Entity) (said : Account-Told m yusuf father) (sincere : Sincere m yusuf
+    father) (veridical : Veridical m yusuf) → Account-Occurred m yusuf
+event_from_both_premises m father said sincere veridical =
+  record { out = ∀ᵖ_elim (El (m.saw yusuf)) (λ _. m.occurred yusuf) veridical.out (∀ᵖ_elim (El
+  (m.told yusuf father)) (λ _. m.saw yusuf) sincere.out said.out) }
+
+abbrev pub vision_only : Account
+vision_only = record { told = λ _ _. Trueᵖ; saw = λ _. Trueᵖ; occurred = λ _. Falseᵖ }
+
+pub vision_does_not_give_the_event :
+  (father : Entity) → (Account-Told vision_only yusuf father) × ((Sincere vision_only yusuf father)
+    × ((Account-Saw vision_only yusuf) × ((Account-Occurred vision_only yusuf → ⊥) × (Veridical
+    vision_only yusuf → ⊥))))
+vision_does_not_give_the_event father =
+  let s1 : Ω = (vision_only).saw yusuf in (record { out = ⊤ᵖ_intro }, (record { out = ∀ᵖ_intro {0}
+  (El ((vision_only).told yusuf father)) (λ _. s1) (λ _. ⊤ᵖ_intro) }, (record { out = ⊤ᵖ_intro }, (λ
+  h. ⊥ᵖ_elim h.out, λ h. ⊥ᵖ_elim (∀ᵖ_elim {0} (El s1) (λ _. (vision_only).occurred yusuf) h.out
+  ⊤ᵖ_intro)))))
+
+abbrev pub words_only : Account
+words_only = record { told = λ _ _. Trueᵖ; saw = λ _. Falseᵖ; occurred = λ _. Falseᵖ }
+
+pub report_does_not_give_the_vision :
+  (father : Entity) → (Account-Told words_only yusuf father) × ((Account-Saw words_only yusuf → ⊥) ×
+    (Sincere words_only yusuf father → ⊥))
+report_does_not_give_the_vision father =
+  (record { out = ⊤ᵖ_intro }, (λ h. ⊥ᵖ_elim h.out, λ h. ⊥ᵖ_elim (∀ᵖ_elim {0} (El ((words_only).told
+  yusuf father)) (λ _. (words_only).saw yusuf) h.out ⊤ᵖ_intro)))
+
+pub thirteen_bodies :
+  (take 5 (drop 7 Quran-S012-a4) ≡ [ "أَحَدَ", "عَشَرَ", "كَوْكَبًا", "وَٱلشَّمْسَ", "وَٱلْقَمَرَ"
+    ]) × ((bodies ≡ 13) × ◌<◌ ⦃i = inst_lt_nat⦄ stars bodies)
+thirteen_bodies =
+  (λ _. take 5 (drop 7 Quran-S012-a4), (λ _. bodies, record { out = of_decide-eq_true
+  (inst_lt_nat.lt stars bodies) (Nat-dec_lt stars bodies) (λ _. true) }))
+
+pub vision_from_a_sincere_report :
+  (take 3 (drop 1 Quran-S012-a4) ≡ [ "قَالَ", "يُوسُفُ", "لِأَبِيهِ" ]) × ((m : Account) → (father :
+    Entity) → Account-Told m yusuf father → Sincere m yusuf father → Account-Saw m yusuf)
+vision_from_a_sincere_report =
+  (λ _. take 3 (drop 1 Quran-S012-a4), λ m father a sincere. record { out = ∀ᵖ_elim (El (m.told
+  yusuf father)) (λ _. m.saw yusuf) sincere.out a.out })
+
+pub father_unnamed_in_this_verse :
+  (Membership-mem ⦃i = List-inst_membership⦄ Quran-S012-a4 (strLit "يَعْقُوبَ") → ⊥) × (take 2 (drop
+    11 Quran-S012-a6) ≡ [ "ءَالِ", "يَعْقُوبَ" ])
+father_unnamed_in_this_verse =
+  (λ x. ¬ᵖ_elim ((List-inst_membership {α = String}).mem Quran-S012-a4 (strLit "يَعْقُوبَ"))
+  (of_decide-eq_true (Notᵖ ((List-inst_membership {α = String}).mem Quran-S012-a4 (strLit
+  "يَعْقُوبَ"))) (inst_decidable_not ⦃dp = List-inst_decidable_mem_of_lawful_b_eq ⦃i1 =
+  (inst_b_eq_of_decidable_eq ⦃i1 = inst_decidable_eq_string⦄)⦄ ⦃i2 = inst_lawful_b_eq_string⦄
+  (strLit "يَعْقُوبَ") Quran-S012-a4⦄) (Eq-refl (Bool-not (Bool-beq (List-elem ⦃i1 =
+  (inst_b_eq_of_decidable_eq ⦃i1 = inst_decidable_eq_string⦄)⦄ (strLit "يَعْقُوبَ") Quran-S012-a4)
+  true)))) x.out, λ _. take 2 (drop 11 Quran-S012-a6))

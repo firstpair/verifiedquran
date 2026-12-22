@@ -1,0 +1,66 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedQuran.Text.S001 use Quran-S001-a1, Quran-S001-a2, Quran-S001-a3, Quran-S001-a4,
+    Quran-S001-a5, Quran-S001-a6, Quran-S001-a7, ayahs, Quran-S001-v1 as Quran-S001-v1′,
+    Quran-S001-v2 as Quran-S001-v2′, Quran-S001-count as Quran-S001-count′, Quran-S001-v5 as
+    Quran-S001-v5′, Quran-S001-v4 as Quran-S001-v4′, Quran-S001-v6 as Quran-S001-v6′, Quran-S001-v7
+    as Quran-S001-v7′, Quran-S001-v3 as Quran-S001-v3′
+
+pub Quran-S001-v1 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con [ "\u{628}\u{650}\u{633}\u{652}\u{645}\u{650}",
+       "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}",
+       "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{650}",
+       "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{650}\u{64a}\u{645}\u{650}" ])
+Quran-S001-v1 = Quran-S001-v1′
+
+pub Quran-S001-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ "\u{671}\u{644}\u{652}\u{62d}\u{64e}\u{645}\u{652}\u{62f}\u{64f}",
+       "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}",
+       "\u{631}\u{64e}\u{628}\u{651}\u{650}",
+       "\u{671}\u{644}\u{652}\u{639}\u{64e}\u{640}\u{670}\u{644}\u{64e}\u{645}\u{650}\u{64a}\u{646}\u{64e}" ])
+Quran-S001-v2 = Quran-S001-v2′
+
+pub Quran-S001-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} ayahs) 7
+Quran-S001-count = Quran-S001-count′
+
+pub Quran-S001-v5 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 4) (Option-some-con [ "\u{625}\u{650}\u{64a}\u{651}\u{64e}\u{627}\u{643}\u{64e}",
+       "\u{646}\u{64e}\u{639}\u{652}\u{628}\u{64f}\u{62f}\u{64f}",
+       "\u{648}\u{64e}\u{625}\u{650}\u{64a}\u{651}\u{64e}\u{627}\u{643}\u{64e}",
+       "\u{646}\u{64e}\u{633}\u{652}\u{62a}\u{64e}\u{639}\u{650}\u{64a}\u{646}\u{64f}" ])
+Quran-S001-v5 = Quran-S001-v5′
+
+pub Quran-S001-v4 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 3) (Option-some-con [ "\u{645}\u{64e}\u{640}\u{670}\u{644}\u{650}\u{643}\u{650}",
+       "\u{64a}\u{64e}\u{648}\u{652}\u{645}\u{650}",
+       "\u{671}\u{644}\u{62f}\u{651}\u{650}\u{64a}\u{646}\u{650}" ])
+Quran-S001-v4 = Quran-S001-v4′
+
+pub Quran-S001-v6 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 5) (Option-some-con [ "\u{671}\u{647}\u{652}\u{62f}\u{650}\u{646}\u{64e}\u{627}",
+       "\u{671}\u{644}\u{635}\u{651}\u{650}\u{631}\u{64e}\u{670}\u{637}\u{64e}",
+       "\u{671}\u{644}\u{652}\u{645}\u{64f}\u{633}\u{652}\u{62a}\u{64e}\u{642}\u{650}\u{64a}\u{645}\u{64e}" ])
+Quran-S001-v6 = Quran-S001-v6′
+
+pub Quran-S001-v7 :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ ayahs 6) (Option-some-con [ "\u{635}\u{650}\u{631}\u{64e}\u{670}\u{637}\u{64e}",
+       "\u{671}\u{644}\u{651}\u{64e}\u{630}\u{650}\u{64a}\u{646}\u{64e}",
+       "\u{623}\u{64e}\u{646}\u{652}\u{639}\u{64e}\u{645}\u{652}\u{62a}\u{64e}",
+       "\u{639}\u{64e}\u{644}\u{64e}\u{64a}\u{652}\u{647}\u{650}\u{645}\u{652}",
+       "\u{63a}\u{64e}\u{64a}\u{652}\u{631}\u{650}",
+       "\u{671}\u{644}\u{652}\u{645}\u{64e}\u{63a}\u{652}\u{636}\u{64f}\u{648}\u{628}\u{650}",
+       "\u{639}\u{64e}\u{644}\u{64e}\u{64a}\u{652}\u{647}\u{650}\u{645}\u{652}",
+       "\u{648}\u{64e}\u{644}\u{64e}\u{627}",
+       "\u{671}\u{644}\u{636}\u{651}\u{64e}\u{627}\u{653}\u{644}\u{651}\u{650}\u{64a}\u{646}\u{64e}" ])
+Quran-S001-v7 = Quran-S001-v7′
+
+pub Quran-S001-v3 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 2) (Option-some-con [ "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{650}",
+       "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{650}\u{64a}\u{645}\u{650}" ])
+Quran-S001-v3 = Quran-S001-v3′

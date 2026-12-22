@@ -1,0 +1,62 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S102-a7 : List String
+Quran-S102-a7 = [ "ثُمَّ", "لَتَرَوُنَّهَا", "عَيْنَ", "ٱلْيَقِينِ" ]
+
+abbrev pub Quran-S102-a1 : List String
+Quran-S102-a1 = [ "أَلْهَىٰكُمُ", "ٱلتَّكَاثُرُ" ]
+
+abbrev pub Quran-S102-a2 : List String
+Quran-S102-a2 = [ "حَتَّىٰ", "زُرْتُمُ", "ٱلْمَقَابِرَ" ]
+
+abbrev pub Quran-S102-a3 : List String
+Quran-S102-a3 = [ "كَلَّا", "سَوْفَ", "تَعْلَمُونَ" ]
+
+abbrev pub Quran-S102-a4 : List String
+Quran-S102-a4 = [ "ثُمَّ", "كَلَّا", "سَوْفَ", "تَعْلَمُونَ" ]
+
+abbrev pub Quran-S102-a5 : List String
+Quran-S102-a5 = [ "كَلَّا", "لَوْ", "تَعْلَمُونَ", "عِلْمَ", "ٱلْيَقِينِ" ]
+
+abbrev pub Quran-S102-a6 : List String
+Quran-S102-a6 = [ "لَتَرَوُنَّ", "ٱلْجَحِيمَ" ]
+
+abbrev pub Quran-S102-a8 : List String
+Quran-S102-a8 = [ "ثُمَّ", "لَتُسْـَٔلُنَّ", "يَوْمَئِذٍ", "عَنِ", "ٱلنَّعِيمِ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S102-a1, Quran-S102-a2, Quran-S102-a3, Quran-S102-a4, Quran-S102-a5, Quran-S102-a6,
+  Quran-S102-a7, Quran-S102-a8 ]
+
+pub Quran-S102-v8 :
+  get? ayahs 7 ≡ some [ "ثُمَّ", "لَتُسْـَٔلُنَّ", "يَوْمَئِذٍ", "عَنِ", "ٱلنَّعِيمِ" ]
+Quran-S102-v8 = rfl
+
+pub Quran-S102-v6 : get? ayahs 5 ≡ some [ "لَتَرَوُنَّ", "ٱلْجَحِيمَ" ]
+Quran-S102-v6 = rfl
+
+pub Quran-S102-v7 : get? ayahs 6 ≡ some [ "ثُمَّ", "لَتَرَوُنَّهَا", "عَيْنَ", "ٱلْيَقِينِ" ]
+Quran-S102-v7 = rfl
+
+pub Quran-S102-v5 : get? ayahs 4 ≡ some [ "كَلَّا", "لَوْ", "تَعْلَمُونَ", "عِلْمَ", "ٱلْيَقِينِ" ]
+Quran-S102-v5 = rfl
+
+pub Quran-S102-v3 : get? ayahs 2 ≡ some [ "كَلَّا", "سَوْفَ", "تَعْلَمُونَ" ]
+Quran-S102-v3 = rfl
+
+pub Quran-S102-v1 : get? ayahs 0 ≡ some [ "أَلْهَىٰكُمُ", "ٱلتَّكَاثُرُ" ]
+Quran-S102-v1 = rfl
+
+pub Quran-S102-count : length ayahs ≡ 8
+Quran-S102-count = rfl
+
+pub Quran-S102-v2 : get? ayahs 1 ≡ some [ "حَتَّىٰ", "زُرْتُمُ", "ٱلْمَقَابِرَ" ]
+Quran-S102-v2 = rfl
+
+pub Quran-S102-v4 : get? ayahs 3 ≡ some [ "ثُمَّ", "كَلَّا", "سَوْفَ", "تَعْلَمُونَ" ]
+Quran-S102-v4 = rfl

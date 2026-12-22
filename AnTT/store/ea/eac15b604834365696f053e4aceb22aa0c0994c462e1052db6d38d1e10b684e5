@@ -1,0 +1,59 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedQuran.Text.S107 use Quran-S107-a1, Quran-S107-a2, Quran-S107-a3, Quran-S107-a4,
+    Quran-S107-a5, Quran-S107-a6, Quran-S107-a7, ayahs, Quran-S107-count as Quran-S107-count′,
+    Quran-S107-v1 as Quran-S107-v1′, Quran-S107-v3 as Quran-S107-v3′, Quran-S107-v5 as
+    Quran-S107-v5′, Quran-S107-v7 as Quran-S107-v7′, Quran-S107-v6 as Quran-S107-v6′, Quran-S107-v4
+    as Quran-S107-v4′, Quran-S107-v2 as Quran-S107-v2′
+
+pub Quran-S107-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} ayahs) 7
+Quran-S107-count = Quran-S107-count′
+
+pub Quran-S107-v1 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con [ "أَرَءَيْتَ",
+       "ٱلَّذِى",
+       "يُكَذِّبُ",
+       "بِٱلدِّينِ" ])
+Quran-S107-v1 = Quran-S107-v1′
+
+pub Quran-S107-v3 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 2) (Option-some-con [ "وَلَا", "يَحُضُّ",
+       "عَلَىٰ",
+       "طَعَامِ",
+       "ٱلْمِسْكِينِ" ])
+Quran-S107-v3 = Quran-S107-v3′
+
+pub Quran-S107-v5 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 4) (Option-some-con [ "ٱلَّذِينَ",
+       "هُمْ", "عَن",
+       "صَلَاتِهِمْ",
+       "سَاهُونَ" ])
+Quran-S107-v5 = Quran-S107-v5′
+
+pub Quran-S107-v7 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 6) (Option-some-con [ "وَيَمْنَعُونَ",
+       "ٱلْمَاعُونَ" ])
+Quran-S107-v7 = Quran-S107-v7′
+
+pub Quran-S107-v6 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 5) (Option-some-con [ "ٱلَّذِينَ",
+       "هُمْ",
+       "يُرَآءُونَ" ])
+Quran-S107-v6 = Quran-S107-v6′
+
+pub Quran-S107-v4 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 3) (Option-some-con [ "فَوَيْلٌ",
+       "لِّلْمُصَلِّينَ" ])
+Quran-S107-v4 = Quran-S107-v4′
+
+pub Quran-S107-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ "فَذَٰلِكَ",
+       "ٱلَّذِى",
+       "يَدُعُّ",
+       "ٱلْيَتِيمَ" ])
+Quran-S107-v2 = Quran-S107-v2′

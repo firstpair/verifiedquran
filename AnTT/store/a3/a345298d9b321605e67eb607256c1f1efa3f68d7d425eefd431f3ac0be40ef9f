@@ -1,0 +1,59 @@
+from ml.LeanText use [], strLit, ◌∷◌
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, true, ℕ
+from ml.Base.Explicit use Falseᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-add
+from ml.Base.Notation use ◌<◌
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-drop, List-elem, List-inst_decidable_mem_of_lawful_b_eq,
+    List-inst_membership, List-take
+from ml.Init.Prelude use BEq, Bool-beq, Bool-not, List, Nat-dec_lt, String, String-coded,
+    inst_b_eq_of_decidable_eq, inst_decidable_eq_string, inst_decidable_not, inst_lt_nat,
+    of_decide-eq_true
+from ml.VerifiedQuran.Catalog use yusuf
+from ml.VerifiedQuran.Entity use Entity
+from ml.VerifiedQuran.Text.S012 use Quran-S012-a4, Quran-S012-a6
+from std.Path use ◌≡◌
+from ml.VerifiedQuran.JosephVision use Account, Account-Occurred, Account-Occurredᵖ, Account-Saw,
+    Account-Sawᵖ, Account-Told, Account-Toldᵖ, Sincere, Sincereᵖ, Veridical, Veridicalᵖ, bodies,
+    stars, vision_only, words_only, event_from_both_premises as event_from_both_premises′,
+    vision_does_not_give_the_event as vision_does_not_give_the_event′,
+    report_does_not_give_the_vision as report_does_not_give_the_vision′, thirteen_bodies as
+    thirteen_bodies′, vision_from_a_sincere_report as vision_from_a_sincere_report′,
+    father_unnamed_in_this_verse as father_unnamed_in_this_verse′
+
+pub event_from_both_premises : (m : Account) (father : Entity) (said : Account-Told m yusuf father) (sincere : Sincere
+    m yusuf father) (veridical : Veridical m yusuf) → Account-Occurred m yusuf
+event_from_both_premises = event_from_both_premises′
+
+pub vision_does_not_give_the_event : (father : Entity) → (Account-Told vision_only yusuf father) × ((Sincere
+    vision_only yusuf father) × ((Account-Saw vision_only yusuf) × ((Account-Occurred vision_only yusuf → ⊥) ×
+    (Veridical vision_only yusuf → ⊥))))
+vision_does_not_give_the_event = vision_does_not_give_the_event′
+
+pub report_does_not_give_the_vision : (father : Entity) → (Account-Told words_only yusuf father) × ((Account-Saw
+    words_only yusuf → ⊥) × (Sincere words_only yusuf father → ⊥))
+report_does_not_give_the_vision = report_does_not_give_the_vision′
+
+pub thirteen_bodies : (◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄
+    5 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 7 Quran-S012-a4)) [ "أَحَدَ", "عَشَرَ",
+       "كَوْكَبًا",
+       "وَٱلشَّمْسَ",
+       "وَٱلْقَمَرَ" ]) ×
+    ((◌≡◌ {0} {A = ℕ} bodies 13) × ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ stars bodies)
+thirteen_bodies = thirteen_bodies′
+
+pub vision_from_a_sincere_report : (◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄
+    3 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 1 Quran-S012-a4)) [ "قَالَ", "يُوسُفُ",
+       "لِأَبِيهِ" ]) × ((m : Account) → (father : Entity) → Account-Told m yusuf father →
+    Sincere m yusuf father → Account-Saw m yusuf)
+vision_from_a_sincere_report = vision_from_a_sincere_report′
+
+pub father_unnamed_in_this_verse : (Membership-mem {0, 0} {α = String} {γ = List {0} String} ⦃i = List-inst_membership {0}
+    {α = String}⦄ Quran-S012-a4 (strLit "يَعْقُوبَ") → ⊥) × ◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String}
+    ⦃cα = String-coded⦄ 2 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 11 Quran-S012-a6)) [ "ءَالِ",
+       "يَعْقُوبَ" ]
+father_unnamed_in_this_verse = father_unnamed_in_this_verse′

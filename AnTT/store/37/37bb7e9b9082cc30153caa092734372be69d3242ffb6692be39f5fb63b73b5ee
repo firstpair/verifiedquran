@@ -1,0 +1,10 @@
+from ml.Init.Prelude use List, Option, Option-none-con as none, String
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+
+abbrev pub Quran-S009-invocation : Option (List String)
+Quran-S009-invocation = none
+
+abbrev pub Quran-S009-a1 : List String
+Quran-S009-a1 =
+  [ "بَرَآءَةٌ", "مِّنَ", "ٱللَّهِ", "وَرَسُولِهِۦٓ", "إِلَى", "ٱلَّذِينَ", "عَـٰهَدتُّم", "مِّنَ",
+  "ٱلْمُشْرِكِينَ" ]

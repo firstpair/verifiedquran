@@ -1,0 +1,66 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S099-a4 : List String
+Quran-S099-a4 = [ "يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا" ]
+
+abbrev pub Quran-S099-a1 : List String
+Quran-S099-a1 = [ "إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ", "زِلْزَالَهَا" ]
+
+abbrev pub Quran-S099-a2 : List String
+Quran-S099-a2 = [ "وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا" ]
+
+abbrev pub Quran-S099-a3 : List String
+Quran-S099-a3 = [ "وَقَالَ", "ٱلْإِنسَـٰنُ", "مَا", "لَهَا" ]
+
+abbrev pub Quran-S099-a5 : List String
+Quran-S099-a5 = [ "بِأَنَّ", "رَبَّكَ", "أَوْحَىٰ", "لَهَا" ]
+
+abbrev pub Quran-S099-a6 : List String
+Quran-S099-a6 =
+  [ "يَوْمَئِذٍ", "يَصْدُرُ", "ٱلنَّاسُ", "أَشْتَاتًا", "لِّيُرَوْا۟", "أَعْمَـٰلَهُمْ" ]
+
+abbrev pub Quran-S099-a7 : List String
+Quran-S099-a7 = [ "فَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "خَيْرًا", "يَرَهُۥ" ]
+
+abbrev pub Quran-S099-a8 : List String
+Quran-S099-a8 = [ "وَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "شَرًّا", "يَرَهُۥ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S099-a1, Quran-S099-a2, Quran-S099-a3, Quran-S099-a4, Quran-S099-a5, Quran-S099-a6,
+  Quran-S099-a7, Quran-S099-a8 ]
+
+pub Quran-S099-v4 : get? ayahs 3 ≡ some [ "يَوْمَئِذٍ", "تُحَدِّثُ", "أَخْبَارَهَا" ]
+Quran-S099-v4 = rfl
+
+pub Quran-S099-v3 : get? ayahs 2 ≡ some [ "وَقَالَ", "ٱلْإِنسَـٰنُ", "مَا", "لَهَا" ]
+Quran-S099-v3 = rfl
+
+pub Quran-S099-v5 : get? ayahs 4 ≡ some [ "بِأَنَّ", "رَبَّكَ", "أَوْحَىٰ", "لَهَا" ]
+Quran-S099-v5 = rfl
+
+pub Quran-S099-v6 :
+  get? ayahs 5 ≡ some [ "يَوْمَئِذٍ", "يَصْدُرُ", "ٱلنَّاسُ", "أَشْتَاتًا", "لِّيُرَوْا۟",
+    "أَعْمَـٰلَهُمْ" ]
+Quran-S099-v6 = rfl
+
+pub Quran-S099-v8 :
+  get? ayahs 7 ≡ some [ "وَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "شَرًّا", "يَرَهُۥ" ]
+Quran-S099-v8 = rfl
+
+pub Quran-S099-v2 : get? ayahs 1 ≡ some [ "وَأَخْرَجَتِ", "ٱلْأَرْضُ", "أَثْقَالَهَا" ]
+Quran-S099-v2 = rfl
+
+pub Quran-S099-count : length ayahs ≡ 8
+Quran-S099-count = rfl
+
+pub Quran-S099-v1 : get? ayahs 0 ≡ some [ "إِذَا", "زُلْزِلَتِ", "ٱلْأَرْضُ", "زِلْزَالَهَا" ]
+Quran-S099-v1 = rfl
+
+pub Quran-S099-v7 :
+  get? ayahs 6 ≡ some [ "فَمَن", "يَعْمَلْ", "مِثْقَالَ", "ذَرَّةٍ", "خَيْرًا", "يَرَهُۥ" ]
+Quran-S099-v7 = rfl

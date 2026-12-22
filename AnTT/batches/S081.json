@@ -45,11 +45,8 @@
   "lean-to-antt": "4c67ff130b4a2bb061be8011d046f460e32e463fbafc94175593e7642bbab001",
   "lean-dump": "929c66aa54412536544258750c0c8330d0122f1a6aaf49c6efc5ebcd65c6b87a",
   "overrides.dump": "4f5be2cda73d4d05290e71de9851d7da61cc2fe26fd100baf6d910046aff78fa",
-  "check_parallel.py": "4a76d8ac9806300410f24aa90469e7f1b2193de7c9252e20b0f2efd5cb019f3f",
-  "kernel_pair.py": "ebade0b53241fae2959a9200625dfe45af99773443a123e6dfb9a30f907acac8",
-  "quoted_check.py": "10e8d66f5d33775e4fdfe5bc0fa87b8b11361bc98774698b015f080dd7e789f4",
-  "lean_strings.py": "deb7a40cc0e4a8b5d61fcb59ee579a1b82e18b4d2b6b60c0105961bbaa946220",
-  "quote_project.py": "9b79cedfe1c92b2a00fc671eb8467a7bc22845497413f8b220737805b5740d19"
+  "readable.py": "41eb2c84f9ead0f4fe838f46f1dbb096722770d4c97bc0ad0acbd13f0dc7e197",
+  "Notation.antt": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed"
  },
  "extensions": [
   "nat",
@@ -61,28 +58,36 @@
   "Prim.Axiom.lem",
   "ml.Base.Choice.eps"
  ],
- "items": 4830,
+ "items": 4930,
  "parallel": true,
  "kernels": {
   "new": {
-   "items": 4830,
-   "modules": 67,
+   "items": 4930,
    "exit": 0,
    "threads": 1
   },
   "proved": {
-   "items": 4830,
-   "modules": 67,
+   "items": 4930,
    "exit": 0,
    "threads": 1
   }
  },
- "cache_sha256": "19061e3632026269b0a67ffb1cbffc315f2042b2c4f62d58e49d05c5ebfbfb21",
- "verdict": "PASSED: 347 of 347 declarations; each kernel checked 4830 items.",
- "archive_sha256": "89b216c583771b8ccaed2112a874820a36656c72c4677dfe73010172d2950c38",
+ "verdict": "PASSED: 30 of 30 targets; each kernel checked 4930 items.",
+ "translated": {
+  "manifest": "translated/S081.json",
+  "items": 4830,
+  "archive_sha256": "89b216c583771b8ccaed2112a874820a36656c72c4677dfe73010172d2950c38"
+ },
+ "elaborations_tried": 1,
  "files": {
   "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
-  "reading/src/VerifiedQuran/Text/S081.antt.in": "c0ebb31491eed894d8c49b45d72224f8f38393f2ce6968ecb6407f0860d964a5",
+  "reading/src/VerifiedQuran.antt.in": "2bdde61e27998d8bca4b5ee355842ec31fb72feb0c47cca7ea12663d21cd60a4",
+  "reading/src/VerifiedQuran/Notation.antt.in": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed",
+  "reading/src/VerifiedQuran/Text.antt.in": "65828231f2572ab7f8d41ade77d8ddb2ac883c242c97280a424a2d1149c0408c",
+  "reading/src/VerifiedQuran/Text/S081.antt.in": "8271aa5e253886820bee6fc288be1974aededef6b4df7babcb41c93890d7b1ed",
+  "reading/src/VerifiedQuran/Translated.antt.in": "2194b93c853721c00f31156955b7df48af3d8f394cc8b7573eaa170cfe63cf5e",
+  "reading/src/VerifiedQuran/Translated/Text.antt.in": "65828231f2572ab7f8d41ade77d8ddb2ac883c242c97280a424a2d1149c0408c",
+  "reading/src/VerifiedQuran/Translated/Text/S081.antt.in": "47ec1b59d9da20fd2fdd15260a1ad08d27d6b24524e226c7ab88eadf20b16156",
   "src/Base.antt": "f7da1911e6076fd9dde31176e915eda9ccd31f634ac12325c2c650f085852c42",
   "src/Base/Cases.antt": "7a669432e8e430db17617bed12417590e2e99f5e0c7d55bcebc36e8a0e4c31ed",
   "src/Base/Choice.antt": "d1d18435a7db7dd2095db71e1bd8788d763a52e225454085b86bf359cff4beed",
@@ -121,8 +126,344 @@
   "src/Init/WF.antt": "bec476ec2a7072b18c5fe2c414c217aa9b9707dbb2142bc34f2ce14a464f2cf0",
   "src/LeanText.antt": "21f8654f3a38b49174d1ee2b2a72109493b4458ed6efce8a77431aff05647645",
   "src/Lib.antt": "ee38582e99cc2082a778a293aaf5a684df1980a57aa8913c4f47955a812b2d11",
-  "src/VerifiedQuran.antt": "2194b93c853721c00f31156955b7df48af3d8f394cc8b7573eaa170cfe63cf5e",
+  "src/VerifiedQuran.antt": "2bdde61e27998d8bca4b5ee355842ec31fb72feb0c47cca7ea12663d21cd60a4",
+  "src/VerifiedQuran/Notation.antt": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed",
   "src/VerifiedQuran/Text.antt": "65828231f2572ab7f8d41ade77d8ddb2ac883c242c97280a424a2d1149c0408c",
-  "src/VerifiedQuran/Text/S081.antt": "d406519ae4194fde7b7b9390d89966f2ee910638861dc156157b57ace49e55bd"
+  "src/VerifiedQuran/Text/S081.antt": "9fee757ad34de326098233015058fcadd9a89011d4b207eec0f01648afdc822e",
+  "src/VerifiedQuran/Translated.antt": "2194b93c853721c00f31156955b7df48af3d8f394cc8b7573eaa170cfe63cf5e",
+  "src/VerifiedQuran/Translated/Text.antt": "65828231f2572ab7f8d41ade77d8ddb2ac883c242c97280a424a2d1149c0408c",
+  "src/VerifiedQuran/Translated/Text/S081.antt": "6de126abe0e98e74082b93db1200101bdd48e8fd9db194a3fa839081c6c01ee2"
+ },
+ "theorems": {
+  "Quran.S081.count": {
+   "batch": "S081",
+   "symbol": "Quran-S081-count",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 137,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 137,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 94,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v1": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v1",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 146,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 146,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 109,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v2": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v2",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 121,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 121,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 62,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v3": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v3",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 184,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 184,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 187,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v4": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v4",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 163,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 163,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 144,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v5": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v5",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 187,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 187,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 193,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v6": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v6",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 103,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 103,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 27,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v7": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v7",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 152,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 152,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 121,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v8": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v8",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 112,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 112,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 45,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v9": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v9",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 178,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 178,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 175,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v10": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v10",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 190,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 190,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 199,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v11": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v11",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 181,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 181,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 181,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v12": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v12",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 140,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 140,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 97,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v13": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v13",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 166,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 166,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 150,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v14": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v14",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 149,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 149,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 115,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v15": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v15",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 172,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 172,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 162,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v16": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v16",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 127,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 127,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 75,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v17": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v17",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 106,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 106,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 33,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v18": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v18",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 169,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 169,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 156,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v19": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v19",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 160,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 160,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 137,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v20": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v20",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 130,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 130,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 80,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v21": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v21",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 109,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 109,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 39,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v22": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v22",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 115,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 115,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 51,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v23": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v23",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 134,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 134,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 87,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v24": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v24",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 124,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 124,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 68,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v25": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v25",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 193,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 193,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 205,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v26": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v26",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 118,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 118,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 57,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v27": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v27",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 175,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 175,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 168,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v28": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v28",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 143,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 143,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 103,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Quran.S081.v29": {
+   "batch": "S081",
+   "symbol": "Quran-S081-v29",
+   "file": "src/VerifiedQuran/Text/S081.antt",
+   "line": 155,
+   "reading": "reading/src/VerifiedQuran/Text/S081.antt.in",
+   "reading_line": 155,
+   "translated": "src/VerifiedQuran/Translated/Text/S081.antt",
+   "translated_line": 127,
+   "axioms": "Prim.Axiom.lem"
+  }
  }
 }

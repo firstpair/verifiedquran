@@ -1,0 +1,111 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S091-a5 : List String
+Quran-S091-a5 = [ "وَٱلسَّمَآءِ", "وَمَا", "بَنَىٰهَا" ]
+
+abbrev pub Quran-S091-a1 : List String
+Quran-S091-a1 = [ "وَٱلشَّمْسِ", "وَضُحَىٰهَا" ]
+
+abbrev pub Quran-S091-a2 : List String
+Quran-S091-a2 = [ "وَٱلْقَمَرِ", "إِذَا", "تَلَىٰهَا" ]
+
+abbrev pub Quran-S091-a3 : List String
+Quran-S091-a3 = [ "وَٱلنَّهَارِ", "إِذَا", "جَلَّىٰهَا" ]
+
+abbrev pub Quran-S091-a4 : List String
+Quran-S091-a4 = [ "وَٱلَّيْلِ", "إِذَا", "يَغْشَىٰهَا" ]
+
+abbrev pub Quran-S091-a6 : List String
+Quran-S091-a6 = [ "وَٱلْأَرْضِ", "وَمَا", "طَحَىٰهَا" ]
+
+abbrev pub Quran-S091-a7 : List String
+Quran-S091-a7 = [ "وَنَفْسٍ", "وَمَا", "سَوَّىٰهَا" ]
+
+abbrev pub Quran-S091-a8 : List String
+Quran-S091-a8 = [ "فَأَلْهَمَهَا", "فُجُورَهَا", "وَتَقْوَىٰهَا" ]
+
+abbrev pub Quran-S091-a9 : List String
+Quran-S091-a9 = [ "قَدْ", "أَفْلَحَ", "مَن", "زَكَّىٰهَا" ]
+
+abbrev pub Quran-S091-a10 : List String
+Quran-S091-a10 = [ "وَقَدْ", "خَابَ", "مَن", "دَسَّىٰهَا" ]
+
+abbrev pub Quran-S091-a11 : List String
+Quran-S091-a11 = [ "كَذَّبَتْ", "ثَمُودُ", "بِطَغْوَىٰهَآ" ]
+
+abbrev pub Quran-S091-a12 : List String
+Quran-S091-a12 = [ "إِذِ", "ٱنۢبَعَثَ", "أَشْقَىٰهَا" ]
+
+abbrev pub Quran-S091-a13 : List String
+Quran-S091-a13 =
+  [ "فَقَالَ", "لَهُمْ", "رَسُولُ", "ٱللَّهِ", "نَاقَةَ", "ٱللَّهِ", "وَسُقْيَـٰهَا" ]
+
+abbrev pub Quran-S091-a14 : List String
+Quran-S091-a14 =
+  [ "فَكَذَّبُوهُ", "فَعَقَرُوهَا", "فَدَمْدَمَ", "عَلَيْهِمْ", "رَبُّهُم", "بِذَنۢبِهِمْ",
+  "فَسَوَّىٰهَا" ]
+
+abbrev pub Quran-S091-a15 : List String
+Quran-S091-a15 = [ "وَلَا", "يَخَافُ", "عُقْبَـٰهَا" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S091-a1, Quran-S091-a2, Quran-S091-a3, Quran-S091-a4, Quran-S091-a5, Quran-S091-a6,
+  Quran-S091-a7, Quran-S091-a8, Quran-S091-a9, Quran-S091-a10, Quran-S091-a11, Quran-S091-a12,
+  Quran-S091-a13, Quran-S091-a14, Quran-S091-a15 ]
+
+pub Quran-S091-v3 : get? ayahs 2 ≡ some [ "وَٱلنَّهَارِ", "إِذَا", "جَلَّىٰهَا" ]
+Quran-S091-v3 = rfl
+
+pub Quran-S091-v7 : get? ayahs 6 ≡ some [ "وَنَفْسٍ", "وَمَا", "سَوَّىٰهَا" ]
+Quran-S091-v7 = rfl
+
+pub Quran-S091-v6 : get? ayahs 5 ≡ some [ "وَٱلْأَرْضِ", "وَمَا", "طَحَىٰهَا" ]
+Quran-S091-v6 = rfl
+
+pub Quran-S091-v4 : get? ayahs 3 ≡ some [ "وَٱلَّيْلِ", "إِذَا", "يَغْشَىٰهَا" ]
+Quran-S091-v4 = rfl
+
+pub Quran-S091-v13 :
+  get? ayahs 12 ≡ some [ "فَقَالَ", "لَهُمْ", "رَسُولُ", "ٱللَّهِ", "نَاقَةَ", "ٱللَّهِ",
+    "وَسُقْيَـٰهَا" ]
+Quran-S091-v13 = rfl
+
+pub Quran-S091-v5 : get? ayahs 4 ≡ some [ "وَٱلسَّمَآءِ", "وَمَا", "بَنَىٰهَا" ]
+Quran-S091-v5 = rfl
+
+pub Quran-S091-v8 : get? ayahs 7 ≡ some [ "فَأَلْهَمَهَا", "فُجُورَهَا", "وَتَقْوَىٰهَا" ]
+Quran-S091-v8 = rfl
+
+pub Quran-S091-count : length ayahs ≡ 15
+Quran-S091-count = rfl
+
+pub Quran-S091-v12 : get? ayahs 11 ≡ some [ "إِذِ", "ٱنۢبَعَثَ", "أَشْقَىٰهَا" ]
+Quran-S091-v12 = rfl
+
+pub Quran-S091-v10 : get? ayahs 9 ≡ some [ "وَقَدْ", "خَابَ", "مَن", "دَسَّىٰهَا" ]
+Quran-S091-v10 = rfl
+
+pub Quran-S091-v2 : get? ayahs 1 ≡ some [ "وَٱلْقَمَرِ", "إِذَا", "تَلَىٰهَا" ]
+Quran-S091-v2 = rfl
+
+pub Quran-S091-v9 : get? ayahs 8 ≡ some [ "قَدْ", "أَفْلَحَ", "مَن", "زَكَّىٰهَا" ]
+Quran-S091-v9 = rfl
+
+pub Quran-S091-v1 : get? ayahs 0 ≡ some [ "وَٱلشَّمْسِ", "وَضُحَىٰهَا" ]
+Quran-S091-v1 = rfl
+
+pub Quran-S091-v14 :
+  get? ayahs 13 ≡ some [ "فَكَذَّبُوهُ", "فَعَقَرُوهَا", "فَدَمْدَمَ", "عَلَيْهِمْ", "رَبُّهُم",
+    "بِذَنۢبِهِمْ", "فَسَوَّىٰهَا" ]
+Quran-S091-v14 = rfl
+
+pub Quran-S091-v15 : get? ayahs 14 ≡ some [ "وَلَا", "يَخَافُ", "عُقْبَـٰهَا" ]
+Quran-S091-v15 = rfl
+
+pub Quran-S091-v11 : get? ayahs 10 ≡ some [ "كَذَّبَتْ", "ثَمُودُ", "بِطَغْوَىٰهَآ" ]
+Quran-S091-v11 = rfl

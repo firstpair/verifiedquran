@@ -1,0 +1,33 @@
+from ml.Init.Prelude use List, Option, Option-none-con as none, String
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+
+abbrev pub Quran-S001-a1 : List String
+Quran-S001-a1 = [ "بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ" ]
+
+abbrev pub Quran-S001-a3 : List String
+Quran-S001-a3 = [ "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ" ]
+
+abbrev pub Quran-S001-a4 : List String
+Quran-S001-a4 = [ "مَـٰلِكِ", "يَوْمِ", "ٱلدِّينِ" ]
+
+abbrev pub Quran-S001-a7 : List String
+Quran-S001-a7 =
+  [ "صِرَٰطَ", "ٱلَّذِينَ", "أَنْعَمْتَ", "عَلَيْهِمْ", "غَيْرِ", "ٱلْمَغْضُوبِ", "عَلَيْهِمْ",
+  "وَلَا", "ٱلضَّآلِّينَ" ]
+
+abbrev pub Quran-S001-a6 : List String
+Quran-S001-a6 = [ "ٱهْدِنَا", "ٱلصِّرَٰطَ", "ٱلْمُسْتَقِيمَ" ]
+
+abbrev pub Quran-S001-a2 : List String
+Quran-S001-a2 = [ "ٱلْحَمْدُ", "لِلَّهِ", "رَبِّ", "ٱلْعَـٰلَمِينَ" ]
+
+abbrev pub Quran-S001-a5 : List String
+Quran-S001-a5 = [ "إِيَّاكَ", "نَعْبُدُ", "وَإِيَّاكَ", "نَسْتَعِينُ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S001-a1, Quran-S001-a2, Quran-S001-a3, Quran-S001-a4, Quran-S001-a5, Quran-S001-a6,
+  Quran-S001-a7 ]
+
+abbrev pub Quran-S001-invocation : Option (List String)
+Quran-S001-invocation = none

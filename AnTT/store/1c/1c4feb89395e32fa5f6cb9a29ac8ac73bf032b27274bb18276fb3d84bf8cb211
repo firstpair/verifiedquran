@@ -1,0 +1,390 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-cons, List-cons-con, List-length as length, Option-some-con as
+    some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S069-a16 : List String
+Quran-S069-a16 = [ "وَٱنشَقَّتِ", "ٱلسَّمَآءُ", "فَهِىَ", "يَوْمَئِذٍ", "وَاهِيَةٌ" ]
+
+abbrev pub Quran-S069-a46 : List String
+Quran-S069-a46 = [ "ثُمَّ", "لَقَطَعْنَا", "مِنْهُ", "ٱلْوَتِينَ" ]
+
+abbrev pub Quran-S069-a47 : List String
+Quran-S069-a47 = [ "فَمَا", "مِنكُم", "مِّنْ", "أَحَدٍ", "عَنْهُ", "حَـٰجِزِينَ" ]
+
+abbrev pub Quran-S069-a48 : List String
+Quran-S069-a48 = [ "وَإِنَّهُۥ", "لَتَذْكِرَةٌ", "لِّلْمُتَّقِينَ" ]
+
+abbrev pub Quran-S069-a49 : List String
+Quran-S069-a49 = [ "وَإِنَّا", "لَنَعْلَمُ", "أَنَّ", "مِنكُم", "مُّكَذِّبِينَ" ]
+
+abbrev pub Quran-S069-a50 : List String
+Quran-S069-a50 = [ "وَإِنَّهُۥ", "لَحَسْرَةٌ", "عَلَى", "ٱلْكَـٰفِرِينَ" ]
+
+abbrev pub Quran-S069-a51 : List String
+Quran-S069-a51 = [ "وَإِنَّهُۥ", "لَحَقُّ", "ٱلْيَقِينِ" ]
+
+abbrev pub Quran-S069-a52 : List String
+Quran-S069-a52 = [ "فَسَبِّحْ", "بِٱسْمِ", "رَبِّكَ", "ٱلْعَظِيمِ" ]
+
+abbrev pub Quran-S069-a40 : List String
+Quran-S069-a40 = [ "إِنَّهُۥ", "لَقَوْلُ", "رَسُولٍ", "كَرِيمٍ" ]
+
+abbrev pub Quran-S069-a41 : List String
+Quran-S069-a41 = [ "وَمَا", "هُوَ", "بِقَوْلِ", "شَاعِرٍ", "ۚ", "قَلِيلًا", "مَّا", "تُؤْمِنُونَ" ]
+
+abbrev pub Quran-S069-a42 : List String
+Quran-S069-a42 = [ "وَلَا", "بِقَوْلِ", "كَاهِنٍ", "ۚ", "قَلِيلًا", "مَّا", "تَذَكَّرُونَ" ]
+
+abbrev pub Quran-S069-a43 : List String
+Quran-S069-a43 = [ "تَنزِيلٌ", "مِّن", "رَّبِّ", "ٱلْعَـٰلَمِينَ" ]
+
+abbrev pub Quran-S069-a44 : List String
+Quran-S069-a44 = [ "وَلَوْ", "تَقَوَّلَ", "عَلَيْنَا", "بَعْضَ", "ٱلْأَقَاوِيلِ" ]
+
+abbrev pub Quran-S069-a45 : List String
+Quran-S069-a45 = [ "لَأَخَذْنَا", "مِنْهُ", "بِٱلْيَمِينِ" ]
+
+abbrev pub Quran-S069-a33 : List String
+Quran-S069-a33 = [ "إِنَّهُۥ", "كَانَ", "لَا", "يُؤْمِنُ", "بِٱللَّهِ", "ٱلْعَظِيمِ" ]
+
+abbrev pub Quran-S069-a34 : List String
+Quran-S069-a34 = [ "وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ" ]
+
+abbrev pub Quran-S069-a35 : List String
+Quran-S069-a35 = [ "فَلَيْسَ", "لَهُ", "ٱلْيَوْمَ", "هَـٰهُنَا", "حَمِيمٌ" ]
+
+abbrev pub Quran-S069-a36 : List String
+Quran-S069-a36 = [ "وَلَا", "طَعَامٌ", "إِلَّا", "مِنْ", "غِسْلِينٍ" ]
+
+abbrev pub Quran-S069-a37 : List String
+Quran-S069-a37 = [ "لَّا", "يَأْكُلُهُۥٓ", "إِلَّا", "ٱلْخَـٰطِـُٔونَ" ]
+
+abbrev pub Quran-S069-a38 : List String
+Quran-S069-a38 = [ "فَلَآ", "أُقْسِمُ", "بِمَا", "تُبْصِرُونَ" ]
+
+abbrev pub Quran-S069-a39 : List String
+Quran-S069-a39 = [ "وَمَا", "لَا", "تُبْصِرُونَ" ]
+
+abbrev pub Quran-S069-a27 : List String
+Quran-S069-a27 = [ "يَـٰلَيْتَهَا", "كَانَتِ", "ٱلْقَاضِيَةَ" ]
+
+abbrev pub Quran-S069-a28 : List String
+Quran-S069-a28 = [ "مَآ", "أَغْنَىٰ", "عَنِّى", "مَالِيَهْ", "ۜ" ]
+
+abbrev pub Quran-S069-a29 : List String
+Quran-S069-a29 = [ "هَلَكَ", "عَنِّى", "سُلْطَـٰنِيَهْ" ]
+
+abbrev pub Quran-S069-a30 : List String
+Quran-S069-a30 = [ "خُذُوهُ", "فَغُلُّوهُ" ]
+
+abbrev pub Quran-S069-a31 : List String
+Quran-S069-a31 = [ "ثُمَّ", "ٱلْجَحِيمَ", "صَلُّوهُ" ]
+
+abbrev pub Quran-S069-a32 : List String
+Quran-S069-a32 =
+  [ "ثُمَّ", "فِى", "سِلْسِلَةٍ", "ذَرْعُهَا", "سَبْعُونَ", "ذِرَاعًا", "فَٱسْلُكُوهُ" ]
+
+abbrev pub Quran-S069-a20 : List String
+Quran-S069-a20 = [ "إِنِّى", "ظَنَنتُ", "أَنِّى", "مُلَـٰقٍ", "حِسَابِيَهْ" ]
+
+abbrev pub Quran-S069-a21 : List String
+Quran-S069-a21 = [ "فَهُوَ", "فِى", "عِيشَةٍ", "رَّاضِيَةٍ" ]
+
+abbrev pub Quran-S069-a22 : List String
+Quran-S069-a22 = [ "فِى", "جَنَّةٍ", "عَالِيَةٍ" ]
+
+abbrev pub Quran-S069-a23 : List String
+Quran-S069-a23 = [ "قُطُوفُهَا", "دَانِيَةٌ" ]
+
+abbrev pub Quran-S069-a24 : List String
+Quran-S069-a24 =
+  [ "كُلُوا۟", "وَٱشْرَبُوا۟", "هَنِيٓـًٔۢا", "بِمَآ", "أَسْلَفْتُمْ", "فِى", "ٱلْأَيَّامِ",
+  "ٱلْخَالِيَةِ" ]
+
+abbrev pub Quran-S069-a25 : List String
+Quran-S069-a25 =
+  [ "وَأَمَّا", "مَنْ", "أُوتِىَ", "كِتَـٰبَهُۥ", "بِشِمَالِهِۦ", "فَيَقُولُ", "يَـٰلَيْتَنِى",
+  "لَمْ", "أُوتَ", "كِتَـٰبِيَهْ" ]
+
+abbrev pub Quran-S069-a26 : List String
+Quran-S069-a26 = [ "وَلَمْ", "أَدْرِ", "مَا", "حِسَابِيَهْ" ]
+
+abbrev pub Quran-S069-a14 : List String
+Quran-S069-a14 = [ "وَحُمِلَتِ", "ٱلْأَرْضُ", "وَٱلْجِبَالُ", "فَدُكَّتَا", "دَكَّةً", "وَٰحِدَةً" ]
+
+abbrev pub Quran-S069-a15 : List String
+Quran-S069-a15 = [ "فَيَوْمَئِذٍ", "وَقَعَتِ", "ٱلْوَاقِعَةُ" ]
+
+abbrev pub Quran-S069-a17 : List String
+Quran-S069-a17 =
+  [ "وَٱلْمَلَكُ", "عَلَىٰٓ", "أَرْجَآئِهَا", "ۚ", "وَيَحْمِلُ", "عَرْشَ", "رَبِّكَ", "فَوْقَهُمْ",
+  "يَوْمَئِذٍ", "ثَمَـٰنِيَةٌ" ]
+
+abbrev pub Quran-S069-a18 : List String
+Quran-S069-a18 = [ "يَوْمَئِذٍ", "تُعْرَضُونَ", "لَا", "تَخْفَىٰ", "مِنكُمْ", "خَافِيَةٌ" ]
+
+abbrev pub Quran-S069-a19 : List String
+Quran-S069-a19 =
+  [ "فَأَمَّا", "مَنْ", "أُوتِىَ", "كِتَـٰبَهُۥ", "بِيَمِينِهِۦ", "فَيَقُولُ", "هَآؤُمُ",
+  "ٱقْرَءُوا۟", "كِتَـٰبِيَهْ" ]
+
+abbrev pub Quran-S069-a7 : List String
+Quran-S069-a7 =
+  [ "سَخَّرَهَا", "عَلَيْهِمْ", "سَبْعَ", "لَيَالٍ", "وَثَمَـٰنِيَةَ", "أَيَّامٍ", "حُسُومًا",
+  "فَتَرَى", "ٱلْقَوْمَ", "فِيهَا", "صَرْعَىٰ", "كَأَنَّهُمْ", "أَعْجَازُ", "نَخْلٍ", "خَاوِيَةٍ" ]
+
+abbrev pub Quran-S069-a8 : List String
+Quran-S069-a8 = [ "فَهَلْ", "تَرَىٰ", "لَهُم", "مِّنۢ", "بَاقِيَةٍ" ]
+
+abbrev pub Quran-S069-a9 : List String
+Quran-S069-a9 =
+  [ "وَجَآءَ", "فِرْعَوْنُ", "وَمَن", "قَبْلَهُۥ", "وَٱلْمُؤْتَفِكَـٰتُ", "بِٱلْخَاطِئَةِ" ]
+
+abbrev pub Quran-S069-a10 : List String
+Quran-S069-a10 = [ "فَعَصَوْا۟", "رَسُولَ", "رَبِّهِمْ", "فَأَخَذَهُمْ", "أَخْذَةً", "رَّابِيَةً" ]
+
+abbrev pub Quran-S069-a11 : List String
+Quran-S069-a11 =
+  [ "إِنَّا", "لَمَّا", "طَغَا", "ٱلْمَآءُ", "حَمَلْنَـٰكُمْ", "فِى", "ٱلْجَارِيَةِ" ]
+
+abbrev pub Quran-S069-a12 : List String
+Quran-S069-a12 = [ "لِنَجْعَلَهَا", "لَكُمْ", "تَذْكِرَةً", "وَتَعِيَهَآ", "أُذُنٌ", "وَٰعِيَةٌ" ]
+
+abbrev pub Quran-S069-a13 : List String
+Quran-S069-a13 = [ "فَإِذَا", "نُفِخَ", "فِى", "ٱلصُّورِ", "نَفْخَةٌ", "وَٰحِدَةٌ" ]
+
+abbrev pub Quran-S069-a1 : List String
+Quran-S069-a1 = [ "ٱلْحَآقَّةُ" ]
+
+abbrev pub Quran-S069-a2 : List String
+Quran-S069-a2 = [ "مَا", "ٱلْحَآقَّةُ" ]
+
+abbrev pub Quran-S069-a3 : List String
+Quran-S069-a3 = [ "وَمَآ", "أَدْرَىٰكَ", "مَا", "ٱلْحَآقَّةُ" ]
+
+abbrev pub Quran-S069-a4 : List String
+Quran-S069-a4 = [ "كَذَّبَتْ", "ثَمُودُ", "وَعَادٌۢ", "بِٱلْقَارِعَةِ" ]
+
+abbrev pub Quran-S069-a5 : List String
+Quran-S069-a5 = [ "فَأَمَّا", "ثَمُودُ", "فَأُهْلِكُوا۟", "بِٱلطَّاغِيَةِ" ]
+
+abbrev pub Quran-S069-a6 : List String
+Quran-S069-a6 = [ "وَأَمَّا", "عَادٌ", "فَأُهْلِكُوا۟", "بِرِيحٍ", "صَرْصَرٍ", "عَاتِيَةٍ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  List-cons Quran-S069-a1 (List-cons-con Quran-S069-a2 (List-cons-con Quran-S069-a3 (List-cons-con
+  Quran-S069-a4 (List-cons-con Quran-S069-a5 (List-cons-con Quran-S069-a6 (List-cons-con
+  Quran-S069-a7 (List-cons-con Quran-S069-a8 (List-cons-con Quran-S069-a9 (List-cons-con
+  Quran-S069-a10 (List-cons-con Quran-S069-a11 (List-cons-con Quran-S069-a12 (List-cons-con
+  Quran-S069-a13 (List-cons Quran-S069-a14 (List-cons-con Quran-S069-a15 (List-cons-con
+  Quran-S069-a16 (List-cons-con Quran-S069-a17 (List-cons-con Quran-S069-a18 (List-cons-con
+  Quran-S069-a19 (List-cons-con Quran-S069-a20 (List-cons-con Quran-S069-a21 (List-cons-con
+  Quran-S069-a22 (List-cons-con Quran-S069-a23 (List-cons-con Quran-S069-a24 (List-cons-con
+  Quran-S069-a25 (List-cons-con Quran-S069-a26 (List-cons Quran-S069-a27 (List-cons-con
+  Quran-S069-a28 (List-cons-con Quran-S069-a29 (List-cons-con Quran-S069-a30 (List-cons-con
+  Quran-S069-a31 (List-cons-con Quran-S069-a32 (List-cons-con Quran-S069-a33 (List-cons-con
+  Quran-S069-a34 (List-cons-con Quran-S069-a35 (List-cons-con Quran-S069-a36 (List-cons-con
+  Quran-S069-a37 (List-cons-con Quran-S069-a38 (List-cons-con Quran-S069-a39 (List-cons
+  Quran-S069-a40 [ Quran-S069-a41, Quran-S069-a42, Quran-S069-a43, Quran-S069-a44, Quran-S069-a45,
+  Quran-S069-a46, Quran-S069-a47, Quran-S069-a48, Quran-S069-a49, Quran-S069-a50, Quran-S069-a51,
+  Quran-S069-a52 ])))))))))))))))))))))))))))))))))))))))
+
+pub Quran-S069-v18 :
+  get? ayahs 17 ≡ some [ "يَوْمَئِذٍ", "تُعْرَضُونَ", "لَا", "تَخْفَىٰ", "مِنكُمْ", "خَافِيَةٌ" ]
+Quran-S069-v18 = rfl
+
+pub Quran-S069-v12 :
+  get? ayahs 11 ≡ some [ "لِنَجْعَلَهَا", "لَكُمْ", "تَذْكِرَةً", "وَتَعِيَهَآ", "أُذُنٌ",
+    "وَٰعِيَةٌ" ]
+Quran-S069-v12 = rfl
+
+pub Quran-S069-v46 : get? ayahs 45 ≡ some [ "ثُمَّ", "لَقَطَعْنَا", "مِنْهُ", "ٱلْوَتِينَ" ]
+Quran-S069-v46 = rfl
+
+pub Quran-S069-v51 : get? ayahs 50 ≡ some [ "وَإِنَّهُۥ", "لَحَقُّ", "ٱلْيَقِينِ" ]
+Quran-S069-v51 = rfl
+
+pub Quran-S069-v28 : get? ayahs 27 ≡ some [ "مَآ", "أَغْنَىٰ", "عَنِّى", "مَالِيَهْ", "ۜ" ]
+Quran-S069-v28 = rfl
+
+pub Quran-S069-count : length ayahs ≡ 52
+Quran-S069-count = rfl
+
+pub Quran-S069-v31 : get? ayahs 30 ≡ some [ "ثُمَّ", "ٱلْجَحِيمَ", "صَلُّوهُ" ]
+Quran-S069-v31 = rfl
+
+pub Quran-S069-v27 : get? ayahs 26 ≡ some [ "يَـٰلَيْتَهَا", "كَانَتِ", "ٱلْقَاضِيَةَ" ]
+Quran-S069-v27 = rfl
+
+pub Quran-S069-v36 : get? ayahs 35 ≡ some [ "وَلَا", "طَعَامٌ", "إِلَّا", "مِنْ", "غِسْلِينٍ" ]
+Quran-S069-v36 = rfl
+
+pub Quran-S069-v7 :
+  get? ayahs 6 ≡ some [ "سَخَّرَهَا", "عَلَيْهِمْ", "سَبْعَ", "لَيَالٍ", "وَثَمَـٰنِيَةَ",
+    "أَيَّامٍ", "حُسُومًا", "فَتَرَى", "ٱلْقَوْمَ", "فِيهَا", "صَرْعَىٰ", "كَأَنَّهُمْ",
+    "أَعْجَازُ", "نَخْلٍ", "خَاوِيَةٍ" ]
+Quran-S069-v7 = rfl
+
+pub Quran-S069-v52 : get? ayahs 51 ≡ some [ "فَسَبِّحْ", "بِٱسْمِ", "رَبِّكَ", "ٱلْعَظِيمِ" ]
+Quran-S069-v52 = rfl
+
+pub Quran-S069-v29 : get? ayahs 28 ≡ some [ "هَلَكَ", "عَنِّى", "سُلْطَـٰنِيَهْ" ]
+Quran-S069-v29 = rfl
+
+pub Quran-S069-v38 : get? ayahs 37 ≡ some [ "فَلَآ", "أُقْسِمُ", "بِمَا", "تُبْصِرُونَ" ]
+Quran-S069-v38 = rfl
+
+pub Quran-S069-v11 :
+  get? ayahs 10 ≡ some [ "إِنَّا", "لَمَّا", "طَغَا", "ٱلْمَآءُ", "حَمَلْنَـٰكُمْ", "فِى",
+    "ٱلْجَارِيَةِ" ]
+Quran-S069-v11 = rfl
+
+pub Quran-S069-v49 :
+  get? ayahs 48 ≡ some [ "وَإِنَّا", "لَنَعْلَمُ", "أَنَّ", "مِنكُم", "مُّكَذِّبِينَ" ]
+Quran-S069-v49 = rfl
+
+pub Quran-S069-v5 : get? ayahs 4 ≡ some [ "فَأَمَّا", "ثَمُودُ", "فَأُهْلِكُوا۟", "بِٱلطَّاغِيَةِ" ]
+Quran-S069-v5 = rfl
+
+pub Quran-S069-v37 : get? ayahs 36 ≡ some [ "لَّا", "يَأْكُلُهُۥٓ", "إِلَّا", "ٱلْخَـٰطِـُٔونَ" ]
+Quran-S069-v37 = rfl
+
+pub Quran-S069-v4 : get? ayahs 3 ≡ some [ "كَذَّبَتْ", "ثَمُودُ", "وَعَادٌۢ", "بِٱلْقَارِعَةِ" ]
+Quran-S069-v4 = rfl
+
+pub Quran-S069-v13 :
+  get? ayahs 12 ≡ some [ "فَإِذَا", "نُفِخَ", "فِى", "ٱلصُّورِ", "نَفْخَةٌ", "وَٰحِدَةٌ" ]
+Quran-S069-v13 = rfl
+
+pub Quran-S069-v25 :
+  get? ayahs 24 ≡ some [ "وَأَمَّا", "مَنْ", "أُوتِىَ", "كِتَـٰبَهُۥ", "بِشِمَالِهِۦ", "فَيَقُولُ",
+    "يَـٰلَيْتَنِى", "لَمْ", "أُوتَ", "كِتَـٰبِيَهْ" ]
+Quran-S069-v25 = rfl
+
+pub Quran-S069-v33 :
+  get? ayahs 32 ≡ some [ "إِنَّهُۥ", "كَانَ", "لَا", "يُؤْمِنُ", "بِٱللَّهِ", "ٱلْعَظِيمِ" ]
+Quran-S069-v33 = rfl
+
+pub Quran-S069-v15 : get? ayahs 14 ≡ some [ "فَيَوْمَئِذٍ", "وَقَعَتِ", "ٱلْوَاقِعَةُ" ]
+Quran-S069-v15 = rfl
+
+pub Quran-S069-v21 : get? ayahs 20 ≡ some [ "فَهُوَ", "فِى", "عِيشَةٍ", "رَّاضِيَةٍ" ]
+Quran-S069-v21 = rfl
+
+pub Quran-S069-v17 :
+  get? ayahs 16 ≡ some [ "وَٱلْمَلَكُ", "عَلَىٰٓ", "أَرْجَآئِهَا", "ۚ", "وَيَحْمِلُ", "عَرْشَ",
+    "رَبِّكَ", "فَوْقَهُمْ", "يَوْمَئِذٍ", "ثَمَـٰنِيَةٌ" ]
+Quran-S069-v17 = rfl
+
+pub Quran-S069-v30 : get? ayahs 29 ≡ some [ "خُذُوهُ", "فَغُلُّوهُ" ]
+Quran-S069-v30 = rfl
+
+pub Quran-S069-v6 :
+  get? ayahs 5 ≡ some [ "وَأَمَّا", "عَادٌ", "فَأُهْلِكُوا۟", "بِرِيحٍ", "صَرْصَرٍ", "عَاتِيَةٍ" ]
+Quran-S069-v6 = rfl
+
+pub Quran-S069-v47 :
+  get? ayahs 46 ≡ some [ "فَمَا", "مِنكُم", "مِّنْ", "أَحَدٍ", "عَنْهُ", "حَـٰجِزِينَ" ]
+Quran-S069-v47 = rfl
+
+pub Quran-S069-v48 : get? ayahs 47 ≡ some [ "وَإِنَّهُۥ", "لَتَذْكِرَةٌ", "لِّلْمُتَّقِينَ" ]
+Quran-S069-v48 = rfl
+
+pub Quran-S069-v9 :
+  get? ayahs 8 ≡ some [ "وَجَآءَ", "فِرْعَوْنُ", "وَمَن", "قَبْلَهُۥ", "وَٱلْمُؤْتَفِكَـٰتُ",
+    "بِٱلْخَاطِئَةِ" ]
+Quran-S069-v9 = rfl
+
+pub Quran-S069-v43 : get? ayahs 42 ≡ some [ "تَنزِيلٌ", "مِّن", "رَّبِّ", "ٱلْعَـٰلَمِينَ" ]
+Quran-S069-v43 = rfl
+
+pub Quran-S069-v3 : get? ayahs 2 ≡ some [ "وَمَآ", "أَدْرَىٰكَ", "مَا", "ٱلْحَآقَّةُ" ]
+Quran-S069-v3 = rfl
+
+pub Quran-S069-v35 :
+  get? ayahs 34 ≡ some [ "فَلَيْسَ", "لَهُ", "ٱلْيَوْمَ", "هَـٰهُنَا", "حَمِيمٌ" ]
+Quran-S069-v35 = rfl
+
+pub Quran-S069-v50 : get? ayahs 49 ≡ some [ "وَإِنَّهُۥ", "لَحَسْرَةٌ", "عَلَى", "ٱلْكَـٰفِرِينَ" ]
+Quran-S069-v50 = rfl
+
+pub Quran-S069-v2 : get? ayahs 1 ≡ some [ "مَا", "ٱلْحَآقَّةُ" ]
+Quran-S069-v2 = rfl
+
+pub Quran-S069-v24 :
+  get? ayahs 23 ≡ some [ "كُلُوا۟", "وَٱشْرَبُوا۟", "هَنِيٓـًٔۢا", "بِمَآ", "أَسْلَفْتُمْ", "فِى",
+    "ٱلْأَيَّامِ", "ٱلْخَالِيَةِ" ]
+Quran-S069-v24 = rfl
+
+pub Quran-S069-v10 :
+  get? ayahs 9 ≡ some [ "فَعَصَوْا۟", "رَسُولَ", "رَبِّهِمْ", "فَأَخَذَهُمْ", "أَخْذَةً",
+    "رَّابِيَةً" ]
+Quran-S069-v10 = rfl
+
+pub Quran-S069-v34 :
+  get? ayahs 33 ≡ some [ "وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ" ]
+Quran-S069-v34 = rfl
+
+pub Quran-S069-v42 :
+  get? ayahs 41 ≡ some [ "وَلَا", "بِقَوْلِ", "كَاهِنٍ", "ۚ", "قَلِيلًا", "مَّا", "تَذَكَّرُونَ" ]
+Quran-S069-v42 = rfl
+
+pub Quran-S069-v23 : get? ayahs 22 ≡ some [ "قُطُوفُهَا", "دَانِيَةٌ" ]
+Quran-S069-v23 = rfl
+
+pub Quran-S069-v20 :
+  get? ayahs 19 ≡ some [ "إِنِّى", "ظَنَنتُ", "أَنِّى", "مُلَـٰقٍ", "حِسَابِيَهْ" ]
+Quran-S069-v20 = rfl
+
+pub Quran-S069-v44 :
+  get? ayahs 43 ≡ some [ "وَلَوْ", "تَقَوَّلَ", "عَلَيْنَا", "بَعْضَ", "ٱلْأَقَاوِيلِ" ]
+Quran-S069-v44 = rfl
+
+pub Quran-S069-v8 : get? ayahs 7 ≡ some [ "فَهَلْ", "تَرَىٰ", "لَهُم", "مِّنۢ", "بَاقِيَةٍ" ]
+Quran-S069-v8 = rfl
+
+pub Quran-S069-v22 : get? ayahs 21 ≡ some [ "فِى", "جَنَّةٍ", "عَالِيَةٍ" ]
+Quran-S069-v22 = rfl
+
+pub Quran-S069-v14 :
+  get? ayahs 13 ≡ some [ "وَحُمِلَتِ", "ٱلْأَرْضُ", "وَٱلْجِبَالُ", "فَدُكَّتَا", "دَكَّةً",
+    "وَٰحِدَةً" ]
+Quran-S069-v14 = rfl
+
+pub Quran-S069-v1 : get? ayahs 0 ≡ some [ "ٱلْحَآقَّةُ" ]
+Quran-S069-v1 = rfl
+
+pub Quran-S069-v39 : get? ayahs 38 ≡ some [ "وَمَا", "لَا", "تُبْصِرُونَ" ]
+Quran-S069-v39 = rfl
+
+pub Quran-S069-v26 : get? ayahs 25 ≡ some [ "وَلَمْ", "أَدْرِ", "مَا", "حِسَابِيَهْ" ]
+Quran-S069-v26 = rfl
+
+pub Quran-S069-v19 :
+  get? ayahs 18 ≡ some [ "فَأَمَّا", "مَنْ", "أُوتِىَ", "كِتَـٰبَهُۥ", "بِيَمِينِهِۦ", "فَيَقُولُ",
+    "هَآؤُمُ", "ٱقْرَءُوا۟", "كِتَـٰبِيَهْ" ]
+Quran-S069-v19 = rfl
+
+pub Quran-S069-v45 : get? ayahs 44 ≡ some [ "لَأَخَذْنَا", "مِنْهُ", "بِٱلْيَمِينِ" ]
+Quran-S069-v45 = rfl
+
+pub Quran-S069-v41 :
+  get? ayahs 40 ≡ some [ "وَمَا", "هُوَ", "بِقَوْلِ", "شَاعِرٍ", "ۚ", "قَلِيلًا", "مَّا",
+    "تُؤْمِنُونَ" ]
+Quran-S069-v41 = rfl
+
+pub Quran-S069-v16 :
+  get? ayahs 15 ≡ some [ "وَٱنشَقَّتِ", "ٱلسَّمَآءُ", "فَهِىَ", "يَوْمَئِذٍ", "وَاهِيَةٌ" ]
+Quran-S069-v16 = rfl
+
+pub Quran-S069-v32 :
+  get? ayahs 31 ≡ some [ "ثُمَّ", "فِى", "سِلْسِلَةٍ", "ذَرْعُهَا", "سَبْعُونَ", "ذِرَاعًا",
+    "فَٱسْلُكُوهُ" ]
+Quran-S069-v32 = rfl
+
+pub Quran-S069-v40 : get? ayahs 39 ≡ some [ "إِنَّهُۥ", "لَقَوْلُ", "رَسُولٍ", "كَرِيمٍ" ]
+Quran-S069-v40 = rfl

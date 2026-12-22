@@ -1,0 +1,37 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedQuran.Text.S112 use Quran-S112-a1, Quran-S112-a2, Quran-S112-a3, Quran-S112-a4,
+    ayahs, Quran-S112-v3 as Quran-S112-v3′, Quran-S112-v1 as Quran-S112-v1′, Quran-S112-v4 as
+    Quran-S112-v4′, Quran-S112-v2 as Quran-S112-v2′, Quran-S112-count as Quran-S112-count′
+
+pub Quran-S112-v3 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 2) (Option-some-con [ "لَمْ", "يَلِدْ",
+       "وَلَمْ",
+       "يُولَدْ" ])
+Quran-S112-v3 = Quran-S112-v3′
+
+pub Quran-S112-v1 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con [ "قُلْ", "هُوَ",
+       "ٱللَّهُ",
+       "أَحَدٌ" ])
+Quran-S112-v1 = Quran-S112-v1′
+
+pub Quran-S112-v4 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 3) (Option-some-con [ "وَلَمْ", "يَكُن",
+       "لَّهُۥ",
+       "كُفُوًا",
+       "أَحَدٌۢ" ])
+Quran-S112-v4 = Quran-S112-v4′
+
+pub Quran-S112-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ "ٱللَّهُ",
+       "ٱلصَّمَدُ" ])
+Quran-S112-v2 = Quran-S112-v2′
+
+pub Quran-S112-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} ayahs) 4
+Quran-S112-count = Quran-S112-count′

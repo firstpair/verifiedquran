@@ -1,0 +1,55 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S107-a3 : List String
+Quran-S107-a3 = [ "وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ" ]
+
+abbrev pub Quran-S107-a1 : List String
+Quran-S107-a1 = [ "أَرَءَيْتَ", "ٱلَّذِى", "يُكَذِّبُ", "بِٱلدِّينِ" ]
+
+abbrev pub Quran-S107-a2 : List String
+Quran-S107-a2 = [ "فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ" ]
+
+abbrev pub Quran-S107-a4 : List String
+Quran-S107-a4 = [ "فَوَيْلٌ", "لِّلْمُصَلِّينَ" ]
+
+abbrev pub Quran-S107-a5 : List String
+Quran-S107-a5 = [ "ٱلَّذِينَ", "هُمْ", "عَن", "صَلَاتِهِمْ", "سَاهُونَ" ]
+
+abbrev pub Quran-S107-a6 : List String
+Quran-S107-a6 = [ "ٱلَّذِينَ", "هُمْ", "يُرَآءُونَ" ]
+
+abbrev pub Quran-S107-a7 : List String
+Quran-S107-a7 = [ "وَيَمْنَعُونَ", "ٱلْمَاعُونَ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S107-a1, Quran-S107-a2, Quran-S107-a3, Quran-S107-a4, Quran-S107-a5, Quran-S107-a6,
+  Quran-S107-a7 ]
+
+pub Quran-S107-count : length ayahs ≡ 7
+Quran-S107-count = rfl
+
+pub Quran-S107-v1 : get? ayahs 0 ≡ some [ "أَرَءَيْتَ", "ٱلَّذِى", "يُكَذِّبُ", "بِٱلدِّينِ" ]
+Quran-S107-v1 = rfl
+
+pub Quran-S107-v3 : get? ayahs 2 ≡ some [ "وَلَا", "يَحُضُّ", "عَلَىٰ", "طَعَامِ", "ٱلْمِسْكِينِ" ]
+Quran-S107-v3 = rfl
+
+pub Quran-S107-v5 : get? ayahs 4 ≡ some [ "ٱلَّذِينَ", "هُمْ", "عَن", "صَلَاتِهِمْ", "سَاهُونَ" ]
+Quran-S107-v5 = rfl
+
+pub Quran-S107-v7 : get? ayahs 6 ≡ some [ "وَيَمْنَعُونَ", "ٱلْمَاعُونَ" ]
+Quran-S107-v7 = rfl
+
+pub Quran-S107-v6 : get? ayahs 5 ≡ some [ "ٱلَّذِينَ", "هُمْ", "يُرَآءُونَ" ]
+Quran-S107-v6 = rfl
+
+pub Quran-S107-v4 : get? ayahs 3 ≡ some [ "فَوَيْلٌ", "لِّلْمُصَلِّينَ" ]
+Quran-S107-v4 = rfl
+
+pub Quran-S107-v2 : get? ayahs 1 ≡ some [ "فَذَٰلِكَ", "ٱلَّذِى", "يَدُعُّ", "ٱلْيَتِيمَ" ]
+Quran-S107-v2 = rfl

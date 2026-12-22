@@ -44,7 +44,7 @@ python3 scripts/import_tanzil.py --check   # the generated modules are what the 
 lake build                                 # Lean 4.35.0 checks all 122 modules
 python3 scripts/export.py > .lake/statements.json   # every theorem is registered, axioms audited
 python3 scripts/check_mentions.py          # every stored span matches the witness
-python3 AnTT/audit.py                      # every verse in the checked AnTT input decodes to the witness
+python3 AnTT/audit.py                      # verses decode to the witness; short statements match the translator
 ```
 
 AnTT, on Linux with `antt` and `antt-core` from [Rattle revision 3237c14](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56) on PATH:

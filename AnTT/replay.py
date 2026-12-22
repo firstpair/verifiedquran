@@ -29,8 +29,8 @@ HERE = Path(__file__).resolve().parent
 LIMITS = ["--memory-limit", "8GiB", "--step-limit", "500000000"]
 
 
-def replay(label, folder, antt_root):
-    manifest = json.loads((HERE / "batches" / (label + ".json")).read_text())
+def replay(label, folder, antt_root, source="batches"):
+    manifest = json.loads((HERE / source / (label + ".json")).read_text())
     work = Path(folder) if folder else Path(tempfile.mkdtemp(prefix=f"verifiedquran-{label}-"))
     if any(work.iterdir()) if work.exists() else False:
         raise SystemExit(f"{work} is not empty")
@@ -44,6 +44,15 @@ def replay(label, folder, antt_root):
             data = json.dumps(project).encode()
         (work / rel).parent.mkdir(parents=True, exist_ok=True)
         (work / rel).write_bytes(data)
+    record = check(label, work, manifest)
+    if not folder:
+        shutil.rmtree(work)
+    return record
+
+
+def check(label, work, manifest, expect_items=True):
+    """Elaborate the project in work once, freeze the cache, and run both
+    kernels on it at the same time."""
     cache = work / "cache"
     cache.mkdir()
     env = {**os.environ, "ANTT_CACHE_DIR": str(cache), "TERM": "dumb"}
@@ -72,14 +81,12 @@ def replay(label, folder, antt_root):
         for path in [cache, *cache.rglob("*")]:
             path.chmod(path.stat().st_mode | 0o200)
     overlap = max(a["start"], b["start"]) < min(a["end"], b["end"])
-    ok = a["passed"] and b["passed"] and overlap and a["items"] == b["items"] == manifest["items"]
+    ok = a["passed"] and b["passed"] and overlap and a["items"] == b["items"] and (not expect_items or a["items"] == manifest["items"])
     record = {"label": label, "targets": len(manifest["targets"]), "items": a["items"], "expected": manifest["items"],
               "new": a["passed"], "proved": b["passed"], "parallel": overlap, "passed": ok,
               "seconds": round(time.time() - started, 1)}
     if not ok:
         record["detail"] = (a["tail"] + b["tail"])[-1200:]
-    if not folder:
-        shutil.rmtree(work)
     return record
 
 
@@ -90,13 +97,15 @@ def main():
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--dir")
     parser.add_argument("--antt-root")
+    parser.add_argument("--translated", action="store_true", help="replay the translator's own output instead")
     opts = parser.parse_args()
+    source = "translated" if opts.translated else "batches"
     if opts.all == bool(opts.label):
         parser.error("Name one batch or pass --all")
-    labels = sorted(p.stem for p in (HERE / "batches").glob("*.json")) if opts.all else [opts.label]
+    labels = sorted(p.stem for p in (HERE / source).glob("*.json") if p.stem not in ("theorems", "summary")) if opts.all else [opts.label]
     failed = 0
     with ThreadPoolExecutor(opts.jobs if opts.all else 1) as pool:
-        for record in pool.map(lambda x: replay(x, None if opts.all else opts.dir, opts.antt_root), labels):
+        for record in pool.map(lambda x: replay(x, None if opts.all else opts.dir, opts.antt_root, source), labels):
             failed += not record["passed"]
             print(json.dumps(record), flush=True)
     return 1 if failed else 0

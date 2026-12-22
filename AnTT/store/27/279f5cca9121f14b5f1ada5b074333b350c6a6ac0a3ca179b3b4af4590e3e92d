@@ -1,0 +1,55 @@
+from ml.Base.Data use true
+from ml.Base.Explicit use Eqᵖ, ¬ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Primitives use Eq-refl
+from ml.Init.Data.List.Basic use List-drop as drop, List-take as take
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use Bool-not, List, List-length as length, Option, Option-none-con as none,
+    Option-some-con as some, String, inst_decidable_eq_list, inst_decidable_eq_string,
+    inst_decidable_not, of_decide-eq_true
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from ml.VerifiedQuran.Text.S001 use Quran-S001-invocation, ayahs
+from ml.VerifiedQuran.Text.S002 use Quran-S002-a1, Quran-S002-invocation
+from ml.VerifiedQuran.Text.S009 use Quran-S009-a1, Quran-S009-invocation
+from ml.VerifiedQuran.Text.S027 use Quran-S027-a30
+from ml.VerifiedQuran.Text.S095 use Quran-S095-invocation
+from ml.VerifiedQuran.Text.S096 use Quran-S096-invocation
+from ml.VerifiedQuran.Text.S097 use Quran-S097-invocation
+from std.Path use ◌≡◌
+
+abbrev pub formula : List String
+formula = [ "\u{628}\u{650}\u{633}\u{652}\u{645}\u{650}", "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}", "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{650}", "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{650}\u{64a}\u{645}\u{650}" ]
+
+pub unnumbered_before_surah_2 :
+  (Quran-S002-invocation ≡ some formula) × (Quran-S002-a1 ≡ [ "\u{627}\u{644}\u{653}\u{645}\u{653}" ])
+unnumbered_before_surah_2 = (rfl, rfl)
+
+pub numbered_in_the_opening : (get? ayahs 0 ≡ some formula) × (Quran-S001-invocation ≡ none)
+numbered_in_the_opening = (rfl, rfl)
+
+abbrev pub joined : List String
+joined = [ "\u{628}\u{651}\u{650}\u{633}\u{652}\u{645}\u{650}", "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}", "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{650}", "\u{671}\u{644}\u{631}\u{651}\u{64e}\u{62d}\u{650}\u{64a}\u{645}\u{650}" ]
+
+pub inside_27_30 : (drop 4 Quran-S027-a30 ≡ formula) × (length Quran-S027-a30 ≡ 8)
+inside_27_30 = (rfl, rfl)
+
+pub absent_before_surah_9 :
+  (Quran-S009-invocation ≡ none) × (take 1 Quran-S009-a1 ≡ [ "\u{628}\u{64e}\u{631}\u{64e}\u{627}\u{653}\u{621}\u{64e}\u{629}\u{64c}" ])
+absent_before_surah_9 = (rfl, rfl)
+
+pub joined_before_95_and_97 :
+  (Quran-S095-invocation ≡ some joined) × ((Quran-S097-invocation ≡ some joined) ×
+    (Quran-S096-invocation ≡ some formula))
+joined_before_95_and_97 =
+  ((λ (a : Option (List String)). rfl {a = a}) Quran-S095-invocation, ((λ (a : Option (List
+  String)). rfl {a = a}) Quran-S097-invocation, (λ (a : Option (List String)). rfl {a = a})
+  Quran-S096-invocation))
+
+pub two_spellings : (formula ≡ joined) → ⊥
+two_spellings =
+  λ x. ¬ᵖ_elim (Eqᵖ (List String) formula joined) (of_decide-eq_true (formula ≢ᵖ joined)
+  (inst_decidable_not ⦃dp = (inst_decidable_eq_list ⦃i1 = inst_decidable_eq_string⦄ formula
+  joined)⦄) (let a : (Bool-not (inst_decidable_eq_list ⦃i1 = inst_decidable_eq_string⦄ formula
+  joined).decide ≡ true) = Eq-refl (Bool-not (inst_decidable_eq_list ⦃i1 = inst_decidable_eq_string⦄
+  formula joined).decide) in a)) (≡ᵖ_intro (List String) formula joined x)

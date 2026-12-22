@@ -1,0 +1,42 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S111-a4 : List String
+Quran-S111-a4 = [ "وَٱمْرَأَتُهُۥ", "حَمَّالَةَ", "ٱلْحَطَبِ" ]
+
+abbrev pub Quran-S111-a1 : List String
+Quran-S111-a1 = [ "تَبَّتْ", "يَدَآ", "أَبِى", "لَهَبٍ", "وَتَبَّ" ]
+
+abbrev pub Quran-S111-a2 : List String
+Quran-S111-a2 = [ "مَآ", "أَغْنَىٰ", "عَنْهُ", "مَالُهُۥ", "وَمَا", "كَسَبَ" ]
+
+abbrev pub Quran-S111-a3 : List String
+Quran-S111-a3 = [ "سَيَصْلَىٰ", "نَارًا", "ذَاتَ", "لَهَبٍ" ]
+
+abbrev pub Quran-S111-a5 : List String
+Quran-S111-a5 = [ "فِى", "جِيدِهَا", "حَبْلٌ", "مِّن", "مَّسَدٍۭ" ]
+
+abbrev pub ayahs : List (List String)
+ayahs = [ Quran-S111-a1, Quran-S111-a2, Quran-S111-a3, Quran-S111-a4, Quran-S111-a5 ]
+
+pub Quran-S111-v1 : get? ayahs 0 ≡ some [ "تَبَّتْ", "يَدَآ", "أَبِى", "لَهَبٍ", "وَتَبَّ" ]
+Quran-S111-v1 = rfl
+
+pub Quran-S111-count : length ayahs ≡ 5
+Quran-S111-count = rfl
+
+pub Quran-S111-v5 : get? ayahs 4 ≡ some [ "فِى", "جِيدِهَا", "حَبْلٌ", "مِّن", "مَّسَدٍۭ" ]
+Quran-S111-v5 = rfl
+
+pub Quran-S111-v3 : get? ayahs 2 ≡ some [ "سَيَصْلَىٰ", "نَارًا", "ذَاتَ", "لَهَبٍ" ]
+Quran-S111-v3 = rfl
+
+pub Quran-S111-v4 : get? ayahs 3 ≡ some [ "وَٱمْرَأَتُهُۥ", "حَمَّالَةَ", "ٱلْحَطَبِ" ]
+Quran-S111-v4 = rfl
+
+pub Quran-S111-v2 :
+  get? ayahs 1 ≡ some [ "مَآ", "أَغْنَىٰ", "عَنْهُ", "مَالُهُۥ", "وَمَا", "كَسَبَ" ]
+Quran-S111-v2 = rfl

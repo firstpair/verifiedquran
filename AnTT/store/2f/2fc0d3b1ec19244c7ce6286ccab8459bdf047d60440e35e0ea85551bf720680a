@@ -1,0 +1,80 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Quran-S093-a3 : List String
+Quran-S093-a3 = [ "\u{645}\u{64e}\u{627}", "\u{648}\u{64e}\u{62f}\u{651}\u{64e}\u{639}\u{64e}\u{643}\u{64e}", "\u{631}\u{64e}\u{628}\u{651}\u{64f}\u{643}\u{64e}", "\u{648}\u{64e}\u{645}\u{64e}\u{627}", "\u{642}\u{64e}\u{644}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a1 : List String
+Quran-S093-a1 = [ "\u{648}\u{64e}\u{671}\u{644}\u{636}\u{651}\u{64f}\u{62d}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a2 : List String
+Quran-S093-a2 = [ "\u{648}\u{64e}\u{671}\u{644}\u{651}\u{64e}\u{64a}\u{652}\u{644}\u{650}", "\u{625}\u{650}\u{630}\u{64e}\u{627}", "\u{633}\u{64e}\u{62c}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a4 : List String
+Quran-S093-a4 = [ "\u{648}\u{64e}\u{644}\u{64e}\u{644}\u{652}\u{640}\u{654}\u{64e}\u{627}\u{62e}\u{650}\u{631}\u{64e}\u{629}\u{64f}", "\u{62e}\u{64e}\u{64a}\u{652}\u{631}\u{64c}", "\u{644}\u{651}\u{64e}\u{643}\u{64e}", "\u{645}\u{650}\u{646}\u{64e}", "\u{671}\u{644}\u{652}\u{623}\u{64f}\u{648}\u{644}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a5 : List String
+Quran-S093-a5 = [ "\u{648}\u{64e}\u{644}\u{64e}\u{633}\u{64e}\u{648}\u{652}\u{641}\u{64e}", "\u{64a}\u{64f}\u{639}\u{652}\u{637}\u{650}\u{64a}\u{643}\u{64e}", "\u{631}\u{64e}\u{628}\u{651}\u{64f}\u{643}\u{64e}", "\u{641}\u{64e}\u{62a}\u{64e}\u{631}\u{652}\u{636}\u{64e}\u{649}\u{670}\u{653}" ]
+
+abbrev pub Quran-S093-a6 : List String
+Quran-S093-a6 = [ "\u{623}\u{64e}\u{644}\u{64e}\u{645}\u{652}", "\u{64a}\u{64e}\u{62c}\u{650}\u{62f}\u{652}\u{643}\u{64e}", "\u{64a}\u{64e}\u{62a}\u{650}\u{64a}\u{645}\u{64b}\u{627}", "\u{641}\u{64e}\u{640}\u{654}\u{64e}\u{627}\u{648}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a7 : List String
+Quran-S093-a7 = [ "\u{648}\u{64e}\u{648}\u{64e}\u{62c}\u{64e}\u{62f}\u{64e}\u{643}\u{64e}", "\u{636}\u{64e}\u{627}\u{653}\u{644}\u{651}\u{64b}\u{627}", "\u{641}\u{64e}\u{647}\u{64e}\u{62f}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a8 : List String
+Quran-S093-a8 = [ "\u{648}\u{64e}\u{648}\u{64e}\u{62c}\u{64e}\u{62f}\u{64e}\u{643}\u{64e}", "\u{639}\u{64e}\u{627}\u{653}\u{626}\u{650}\u{644}\u{64b}\u{627}", "\u{641}\u{64e}\u{623}\u{64e}\u{63a}\u{652}\u{646}\u{64e}\u{649}\u{670}" ]
+
+abbrev pub Quran-S093-a9 : List String
+Quran-S093-a9 = [ "\u{641}\u{64e}\u{623}\u{64e}\u{645}\u{651}\u{64e}\u{627}", "\u{671}\u{644}\u{652}\u{64a}\u{64e}\u{62a}\u{650}\u{64a}\u{645}\u{64e}", "\u{641}\u{64e}\u{644}\u{64e}\u{627}", "\u{62a}\u{64e}\u{642}\u{652}\u{647}\u{64e}\u{631}\u{652}" ]
+
+abbrev pub Quran-S093-a10 : List String
+Quran-S093-a10 = [ "\u{648}\u{64e}\u{623}\u{64e}\u{645}\u{651}\u{64e}\u{627}", "\u{671}\u{644}\u{633}\u{651}\u{64e}\u{627}\u{653}\u{626}\u{650}\u{644}\u{64e}", "\u{641}\u{64e}\u{644}\u{64e}\u{627}", "\u{62a}\u{64e}\u{646}\u{652}\u{647}\u{64e}\u{631}\u{652}" ]
+
+abbrev pub Quran-S093-a11 : List String
+Quran-S093-a11 = [ "\u{648}\u{64e}\u{623}\u{64e}\u{645}\u{651}\u{64e}\u{627}", "\u{628}\u{650}\u{646}\u{650}\u{639}\u{652}\u{645}\u{64e}\u{629}\u{650}", "\u{631}\u{64e}\u{628}\u{651}\u{650}\u{643}\u{64e}", "\u{641}\u{64e}\u{62d}\u{64e}\u{62f}\u{651}\u{650}\u{62b}\u{652}" ]
+
+abbrev pub ayahs : List (List String)
+ayahs =
+  [ Quran-S093-a1, Quran-S093-a2, Quran-S093-a3, Quran-S093-a4, Quran-S093-a5, Quran-S093-a6,
+  Quran-S093-a7, Quran-S093-a8, Quran-S093-a9, Quran-S093-a10, Quran-S093-a11 ]
+
+pub Quran-S093-v9 : get? ayahs 8 ≡ some [ "\u{641}\u{64e}\u{623}\u{64e}\u{645}\u{651}\u{64e}\u{627}", "\u{671}\u{644}\u{652}\u{64a}\u{64e}\u{62a}\u{650}\u{64a}\u{645}\u{64e}", "\u{641}\u{64e}\u{644}\u{64e}\u{627}", "\u{62a}\u{64e}\u{642}\u{652}\u{647}\u{64e}\u{631}\u{652}" ]
+Quran-S093-v9 = rfl
+
+pub Quran-S093-count : length ayahs ≡ 11
+Quran-S093-count = rfl
+
+pub Quran-S093-v1 : get? ayahs 0 ≡ some [ "\u{648}\u{64e}\u{671}\u{644}\u{636}\u{651}\u{64f}\u{62d}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v1 = rfl
+
+pub Quran-S093-v10 : get? ayahs 9 ≡ some [ "\u{648}\u{64e}\u{623}\u{64e}\u{645}\u{651}\u{64e}\u{627}", "\u{671}\u{644}\u{633}\u{651}\u{64e}\u{627}\u{653}\u{626}\u{650}\u{644}\u{64e}", "\u{641}\u{64e}\u{644}\u{64e}\u{627}", "\u{62a}\u{64e}\u{646}\u{652}\u{647}\u{64e}\u{631}\u{652}" ]
+Quran-S093-v10 = rfl
+
+pub Quran-S093-v11 : get? ayahs 10 ≡ some [ "\u{648}\u{64e}\u{623}\u{64e}\u{645}\u{651}\u{64e}\u{627}", "\u{628}\u{650}\u{646}\u{650}\u{639}\u{652}\u{645}\u{64e}\u{629}\u{650}", "\u{631}\u{64e}\u{628}\u{651}\u{650}\u{643}\u{64e}", "\u{641}\u{64e}\u{62d}\u{64e}\u{62f}\u{651}\u{650}\u{62b}\u{652}" ]
+Quran-S093-v11 = rfl
+
+pub Quran-S093-v3 : get? ayahs 2 ≡ some [ "\u{645}\u{64e}\u{627}", "\u{648}\u{64e}\u{62f}\u{651}\u{64e}\u{639}\u{64e}\u{643}\u{64e}", "\u{631}\u{64e}\u{628}\u{651}\u{64f}\u{643}\u{64e}", "\u{648}\u{64e}\u{645}\u{64e}\u{627}", "\u{642}\u{64e}\u{644}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v3 = rfl
+
+pub Quran-S093-v5 : get? ayahs 4 ≡ some [ "\u{648}\u{64e}\u{644}\u{64e}\u{633}\u{64e}\u{648}\u{652}\u{641}\u{64e}", "\u{64a}\u{64f}\u{639}\u{652}\u{637}\u{650}\u{64a}\u{643}\u{64e}", "\u{631}\u{64e}\u{628}\u{651}\u{64f}\u{643}\u{64e}", "\u{641}\u{64e}\u{62a}\u{64e}\u{631}\u{652}\u{636}\u{64e}\u{649}\u{670}\u{653}" ]
+Quran-S093-v5 = rfl
+
+pub Quran-S093-v7 : get? ayahs 6 ≡ some [ "\u{648}\u{64e}\u{648}\u{64e}\u{62c}\u{64e}\u{62f}\u{64e}\u{643}\u{64e}", "\u{636}\u{64e}\u{627}\u{653}\u{644}\u{651}\u{64b}\u{627}", "\u{641}\u{64e}\u{647}\u{64e}\u{62f}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v7 = rfl
+
+pub Quran-S093-v6 : get? ayahs 5 ≡ some [ "\u{623}\u{64e}\u{644}\u{64e}\u{645}\u{652}", "\u{64a}\u{64e}\u{62c}\u{650}\u{62f}\u{652}\u{643}\u{64e}", "\u{64a}\u{64e}\u{62a}\u{650}\u{64a}\u{645}\u{64b}\u{627}", "\u{641}\u{64e}\u{640}\u{654}\u{64e}\u{627}\u{648}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v6 = rfl
+
+pub Quran-S093-v8 : get? ayahs 7 ≡ some [ "\u{648}\u{64e}\u{648}\u{64e}\u{62c}\u{64e}\u{62f}\u{64e}\u{643}\u{64e}", "\u{639}\u{64e}\u{627}\u{653}\u{626}\u{650}\u{644}\u{64b}\u{627}", "\u{641}\u{64e}\u{623}\u{64e}\u{63a}\u{652}\u{646}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v8 = rfl
+
+pub Quran-S093-v4 :
+  get? ayahs 3 ≡ some [ "\u{648}\u{64e}\u{644}\u{64e}\u{644}\u{652}\u{640}\u{654}\u{64e}\u{627}\u{62e}\u{650}\u{631}\u{64e}\u{629}\u{64f}", "\u{62e}\u{64e}\u{64a}\u{652}\u{631}\u{64c}", "\u{644}\u{651}\u{64e}\u{643}\u{64e}", "\u{645}\u{650}\u{646}\u{64e}", "\u{671}\u{644}\u{652}\u{623}\u{64f}\u{648}\u{644}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v4 = rfl
+
+pub Quran-S093-v2 : get? ayahs 1 ≡ some [ "\u{648}\u{64e}\u{671}\u{644}\u{651}\u{64e}\u{64a}\u{652}\u{644}\u{650}", "\u{625}\u{650}\u{630}\u{64e}\u{627}", "\u{633}\u{64e}\u{62c}\u{64e}\u{649}\u{670}" ]
+Quran-S093-v2 = rfl

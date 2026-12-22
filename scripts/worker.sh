@@ -19,8 +19,8 @@ up)
   docker exec -u 0 "$name" chown verifier:verifier /work;;
 sync)
   COPYFILE_DISABLE=1 tar --no-xattrs -cf - --exclude .lake --exclude __pycache__ VerifiedQuran VerifiedQuran.lean \
-    lakefile.toml lean-toolchain statements index/names.json scripts AnTT/worker AnTT/collect.py AnTT/replay.py AnTT/batches AnTT/store |
-    docker exec -i "$name" sh -c 'mkdir -p /work/src && cd /work/src && rm -rf VerifiedQuran statements scripts AnTT/worker AnTT/collect.py AnTT/replay.py && tar -xf -';;
+    lakefile.toml lean-toolchain statements index/names.json scripts AnTT/worker AnTT/*.py AnTT/Notation.antt AnTT/translated AnTT/store |
+    docker exec -i "$name" sh -c 'mkdir -p /work/src && cd /work/src && rm -rf VerifiedQuran statements scripts AnTT/worker AnTT/*.py AnTT/translated && tar -xf -';;
 run)
   shift
   docker exec -w /work/src "$name" "$@";;

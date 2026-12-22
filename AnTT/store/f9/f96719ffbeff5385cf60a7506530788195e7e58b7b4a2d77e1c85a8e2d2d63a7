@@ -1,0 +1,32 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedQuran.Text.S108 use Quran-S108-a1, Quran-S108-a2, Quran-S108-a3, ayahs,
+    Quran-S108-v3 as Quran-S108-v3′, Quran-S108-v2 as Quran-S108-v2′, Quran-S108-count as
+    Quran-S108-count′, Quran-S108-v1 as Quran-S108-v1′
+
+pub Quran-S108-v3 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 2) (Option-some-con [ "إِنَّ",
+       "شَانِئَكَ",
+       "هُوَ",
+       "ٱلْأَبْتَرُ" ])
+Quran-S108-v3 = Quran-S108-v3′
+
+pub Quran-S108-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ "فَصَلِّ",
+       "لِرَبِّكَ",
+       "وَٱنْحَرْ" ])
+Quran-S108-v2 = Quran-S108-v2′
+
+pub Quran-S108-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} ayahs) 3
+Quran-S108-count = Quran-S108-count′
+
+pub Quran-S108-v1 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con [ "إِنَّآ",
+       "أَعْطَيْنَـٰكَ",
+       "ٱلْكَوْثَرَ" ])
+Quran-S108-v1 = Quran-S108-v1′

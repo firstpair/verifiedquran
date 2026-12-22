@@ -1,0 +1,49 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use Bool, true, ℕ
+from ml.Base.Explicit use Eqᵖ, ¬ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use Ω
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use Bool-not, Decidable, List, List-coded, List-length, Option, Option-none-con,
+    Option-some-con, String, String-coded, inst_decidable_eq_list, inst_decidable_eq_string,
+    inst_decidable_not, of_decide-eq_true
+from ml.VerifiedQuran.Text.S001 use Quran-S001-invocation, ayahs
+from ml.VerifiedQuran.Text.S002 use Quran-S002-a1, Quran-S002-invocation
+from ml.VerifiedQuran.Text.S009 use Quran-S009-a1, Quran-S009-invocation
+from ml.VerifiedQuran.Text.S027 use Quran-S027-a30
+from ml.VerifiedQuran.Text.S095 use Quran-S095-invocation
+from ml.VerifiedQuran.Text.S096 use Quran-S096-invocation
+from ml.VerifiedQuran.Text.S097 use Quran-S097-invocation
+from std.Path use ◌≡◌
+from ml.VerifiedQuran.Basmala use formula, joined, unnumbered_before_surah_2 as
+    unnumbered_before_surah_2′, numbered_in_the_opening as numbered_in_the_opening′, inside_27_30 as
+    inside_27_30′, absent_before_surah_9 as absent_before_surah_9′, joined_before_95_and_97 as
+    joined_before_95_and_97′, two_spellings as two_spellings′
+
+pub unnumbered_before_surah_2 : (◌≡◌ {0} {A = Option {0} (List {0} String)} Quran-S002-invocation (Option-some-con
+    formula)) × ◌≡◌ {0} {A = List {0} String} Quran-S002-a1 [ "الٓمٓ" ]
+unnumbered_before_surah_2 = unnumbered_before_surah_2′
+
+pub numbered_in_the_opening : (◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0}
+    String} ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 0) (Option-some-con formula)) ×
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} Quran-S001-invocation Option-none-con
+numbered_in_the_opening = numbered_in_the_opening′
+
+pub inside_27_30 : (◌≡◌ {0} {A = List {0} String} (List-drop {0} {α = String} ⦃cα = String-coded⦄ 4
+    Quran-S027-a30) formula) × ◌≡◌ {0} {A = ℕ} (List-length {0} {α = String} Quran-S027-a30) 8
+inside_27_30 = inside_27_30′
+
+pub absent_before_surah_9 : (◌≡◌ {0} {A = Option {0} (List {0} String)} Quran-S009-invocation Option-none-con) ×
+    ◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄ 1 Quran-S009-a1) [ "بَرَآءَةٌ" ]
+absent_before_surah_9 = absent_before_surah_9′
+
+pub joined_before_95_and_97 : (◌≡◌ {0} {A = Option {0} (List {0} String)} Quran-S095-invocation (Option-some-con
+    joined)) × ((◌≡◌ {0} {A = Option {0} (List {0} String)} Quran-S097-invocation (Option-some-con joined)) ×
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} Quran-S096-invocation (Option-some-con formula))
+joined_before_95_and_97 = joined_before_95_and_97′
+
+pub two_spellings : ◌≡◌ {0} {A = List {0} String} formula joined → ⊥
+two_spellings = two_spellings′

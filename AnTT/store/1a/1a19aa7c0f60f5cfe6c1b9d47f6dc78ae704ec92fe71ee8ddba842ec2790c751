@@ -1,0 +1,10 @@
+from ml.Init.Prelude use List, Option, Option-none-con as none, String
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+
+abbrev pub Quran-S009-invocation : Option (List String)
+Quran-S009-invocation = none
+
+abbrev pub Quran-S009-a1 : List String
+Quran-S009-a1 =
+  [ "\u{628}\u{64e}\u{631}\u{64e}\u{627}\u{653}\u{621}\u{64e}\u{629}\u{64c}", "\u{645}\u{651}\u{650}\u{646}\u{64e}", "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}", "\u{648}\u{64e}\u{631}\u{64e}\u{633}\u{64f}\u{648}\u{644}\u{650}\u{647}\u{650}\u{6e6}\u{653}", "\u{625}\u{650}\u{644}\u{64e}\u{649}", "\u{671}\u{644}\u{651}\u{64e}\u{630}\u{650}\u{64a}\u{646}\u{64e}", "\u{639}\u{64e}\u{640}\u{670}\u{647}\u{64e}\u{62f}\u{62a}\u{651}\u{64f}\u{645}", "\u{645}\u{651}\u{650}\u{646}\u{64e}",
+  "\u{671}\u{644}\u{652}\u{645}\u{64f}\u{634}\u{652}\u{631}\u{650}\u{643}\u{650}\u{64a}\u{646}\u{64e}" ]
