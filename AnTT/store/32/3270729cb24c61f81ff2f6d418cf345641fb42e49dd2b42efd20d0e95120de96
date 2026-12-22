@@ -1,4 +1,3 @@
-from ml.Base.Classes use Membership-mem
 from ml.Base.Data use true, ℕ
 from ml.Base.Explicit use Falseᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
 from ml.Base.Logic use Allᵖ
@@ -6,14 +5,15 @@ from ml.Base.Nat use Nat-add
 from ml.Base.Notation use ◌<◌
 from ml.Base.Primitives use Eq-refl
 from ml.Base.Prop use El, Ω
-from ml.Init.Core use inst_lawful_b_eq_string
 from ml.Init.Data.List.Basic use List-drop as drop, List-elem,
     List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-take as take
-from ml.Init.Prelude use Bool-beq, Bool-not, Nat-dec_lt, String, inst_b_eq_of_decidable_eq,
-    inst_decidable_eq_string, inst_decidable_not, inst_lt_nat, of_decide-eq_true
+from ml.Init.Prelude use Bool-beq, Bool-not, Nat-dec_lt, inst_decidable_not, inst_lt_nat,
+    of_decide-eq_true
 from ml.LeanText use strLit
 from ml.VerifiedQuran.Catalog use yusuf
 from ml.VerifiedQuran.Entity use Entity
+from ml.VerifiedQuran.Instances use nat-order, string-beq, string-eq, string-lawful, word-in-list,
+    ◌∈◌
 from ml.VerifiedQuran.Notation use [], string-code, verses, words, words-code, ◌∷◌
 from ml.VerifiedQuran.Text.S012 use Quran-S012-a4, Quran-S012-a6
 from std.Path use ◌≡◌
@@ -74,9 +74,9 @@ pub vision_does_not_give_the_event :
     × ((Account-Saw vision_only yusuf) × ((Account-Occurred vision_only yusuf → ⊥) × (Veridical
     vision_only yusuf → ⊥))))
 vision_does_not_give_the_event father =
-  let s1 : Ω = (vision_only).saw yusuf in (record { out = ⊤ᵖ_intro }, (record { out = ∀ᵖ_intro {0}
-  (El ((vision_only).told yusuf father)) (λ _. s1) (λ _. ⊤ᵖ_intro) }, (record { out = ⊤ᵖ_intro }, (λ
-  h. ⊥ᵖ_elim h.out, λ h. ⊥ᵖ_elim (∀ᵖ_elim {0} (El s1) (λ _. (vision_only).occurred yusuf) h.out
+  (record { out = ⊤ᵖ_intro }, (record { out = ∀ᵖ_intro (El (vision_only.told yusuf father)) (λ _.
+  (vision_only.saw yusuf)) (λ _. ⊤ᵖ_intro) }, (record { out = ⊤ᵖ_intro }, (λ h. ⊥ᵖ_elim h.out, λ h.
+  ⊥ᵖ_elim (∀ᵖ_elim (El (vision_only.saw yusuf)) (λ _. vision_only.occurred yusuf) h.out
   ⊤ᵖ_intro)))))
 
 abbrev pub words_only : Account
@@ -86,31 +86,29 @@ pub report_does_not_give_the_vision :
   (father : Entity) → (Account-Told words_only yusuf father) × ((Account-Saw words_only yusuf → ⊥) ×
     (Sincere words_only yusuf father → ⊥))
 report_does_not_give_the_vision father =
-  (record { out = ⊤ᵖ_intro }, (λ h. ⊥ᵖ_elim h.out, λ h. ⊥ᵖ_elim (∀ᵖ_elim {0} (El ((words_only).told
-  yusuf father)) (λ _. (words_only).saw yusuf) h.out ⊤ᵖ_intro)))
+  (record { out = ⊤ᵖ_intro }, (λ h. ⊥ᵖ_elim h.out, λ h. ⊥ᵖ_elim (∀ᵖ_elim (El (words_only.told yusuf
+  father)) (λ _. words_only.saw yusuf) h.out ⊤ᵖ_intro)))
 
 pub thirteen_bodies :
-  (take 5 (drop 7 Quran-S012-a4) ≡ [ "أَحَدَ", "عَشَرَ", "كَوْكَبًا", "وَٱلشَّمْسَ", "وَٱلْقَمَرَ"
-    ]) × ((bodies ≡ 13) × ◌<◌ ⦃i = inst_lt_nat⦄ stars bodies)
+  (take 5 (drop 7 Quran-S012-a4) ≡ [ "\u{623}\u{64e}\u{62d}\u{64e}\u{62f}\u{64e}", "\u{639}\u{64e}\u{634}\u{64e}\u{631}\u{64e}", "\u{643}\u{64e}\u{648}\u{652}\u{643}\u{64e}\u{628}\u{64b}\u{627}", "\u{648}\u{64e}\u{671}\u{644}\u{634}\u{651}\u{64e}\u{645}\u{652}\u{633}\u{64e}", "\u{648}\u{64e}\u{671}\u{644}\u{652}\u{642}\u{64e}\u{645}\u{64e}\u{631}\u{64e}"
+    ]) × ((bodies ≡ 13) × (stars < bodies))
 thirteen_bodies =
   (λ _. take 5 (drop 7 Quran-S012-a4), (λ _. bodies, record { out = of_decide-eq_true
   (inst_lt_nat.lt stars bodies) (Nat-dec_lt stars bodies) (λ _. true) }))
 
 pub vision_from_a_sincere_report :
-  (take 3 (drop 1 Quran-S012-a4) ≡ [ "قَالَ", "يُوسُفُ", "لِأَبِيهِ" ]) × ((m : Account) → (father :
+  (take 3 (drop 1 Quran-S012-a4) ≡ [ "\u{642}\u{64e}\u{627}\u{644}\u{64e}", "\u{64a}\u{64f}\u{648}\u{633}\u{64f}\u{641}\u{64f}", "\u{644}\u{650}\u{623}\u{64e}\u{628}\u{650}\u{64a}\u{647}\u{650}" ]) × ((m : Account) → (father :
     Entity) → Account-Told m yusuf father → Sincere m yusuf father → Account-Saw m yusuf)
 vision_from_a_sincere_report =
   (λ _. take 3 (drop 1 Quran-S012-a4), λ m father a sincere. record { out = ∀ᵖ_elim (El (m.told
   yusuf father)) (λ _. m.saw yusuf) sincere.out a.out })
 
 pub father_unnamed_in_this_verse :
-  (Membership-mem ⦃i = List-inst_membership⦄ Quran-S012-a4 (strLit "يَعْقُوبَ") → ⊥) × (take 2 (drop
-    11 Quran-S012-a6) ≡ [ "ءَالِ", "يَعْقُوبَ" ])
+  ((strLit "\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}" ∈ Quran-S012-a4) → ⊥) × (take 2 (drop 11 Quran-S012-a6) ≡ [ "\u{621}\u{64e}\u{627}\u{644}\u{650}",
+    "\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}" ])
 father_unnamed_in_this_verse =
-  (λ x. ¬ᵖ_elim ((List-inst_membership {α = String}).mem Quran-S012-a4 (strLit "يَعْقُوبَ"))
-  (of_decide-eq_true (Notᵖ ((List-inst_membership {α = String}).mem Quran-S012-a4 (strLit
-  "يَعْقُوبَ"))) (inst_decidable_not ⦃dp = List-inst_decidable_mem_of_lawful_b_eq ⦃i1 =
-  (inst_b_eq_of_decidable_eq ⦃i1 = inst_decidable_eq_string⦄)⦄ ⦃i2 = inst_lawful_b_eq_string⦄
-  (strLit "يَعْقُوبَ") Quran-S012-a4⦄) (Eq-refl (Bool-not (Bool-beq (List-elem ⦃i1 =
-  (inst_b_eq_of_decidable_eq ⦃i1 = inst_decidable_eq_string⦄)⦄ (strLit "يَعْقُوبَ") Quran-S012-a4)
-  true)))) x.out, λ _. take 2 (drop 11 Quran-S012-a6))
+  (λ x. ¬ᵖ_elim (List-inst_membership.mem Quran-S012-a4 (strLit "\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}")) (of_decide-eq_true
+  (Notᵖ (List-inst_membership.mem Quran-S012-a4 (strLit "\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}"))) (inst_decidable_not ⦃dp =
+  List-inst_decidable_mem_of_lawful_b_eq (strLit "\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}") Quran-S012-a4⦄) (Eq-refl (Bool-not
+  (Bool-beq (List-elem (strLit "\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}") Quran-S012-a4) true)))) x.out, λ _. take 2 (drop 11
+  Quran-S012-a6))

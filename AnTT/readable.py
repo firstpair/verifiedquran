@@ -55,6 +55,37 @@ ALIASES = {"Option-some-con": "some", "Option-none-con": "none", "List-length": 
 NOTATION = (HERE / "Notation.antt")
 INSTANCES = ["string-code", "words-code", "words", "verses"]
 PRIME = "′"
+MEMBER = [False]          # whether `∈` is on offer in the module being written
+
+# Library instances that the translator passes by name. Each becomes a local
+# instance in a batch that has it, so that AnTT finds it and the argument can
+# be left out. An entry: the text that calls for it, the names the library
+# must have (module, name), and the declaration.
+LOCAL_INSTANCES = [
+    ("inst_lt_nat", [("ml.Base.Notation", "LT"), ("ml.Base.Data", "ℕ"), ("ml.Init.Prelude", "inst_lt_nat")],
+     "nat-order", "instance abbrev pub nat-order : LT {0} ℕ\nnat-order = inst_lt_nat"),
+    ("inst_decidable_eq_string", [("ml.Init.Prelude", "DecidableEq"), ("ml.Init.Prelude", "String"),
+                                  ("ml.Init.Prelude", "inst_decidable_eq_string")],
+     "string-eq", "instance abbrev pub string-eq : DecidableEq {0} String\nstring-eq = inst_decidable_eq_string"),
+    ("inst_b_eq_of_decidable_eq", [("ml.Init.Prelude", "BEq"), ("ml.Init.Prelude", "String"),
+                                   ("ml.Init.Prelude", "inst_b_eq_of_decidable_eq"),
+                                   ("ml.Init.Prelude", "inst_decidable_eq_string")],
+     "string-beq", "instance abbrev pub string-beq : BEq {0} String\n"
+     "string-beq = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄"),
+    ("inst_lawful_b_eq_string", [("ml.Init.Core", "LawfulBEq"), ("ml.Init.Core", "inst_lawful_b_eq_string"),
+                                 ("ml.Init.Prelude", "String"), ("ml.Init.Prelude", "inst_b_eq_of_decidable_eq"),
+                                 ("ml.Init.Prelude", "inst_decidable_eq_string")],
+     "string-lawful", "instance abbrev pub string-lawful : LawfulBEq {0} String ⦃i1 = inst_b_eq_of_decidable_eq {0} "
+     "{α = String} ⦃i1 = inst_decidable_eq_string⦄⦄\nstring-lawful = inst_lawful_b_eq_string"),
+    ("List-inst_membership", [("ml.Base.Notation", "Membership"), ("ml.Base.Classes", "Membership-mem"),
+                              ("ml.Init.Prelude", "String"), ("ml.Init.Prelude", "List"),
+                              ("ml.Init.Data.List.Basic", "List-inst_membership")],
+     "word-in-list", "instance abbrev pub word-in-list : Membership {0, 0} String (List {0} String)\n"
+     "word-in-list = List-inst_membership {0} {α = String}\n\n"
+     "-- x ∈ xs, for a word and a list of words.\ninfix 30 ◌∈◌\n"
+     "abbrev pub ◌∈◌ : String → List {0} String → Type 0\n"
+     "x ∈ xs = Membership-mem {0, 0} {α = String} {γ = List {0} String} ⦃i = word-in-list⦄ xs x"),
+]
 
 
 # ---------------------------------------------------------------- text tools
@@ -201,8 +232,42 @@ def inline_lets(s, wanted):
                 depth -= 1
             j += 1
         simple = re.fullmatch(NAME_CHAR + "+", value) is not None
-        rest = substitute(s[rest_at:j], name, value if simple else "(" + value + ")")
+        rest = s[rest_at:j]
+        fn = re.fullmatch(r"λ (?:\((" + NAME_CHAR + r"+) : .*?\)|(" + NAME_CHAR + r"+))\. (.*)", value)
+        if fn and fn[3].count("λ") == 0:
+            rest = apply_all(rest, name, fn[1] or fn[2], fn[3])
+        rest = substitute(rest, name, value if simple else "(" + value + ")")
         s = s[:m.start()] + rest + s[j:]
+
+
+def apply_all(s, name, var, body):
+    """Where the name is applied to an argument, write the body with the
+    argument in place of the variable."""
+    pattern = re.compile(r"(?<!" + NAME_CHAR + r")" + re.escape(name) + r" (?=[^\s)\]}⦄,;])")
+    out, i = [], 0
+    while i < len(s):
+        if s[i] == '"':
+            j = skip_string(s, i)
+            out.append(s[i:j])
+            i = j
+            continue
+        m = pattern.match(s, i)
+        if not m:
+            out.append(s[i])
+            i += 1
+            continue
+        k = m.end()
+        if s[k] in OPEN:
+            end = matching(s, k)
+        elif s[k] == '"':
+            end = skip_string(s, k)
+        else:
+            end = k
+            while end < len(s) and s[end] not in ' )]}⦄,;':
+                end += 1
+        out.append("(" + substitute(body, var, s[k:end]) + ")")
+        i = end
+    return "".join(out)
 
 
 def in_string(s, pos):
@@ -281,7 +346,7 @@ def show(nodes):
         else:
             text = value
         # a projection or the dot of a λ follows a closing parenthesis directly
-        if out and text not in (",", ";") and not (before == "(" and kind == "t" and text.startswith(".")):
+        if out and text not in (",", ";") and not (kind == "t" and text.startswith(".")):
             out.append(" ")
         out.append(text)
         before = kind
@@ -325,6 +390,12 @@ def reshape(nodes, chain):
         nodes = out
     out, i = [], 0
     while i < len(nodes):
+        if nodes[i] == ("t", "Membership-mem") and len(nodes) - i >= 3 and MEMBER[0] and \
+                not any((x[0] == "t" and is_operator(x[1])) or x[0] in "{⦃" for x in nodes[i + 1:i + 3]):
+            triple = unwrap(nodes[i + 2]) + [("t", "∈")] + unwrap(nodes[i + 1])
+            out += triple if i == 0 and len(nodes) == 3 else [("(", triple)]
+            i += 3
+            continue
         k, v = nodes[i]
         m = re.fullmatch(r"◌(\S+)◌", v) if k == "t" else None
         if m and len(nodes) - i >= 3:
@@ -418,13 +489,21 @@ class Decl:
             if self.name and (line.startswith(self.name + " ") or line.startswith("unfolding ")):
                 break
             self.signature_lines.append(line)
-        self.trees = [groups(x) for x in logical]
         self.lets = sorted({m for x in logical for m in re.findall(r"(?<!" + NAME_CHAR + r")let (s\d+) ", x)})
         self.reset(True)
 
+    def set_inlined(self, names):
+        """Put these bindings back in place. What can be left out is then
+        looked for in the result."""
+        self.inlined = set(names)
+        self.lines = [x if n == 0 or not names else tidy(inline_lets(x, self.inlined)) for n, x in enumerate(self.logical)]
+        self.trees = [groups(x) for x in self.lines]
+        self.removed = [set() for _ in self.trees]
+
     def reset(self, everything):
-        self.removed = [set((a, b) for a, b, _ in t) if everything else set() for t in self.trees]
-        self.inlined = set(self.lets) if everything else set()
+        self.set_inlined(self.lets if everything else [])
+        if everything:
+            self.removed = [set((a, b) for a, b, _ in t) for t in self.trees]
         self.chain = everything
         self.infix = True
 
@@ -432,10 +511,8 @@ class Decl:
         if self.fixed or not self.name:
             return self.chunk
         out = []
-        for n, line in enumerate(self.logical):
+        for n, line in enumerate(self.lines):
             text = tidy(cut(line, self.removed[n]))
-            if n and self.inlined:
-                text = tidy(inline_lets(text, self.inlined))
             if n == 0:
                 head, sep, body = text.partition(" : ")
             else:
@@ -506,6 +583,7 @@ class Module:
         self.uses = parse_header(head) if head else []
         self.decls = [Decl(c) for c in body.strip("\n").split("\n\n")]
         self.prune = True
+        self.local = []
 
     def aliases(self):
         taken = tokens_of(self.stock)
@@ -514,6 +592,7 @@ class Module:
 
     def render(self):
         aliases = self.aliases()
+        MEMBER[0] = any(e[2] == "word-in-list" for e in self.local)
         body = "\n\n".join(d.render(aliases) for d in self.decls)
         used = tokens_of(body)
         uses = []
@@ -541,6 +620,11 @@ class Module:
             mine += ["string-code", "words-code"]
         if mine:
             uses.append((f"ml.{LIB}.Notation", mine))
+        local = [e[2] for e in self.local]
+        if "word-in-list" in local and re.search(r"(?<!" + NAME_CHAR + r")∈(?!" + NAME_CHAR + ")", body):
+            local.append("◌∈◌")
+        if local:
+            uses.append((f"ml.{LIB}.Instances", local))
         head = show_header(uses)
         return (head + "\n\n" if head else "") + body + "\n"
 
@@ -584,6 +668,21 @@ class Batch:
         self.modules = {rel: Module(rel, data.decode("utf-8")) for rel, data in self.files.items()
                         if rel.startswith(prefix) and rel.endswith(".antt")}
         self.checks = 0
+        declared = {}
+        for rel, data in self.files.items():
+            if rel.startswith("src/") and rel.endswith(".antt") and rel not in self.modules:
+                path = "ml." + rel.removeprefix("src/").removesuffix(".antt").replace("/", ".")
+                declared[path] = data.decode("utf-8")
+        self.instances = []
+        for entry in LOCAL_INSTANCES:
+            if all(re.search(r"(?<!" + NAME_CHAR + r")" + re.escape(name) + r"(?!" + NAME_CHAR + r")", declared.get(module, ""))
+                   for module, name in entry[1]):
+                users = [m for m in self.modules.values() if not m.plain and
+                         re.search(r"(?<!" + NAME_CHAR + r")" + re.escape(entry[0]) + r"(?!" + NAME_CHAR + r")", m.stock)]
+                if users:
+                    self.instances.append(entry)
+                    for m in users:
+                        m.local.append(entry)
 
     def tree(self):
         out = {rel: data for rel, data in self.files.items()
@@ -617,6 +716,15 @@ class Batch:
             out[rel] = text.encode()
         root = out[f"src/{LIB}.antt"].decode()
         extra = "pub mod Notation\n" + ("pub mod Translated\n" if companions else "")
+        if self.instances:
+            needs = {}
+            for entry in self.instances:
+                for module, name in entry[1]:
+                    needs.setdefault(module, set()).add(name)
+            head = "-- Library instances this batch passes by name, declared so that AnTT finds them.\n\n" + \
+                show_header([(k, sorted(v)) for k, v in needs.items()])
+            out[f"src/{LIB}/Instances.antt"] = (head + "\n\n" + "\n\n".join(e[3] for e in self.instances) + "\n").encode()
+            extra += "pub mod Instances\n"
         out[f"src/{LIB}.antt"] = (extra + root).encode()
         out[f"src/{LIB}/Notation.antt"] = NOTATION.read_bytes()
         self.companions = companions
@@ -672,6 +780,10 @@ class Batch:
                 if self.elaborates(work):
                     continue
                 d.reset(False)
+                for name in d.lets:
+                    d.set_inlined(d.inlined | {name})
+                    if not self.elaborates(work):
+                        d.set_inlined(d.inlined - {name})
 
                 def descend(n, nodes):
                     for a, b, inner in nodes:
@@ -681,10 +793,6 @@ class Batch:
                             descend(n, inner)
                 for n, t in enumerate(d.trees):
                     descend(n, t)
-                for name in d.lets:
-                    d.inlined.add(name)
-                    if not self.elaborates(work):
-                        d.inlined.discard(name)
                 d.infix = self.attempt(work, d, "infix", True, False)
                 if d.infix:
                     d.chain = self.attempt(work, d, "chain", True, False)

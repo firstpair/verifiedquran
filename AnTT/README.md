@@ -20,7 +20,7 @@ pub Quran-S001-v2 : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?i
     ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ ayahs 1) (Option-some-con [ … ])
 ```
 
-AnTT can infer nearly all of that. `AnTT/readable.py` leaves it out, puts the `sN` bindings back in place, writes `≡` between its sides and lists in brackets, and gives six library names the short names Lean shows (`some`, `none`, `get?`, `length`, `take`, `drop`). [Notation.antt](Notation.antt) holds the few abbreviations this needs.
+AnTT can infer nearly all of that. `AnTT/readable.py` leaves it out, puts the `sN` bindings back in place, writes `≡` between its sides and lists in brackets, and gives six library names the short names Lean shows (`some`, `none`, `get?`, `length`, `take`, `drop`). A binding that names a function is applied where it is used. [Notation.antt](Notation.antt) holds the few abbreviations this needs.
 
 The rewriting is not trusted. Beside each module there is a companion under `Translated/` with the translator's statements, byte for byte, each proved by the short theorem of the same name. Both kernels check the companion too, so a short statement that said something else would be refused. `python3 AnTT/audit.py` confirms that every companion statement is the one in [translated](translated).
 
@@ -32,7 +32,9 @@ Three files matter for a module in a batch.
 | `src/VerifiedQuran/….antt` | The exact input the kernels read. Stock AnTT refuses right-to-left letters in its input, as it does for Hebrew, so each Arabic letter and mark inside a string is a `\u{…}` escape. The two files differ in nothing else, and the audit checks that |
 | `src/VerifiedQuran/Translated/….antt` | The translator's statements, proved by the short ones |
 
-All 6,350 statements of the text modules are in the short form, with no level, implicit or instance argument left. In the two argument modules a few remain where AnTT cannot infer them: two statements keep one instance argument each (`<` on numbers in `thirteen_bodies`, list membership in `father_unnamed_in_this_verse`), and four proof bodies keep some, one of them with a `let s1` binding.
+No statement in any module has a level, an implicit argument, an instance argument or an `sN` binding left. Where the translator passes a library instance by name, such as the order on numbers or equality of strings, the batch declares it once in `Instances.antt` so that AnTT finds it. That module also gives `x ∈ xs` for a word and a list of words.
+
+What remains is in proof bodies of the two argument modules. Two proofs by `decide` each pass one decidability instance that depends on the terms being compared (`⦃dp = …⦄` in `two_spellings` and `father_unnamed_in_this_verse`). A single word outside a list is written `strLit "…"`, the conversion from a string literal, eight times.
 
 ## How a batch is checked
 

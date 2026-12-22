@@ -1,4 +1,5 @@
 pub mod Notation
 pub mod Translated
+pub mod Instances
 pub mod Basmala
 pub mod Text

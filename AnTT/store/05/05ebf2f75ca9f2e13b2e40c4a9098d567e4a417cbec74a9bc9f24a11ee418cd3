@@ -1,0 +1,6 @@
+-- Library instances this batch passes by name, declared so that AnTT finds them.
+
+from ml.Init.Prelude use DecidableEq, String, inst_decidable_eq_string
+
+instance abbrev pub string-eq : DecidableEq {0} String
+string-eq = inst_decidable_eq_string
