@@ -32,9 +32,11 @@ Three files matter for a module in a batch.
 | `src/VerifiedQuran/….antt` | The exact input the kernels read. Stock AnTT refuses right-to-left letters in its input, as it does for Hebrew, so each Arabic letter and mark inside a string is a `\u{…}` escape. The two files differ in nothing else, and the audit checks that |
 | `src/VerifiedQuran/Translated/….antt` | The translator's statements, proved by the short ones |
 
-No statement in any module has a level, an implicit argument, an instance argument or an `sN` binding left. Where the translator passes a library instance by name, such as the order on numbers or equality of strings, the batch declares it once in `Instances.antt` so that AnTT finds it. That module also gives `x ∈ xs` for a word and a list of words.
+No theorem statement has a level, an implicit argument, an instance argument or an `sN` binding left. Record declarations still carry levels in their binders, as in `(verse : List {0} String)`. Where the translator passes a library instance by name, such as the order on numbers or equality of strings, the batch declares it once in `Instances.antt` so that AnTT finds it. That module also gives `x ∈ xs` for a word and a list of words.
 
-What remains is in proof bodies of the two argument modules. Two proofs by `decide` each pass one decidability instance that depends on the terms being compared (`⦃dp = …⦄` in `two_spellings` and `father_unnamed_in_this_verse`). A single word outside a list is written `strLit "…"`, the conversion from a string literal, eight times.
+[ANTT-READABILITY.md](../ANTT-READABILITY.md) lists every technique used, with those of the Talmud reader, and what is still not clean.
+
+The rest of what remains is in proof bodies of the two argument modules. Two proofs by `decide` each pass one decidability instance that depends on the terms being compared (`⦃dp = …⦄` in `two_spellings` and `father_unnamed_in_this_verse`). A single word outside a list is written `strLit "…"`, the conversion from a string literal, eight times.
 
 ## How a batch is checked
 

@@ -62,7 +62,7 @@ python3 AnTT/replay.py JosephVision        # one batch, both kernels at once
 python3 AnTT/replay.py --all --jobs 3 > replay.jsonl
 ```
 
-[AnTT/README.md](AnTT/README.md) explains the batches, the worker image and how a new Lean module is translated and checked right after it builds.
+[ANTT-READABILITY.md](ANTT-READABILITY.md) collects the ways the translated AnTT is made readable. [AnTT/README.md](AnTT/README.md) explains the batches, the worker image and how a new Lean module is translated and checked right after it builds.
 
 ## Quoting the text
 
