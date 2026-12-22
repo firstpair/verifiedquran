@@ -1,0 +1,14 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub Quran-Catalog-adam : Entity
+Quran-Catalog-adam = record { slug = "adam" }
+
+abbrev pub allah : Entity
+allah = record { slug = "allah" }
+
+abbrev pub quran : Entity
+quran = record { slug = "quran" }
+
+abbrev pub jahannam : Entity
+jahannam =
+  record { slug = "jahannam" }

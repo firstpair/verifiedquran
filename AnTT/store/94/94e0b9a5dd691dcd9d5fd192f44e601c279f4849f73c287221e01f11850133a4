@@ -1,0 +1,22 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-musa, allah, bani_israil, jahannam
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S032 use Quran-S032-a13, Quran-S032-a23, Quran-S032-a4
+from ml.VerifiedQuran.Names.S032 use qm003746 as qm003746′, qm002691 as qm002691′, qm002692 as
+    qm002692′, qm002690 as qm002690′
+
+pub qm003746 : Mention jahannam Quran-S032-a13 11 [ "جَهَنَّمَ" ]
+qm003746 = qm003746′
+
+pub qm002691 : Mention Quran-Catalog-musa Quran-S032-a23 2 [ "مُوسَى" ]
+qm002691 = qm002691′
+
+pub qm002692 : Mention bani_israil Quran-S032-a23 13 [ "لِّبَنِىٓ",
+       "إِسْرَٰٓءِيلَ" ]
+qm002692 = qm002692′
+
+pub qm002690 : Mention allah Quran-S032-a4 0 [ "ٱللَّهُ" ]
+qm002690 = qm002690′

@@ -391,6 +391,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S046.QM003777",
+  "kind": "mention",
+  "title": "al-Quran is named in 46:29",
+  "source": "Quran 46:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#46:29",
+  "span": {
+   "surah": 46,
+   "ayah": 29,
+   "token_start": 7,
+   "token_count": 1,
+   "scalars": [
+    64,
+    76
+   ]
+  },
+  "mention": "QM003777",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S046.QM003145",
   "kind": "mention",
   "title": "Musa is named in 46:30",

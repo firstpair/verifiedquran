@@ -1,0 +1,25 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, hutama
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S104 use Quran-S104-a4, Quran-S104-a5, Quran-S104-a6
+
+pub qm003624 : Mention allah Quran-S104-a6 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003624 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S104-a6 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003822 : Mention hutama Quran-S104-a4 4 [ "\u{671}\u{644}\u{652}\u{62d}\u{64f}\u{637}\u{64e}\u{645}\u{64e}\u{629}\u{650}" ]
+qm003822 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S104-a4 4 [ "\u{671}\u{644}\u{652}\u{62d}\u{64f}\u{637}\u{64e}\u{645}\u{64e}\u{629}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003823 : Mention hutama Quran-S104-a5 3 [ "\u{671}\u{644}\u{652}\u{62d}\u{64f}\u{637}\u{64e}\u{645}\u{64e}\u{629}\u{64f}" ]
+qm003823 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S104-a5 3 [ "\u{671}\u{644}\u{652}\u{62d}\u{64f}\u{637}\u{64e}\u{645}\u{64e}\u{629}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

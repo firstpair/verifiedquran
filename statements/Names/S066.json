@@ -253,6 +253,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S066.QM003802",
+  "kind": "mention",
+  "title": "Jahannam is named in 66:9",
+  "source": "Quran 66:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#66:9",
+  "span": {
+   "surah": 66,
+   "ayah": 9,
+   "token_start": 9,
+   "token_count": 1,
+   "scalars": [
+    103,
+    112
+   ]
+  },
+  "mention": "QM003802",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S066.QM003530",
   "kind": "mention",
   "title": "Allah is named in 66:10",

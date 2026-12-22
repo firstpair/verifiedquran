@@ -1,0 +1,52 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-ad, Quran-Catalog-ayka, Quran-Catalog-lut,
+    Quran-Catalog-nuh, Quran-Catalog-rass, allah, firawn, jahannam, quran, thamud, tubba
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S050 use Quran-S050-a1, Quran-S050-a12, Quran-S050-a13, Quran-S050-a14,
+    Quran-S050-a24, Quran-S050-a26, Quran-S050-a30, Quran-S050-a45
+from ml.VerifiedQuran.Names.S050 use qm003786 as qm003786′, qm003257 as qm003257′, qm003783 as
+    qm003783′, qm003249 as qm003249′, qm003784 as qm003784′, qm003255 as qm003255′, qm003250 as
+    qm003250′, qm003256 as qm003256′, qm003252 as qm003252′, qm003253 as qm003253′, qm003254 as
+    qm003254′, qm003251 as qm003251′, qm003785 as qm003785′
+
+pub qm003786 : Mention quran Quran-S050-a45 11 [ "بِٱلْقُرْءَانِ" ]
+qm003786 = qm003786′
+
+pub qm003257 : Mention allah Quran-S050-a26 3 [ "ٱللَّهِ" ]
+qm003257 = qm003257′
+
+pub qm003783 : Mention quran Quran-S050-a1 2 [ "وَٱلْقُرْءَانِ" ]
+qm003783 = qm003783′
+
+pub qm003249 : Mention Quran-Catalog-nuh Quran-S050-a12 3 [ "نُوحٍ" ]
+qm003249 = qm003249′
+
+pub qm003784 : Mention jahannam Quran-S050-a24 2 [ "جَهَنَّمَ" ]
+qm003784 = qm003784′
+
+pub qm003255 : Mention Quran-Catalog-ayka Quran-S050-a14 1 [ "ٱلْأَيْكَةِ" ]
+qm003255 = qm003255′
+
+pub qm003250 : Mention Quran-Catalog-rass Quran-S050-a12 5 [ "ٱلرَّسِّ" ]
+qm003250 = qm003250′
+
+pub qm003256 : Mention tubba Quran-S050-a14 3 [ "تُبَّعٍ" ]
+qm003256 = qm003256′
+
+pub qm003252 : Mention Quran-Catalog-ad Quran-S050-a13 0 [ "وَعَادٌ" ]
+qm003252 = qm003252′
+
+pub qm003253 : Mention firawn Quran-S050-a13 1 [ "وَفِرْعَوْنُ" ]
+qm003253 = qm003253′
+
+pub qm003254 : Mention Quran-Catalog-lut Quran-S050-a13 3 [ "لُوطٍ" ]
+qm003254 = qm003254′
+
+pub qm003251 : Mention thamud Quran-S050-a12 6 [ "وَثَمُودُ" ]
+qm003251 = qm003251′
+
+pub qm003785 : Mention jahannam Quran-S050-a30 2 [ "لِجَهَنَّمَ" ]
+qm003785 = qm003785′

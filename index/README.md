@@ -1,12 +1,12 @@
 # The name index
 
-Every word of the witness that names a person, an angel, a people, a place, a scripture or an idol, with its exact place in the verse. The divine name is indexed too and counted apart.
+Every word of the witness that names a person, an angel, a people, a place, a scripture, an idol or a place of the hereafter, with its exact place in the verse. The divine name is indexed too and counted apart.
 
 | File | Contents |
 | --- | --- |
 | `names.json` | One row per name: permanent id, slug, kind, Arabic copied from the witness, English and Russian names, counts |
 | `mentions.json` | One row per mention: permanent id, verse, token span, scalar interval, the words, two words of context each side, the basis |
-| `mention-ids.json` | Every mention id ever issued. An id is never reused |
+| `mention-ids.json`, `entity-ids.json` | Every id ever issued. An id is never reused |
 | `name-candidates.json` | Every candidate the nominator found, with its status and basis, the rejected ones included |
 | `name-review.json` | Decisions and notes made by hand, each with its reason |
 | `manual-mentions.json` | Participants a verse leaves unnamed, with a cited proposal for who is meant |
@@ -17,9 +17,9 @@ Every word of the witness that names a person, an angel, a people, a place, a sc
 
 A mention is one span of tokens in one verse. `ٱللَّهِ` in 1:1 is a mention, and so is the two-token `بَنِىٓ إِسْرَٰٓءِيلَ` in 2:40. A name inside a longer name belongs to the longer one, so Israil inside the Children of Israil is not counted again for Yaqub.
 
-The index holds 94 names and 3,631 mentions. Of these 2,704 are the divine name, 926 are other names and one is an unnamed participant. Run `python3 scripts/build_names.py --check` for the current figures by kind.
+The index holds 112 names and 3,824 mentions. Of these 2,704 are the divine name, 1,119 are other names and one is an unnamed participant. Run `python3 scripts/build_names.py --check` for the current figures by kind.
 
-Not indexed yet: the epithets of God, places of the hereafter, the names of the Quran itself, months and days, pronouns, and participants a verse leaves unnamed. The one unnamed mention on file is the father in 12:4, kept as a worked example.
+Not indexed yet: the epithets of God, the other names of the Quran such as the Criterion, the rivers and springs of the hereafter, pronouns, and participants a verse leaves unnamed. The one unnamed mention on file is the father in 12:4, kept as a worked example.
 
 ## How a mention gets in
 
@@ -38,12 +38,12 @@ Where readers differ, the mention carries a note. The Harun of 19:28, the Imran 
 
 ## Review
 
-The forms, the 70 rejected candidates, the 76 accepted on the English witness's evidence and every link were reviewed by Claude on 2026-12-22. No scholar of Arabic or of the Quran has reviewed the index yet.
+The forms, the 72 rejected candidates, the 92 accepted on the English witness's evidence and every link were reviewed by Claude on 2026-12-22. No scholar of Arabic or of the Quran has reviewed the index yet.
 
 Known limits:
 
 - A name the nominator has no pattern for is missed. A reverse check looked at the 103 verses where the English witness names an indexed figure outside brackets and the index has no mention of that figure. In 64 the Arabic has a pronoun or a verb where the translation supplies the name. In 39 the name is Israil inside the Children of Israil. The check covers only figures the index already lists.
-- A word accepted because the translation names the entity in the same verse could still be a homograph. All 76 were read one by one.
+- A word accepted because the translation names the entity in the same verse could still be a homograph. All 92 were read one by one.
 - 2:61 has a word read either as Egypt or as any town. It is left unresolved and has no mention.
 
 ## Links to the Talmud and the Bible

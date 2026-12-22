@@ -1,0 +1,62 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, firawn, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S073 use Quran-S073-a15, Quran-S073-a16, Quran-S073-a20, Quran-S073-a4
+
+pub qm003810 : Mention quran Quran-S073-a20 33 [ "ٱلْقُرْءَانِ" ]
+qm003810 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 33 [ "ٱلْقُرْءَانِ" ]) (words_at
+  Quran-S073-a20 33 [ "ٱلْقُرْءَانِ" ]) (rfl) }
+
+pub qm003579 : Mention allah Quran-S073-a20 48 [ "ٱللَّهِ" ]
+qm003579 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 48 [ "ٱللَّهِ" ]) (words_at
+  Quran-S073-a20 48 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003577 : Mention firawn Quran-S073-a16 1 [ "فِرْعَوْنُ" ]
+qm003577 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a16 1 [ "فِرْعَوْنُ" ]) (words_at
+  Quran-S073-a16 1 [ "فِرْعَوْنُ" ]) (rfl) }
+
+pub qm003581 : Mention allah Quran-S073-a20 66 [ "ٱللَّهَ" ]
+qm003581 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 66 [ "ٱللَّهَ" ]) (words_at
+  Quran-S073-a20 66 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm003582 : Mention allah Quran-S073-a20 77 [ "ٱللَّهِ" ]
+qm003582 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 77 [ "ٱللَّهِ" ]) (words_at
+  Quran-S073-a20 77 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003578 : Mention allah Quran-S073-a20 17 [ "وَٱللَّهُ" ]
+qm003578 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 17 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S073-a20 17 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm003580 : Mention allah Quran-S073-a20 54 [ "ٱللَّهِ" ]
+qm003580 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 54 [ "ٱللَّهِ" ]) (words_at
+  Quran-S073-a20 54 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003584 : Mention allah Quran-S073-a20 87 [ "ٱللَّهَ" ]
+qm003584 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 87 [ "ٱللَّهَ" ]) (words_at
+  Quran-S073-a20 87 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm003809 : Mention quran Quran-S073-a4 4 [ "ٱلْقُرْءَانَ" ]
+qm003809 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a4 4 [ "ٱلْقُرْءَانَ" ]) (words_at
+  Quran-S073-a4 4 [ "ٱلْقُرْءَانَ" ]) (rfl) }
+
+pub qm003583 : Mention allah Quran-S073-a20 84 [ "ٱللَّهَ" ]
+qm003583 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a20 84 [ "ٱللَّهَ" ]) (words_at
+  Quran-S073-a20 84 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm003576 : Mention firawn Quran-S073-a15 9 [ "فِرْعَوْنَ" ]
+qm003576 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S073-a15 9 [ "فِرْعَوْنَ" ]) (words_at
+  Quran-S073-a15 9 [ "فِرْعَوْنَ" ]) (rfl) }

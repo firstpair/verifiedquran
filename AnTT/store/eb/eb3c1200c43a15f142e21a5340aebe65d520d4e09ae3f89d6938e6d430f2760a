@@ -1,0 +1,416 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-misr, allah, ibrahim, ishaq, quran, yaqub, yusuf
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S012 use Quran-S012-a10, Quran-S012-a106, Quran-S012-a107,
+    Quran-S012-a108, Quran-S012-a11, Quran-S012-a17, Quran-S012-a18, Quran-S012-a19, Quran-S012-a2,
+    Quran-S012-a21, Quran-S012-a23, Quran-S012-a29, Quran-S012-a3, Quran-S012-a31, Quran-S012-a37,
+    Quran-S012-a38, Quran-S012-a39, Quran-S012-a4, Quran-S012-a40, Quran-S012-a46, Quran-S012-a51,
+    Quran-S012-a52, Quran-S012-a56, Quran-S012-a58, Quran-S012-a6, Quran-S012-a64, Quran-S012-a66,
+    Quran-S012-a67, Quran-S012-a68, Quran-S012-a69, Quran-S012-a7, Quran-S012-a73, Quran-S012-a76,
+    Quran-S012-a77, Quran-S012-a79, Quran-S012-a8, Quran-S012-a80, Quran-S012-a83, Quran-S012-a84,
+    Quran-S012-a85, Quran-S012-a86, Quran-S012-a87, Quran-S012-a88, Quran-S012-a89, Quran-S012-a9,
+    Quran-S012-a90, Quran-S012-a91, Quran-S012-a92, Quran-S012-a94, Quran-S012-a95, Quran-S012-a96,
+    Quran-S012-a99
+
+pub qm001872 : Mention allah Quran-S012-a108 5 [ "ٱللَّهِ" ]
+qm001872 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a108 5 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a108 5 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001820 : Mention allah Quran-S012-a39 6 [ "ٱللَّهُ" ]
+qm001820 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a39 6 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a39 6 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001799 : Mention ishaq Quran-S012-a6 20 [ "وَإِسْحَـٰقَ" ]
+qm001799 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a6 20 [ "وَإِسْحَـٰقَ" ]) (words_at
+  Quran-S012-a6 20 [ "وَإِسْحَـٰقَ" ]) (rfl) }
+
+pub qm001844 : Mention yusuf Quran-S012-a80 23 [ "يُوسُفَ" ]
+qm001844 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a80 23 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a80 23 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001853 : Mention allah Quran-S012-a87 10 [ "ٱللَّهِ" ]
+qm001853 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a87 10 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a87 10 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001798 : Mention ibrahim Quran-S012-a6 19 [ "إِبْرَٰهِيمَ" ]
+qm001798 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a6 19 [ "إِبْرَٰهِيمَ" ]) (words_at
+  Quran-S012-a6 19 [ "إِبْرَٰهِيمَ" ]) (rfl) }
+
+pub qm001811 : Mention allah Quran-S012-a23 15 [ "ٱللَّهِ" ]
+qm001811 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a23 15 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a23 15 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001857 : Mention yusuf Quran-S012-a90 3 [ "يُوسُفُ" ]
+qm001857 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a90 3 [ "يُوسُفُ" ]) (words_at
+  Quran-S012-a90 3 [ "يُوسُفُ" ]) (rfl) }
+
+pub qm001842 : Mention allah Quran-S012-a79 2 [ "ٱللَّهِ" ]
+qm001842 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a79 2 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a79 2 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001863 : Mention allah Quran-S012-a92 7 [ "ٱللَّهُ" ]
+qm001863 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a92 7 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a92 7 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001830 : Mention allah Quran-S012-a66 8 [ "ٱللَّهِ" ]
+qm001830 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a66 8 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a66 8 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001834 : Mention allah Quran-S012-a68 11 [ "ٱللَّهِ" ]
+qm001834 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a68 11 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a68 11 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001833 : Mention allah Quran-S012-a67 23 [ "لِلَّهِ" ]
+qm001833 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a67 23 [ "لِلَّهِ" ]) (words_at
+  Quran-S012-a67 23 [ "لِلَّهِ" ]) (rfl) }
+
+pub qm001841 : Mention allah Quran-S012-a77 24 [ "وَٱللَّهُ" ]
+qm001841 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a77 24 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S012-a77 24 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm001804 : Mention yusuf Quran-S012-a11 7 [ "يُوسُفَ" ]
+qm001804 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a11 7 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a11 7 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001810 : Mention allah Quran-S012-a21 25 [ "وَٱللَّهُ" ]
+qm001810 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a21 25 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S012-a21 25 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm003686 : Mention quran Quran-S012-a2 2 [ "قُرْءَٰنًا" ]
+qm003686 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a2 2 [ "قُرْءَٰنًا" ]) (words_at
+  Quran-S012-a2 2 [ "قُرْءَٰنًا" ]) (rfl) }
+
+pub qm001849 : Mention yusuf Quran-S012-a85 4 [ "يُوسُفَ" ]
+qm001849 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a85 4 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a85 4 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001860 : Mention allah Quran-S012-a90 21 [ "ٱللَّهَ" ]
+qm001860 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a90 21 [ "ٱللَّهَ" ]) (words_at
+  Quran-S012-a90 21 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm001819 : Mention allah Quran-S012-a38 19 [ "ٱللَّهِ" ]
+qm001819 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a38 19 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a38 19 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001837 : Mention allah Quran-S012-a73 1 [ "تَٱللَّهِ" ]
+qm001837 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a73 1 [ "تَٱللَّهِ" ]) (words_at
+  Quran-S012-a73 1 [ "تَٱللَّهِ" ]) (rfl) }
+
+pub qm001864 : Mention yusuf Quran-S012-a94 8 [ "يُوسُفَ" ]
+qm001864 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a94 8 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a94 8 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001852 : Mention yusuf Quran-S012-a87 4 [ "يُوسُفَ" ]
+qm001852 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a87 4 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a87 4 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001828 : Mention yusuf Quran-S012-a58 2 [ "يُوسُفَ" ]
+qm001828 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a58 2 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a58 2 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001831 : Mention allah Quran-S012-a66 20 [ "ٱللَّهُ" ]
+qm001831 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a66 20 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a66 20 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001826 : Mention allah Quran-S012-a52 7 [ "ٱللَّهَ" ]
+qm001826 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a52 7 [ "ٱللَّهَ" ]) (words_at
+  Quran-S012-a52 7 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm001808 : Mention Quran-Catalog-misr Quran-S012-a21 4 [ "مِّصْرَ" ]
+qm001808 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a21 4 [ "مِّصْرَ" ]) (words_at
+  Quran-S012-a21 4 [ "مِّصْرَ" ]) (rfl) }
+
+pub qm001832 : Mention allah Quran-S012-a67 16 [ "ٱللَّهِ" ]
+qm001832 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a67 16 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a67 16 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001873 : Mention allah Quran-S012-a108 14 [ "ٱللَّهِ" ]
+qm001873 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a108 14 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a108 14 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001858 : Mention yusuf Quran-S012-a90 7 [ "يُوسُفُ" ]
+qm001858 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a90 7 [ "يُوسُفُ" ]) (words_at
+  Quran-S012-a90 7 [ "يُوسُفُ" ]) (rfl) }
+
+pub qm001827 : Mention yusuf Quran-S012-a56 2 [ "لِيُوسُفَ" ]
+qm001827 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a56 2 [ "لِيُوسُفَ" ]) (words_at
+  Quran-S012-a56 2 [ "لِيُوسُفَ" ]) (rfl) }
+
+pub qm001818 : Mention allah Quran-S012-a38 12 [ "بِٱللَّهِ" ]
+qm001818 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a38 12 [ "بِٱللَّهِ" ]) (words_at
+  Quran-S012-a38 12 [ "بِٱللَّهِ" ]) (rfl) }
+
+pub qm001862 : Mention allah Quran-S012-a91 4 [ "ٱللَّهُ" ]
+qm001862 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a91 4 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a91 4 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001816 : Mention ishaq Quran-S012-a38 4 [ "وَإِسْحَـٰقَ" ]
+qm001816 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a38 4 [ "وَإِسْحَـٰقَ" ]) (words_at
+  Quran-S012-a38 4 [ "وَإِسْحَـٰقَ" ]) (rfl) }
+
+pub qm001823 : Mention yusuf Quran-S012-a46 0 [ "يُوسُفُ" ]
+qm001823 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a46 0 [ "يُوسُفُ" ]) (words_at
+  Quran-S012-a46 0 [ "يُوسُفُ" ]) (rfl) }
+
+pub qm001856 : Mention yusuf Quran-S012-a89 5 [ "بِيُوسُفَ" ]
+qm001856 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a89 5 [ "بِيُوسُفَ" ]) (words_at
+  Quran-S012-a89 5 [ "بِيُوسُفَ" ]) (rfl) }
+
+pub qm001803 : Mention yusuf Quran-S012-a10 5 [ "يُوسُفَ" ]
+qm001803 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a10 5 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a10 5 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001806 : Mention allah Quran-S012-a18 16 [ "وَٱللَّهُ" ]
+qm001806 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a18 16 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S012-a18 16 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm001822 : Mention allah Quran-S012-a40 19 [ "لِلَّهِ" ]
+qm001822 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a40 19 [ "لِلَّهِ" ]) (words_at
+  Quran-S012-a40 19 [ "لِلَّهِ" ]) (rfl) }
+
+pub qm000003 : Mention yaqub Quran-S012-a6 12 [ "يَعْقُوبَ" ]
+qm000003 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a6 12 [ "يَعْقُوبَ" ]) (words_at
+  Quran-S012-a6 12 [ "يَعْقُوبَ" ]) (rfl) }
+
+pub qm001868 : Mention Quran-Catalog-misr Quran-S012-a99 9 [ "مِصْرَ" ]
+qm001868 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a99 9 [ "مِصْرَ" ]) (words_at
+  Quran-S012-a99 9 [ "مِصْرَ" ]) (rfl) }
+
+pub qm001800 : Mention yusuf Quran-S012-a7 4 [ "يُوسُفَ" ]
+qm001800 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a7 4 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a7 4 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001845 : Mention allah Quran-S012-a80 34 [ "ٱللَّهُ" ]
+qm001845 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a80 34 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a80 34 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001840 : Mention yusuf Quran-S012-a77 12 [ "يُوسُفُ" ]
+qm001840 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a77 12 [ "يُوسُفُ" ]) (words_at
+  Quran-S012-a77 12 [ "يُوسُفُ" ]) (rfl) }
+
+pub qm001846 : Mention allah Quran-S012-a83 11 [ "ٱللَّهُ" ]
+qm001846 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a83 11 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a83 11 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001851 : Mention allah Quran-S012-a86 9 [ "ٱللَّهِ" ]
+qm001851 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a86 9 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a86 9 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001835 : Mention yaqub Quran-S012-a68 18 [ "يَعْقُوبَ" ]
+qm001835 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a68 18 [ "يَعْقُوبَ" ]) (words_at
+  Quran-S012-a68 18 [ "يَعْقُوبَ" ]) (rfl) }
+
+pub qm001859 : Mention allah Quran-S012-a90 13 [ "ٱللَّهُ" ]
+qm001859 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a90 13 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a90 13 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001867 : Mention yusuf Quran-S012-a99 3 [ "يُوسُفَ" ]
+qm001867 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a99 3 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a99 3 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001847 : Mention yusuf Quran-S012-a84 5 [ "يُوسُفَ" ]
+qm001847 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a84 5 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a84 5 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001813 : Mention allah Quran-S012-a31 24 [ "لِلَّهِ" ]
+qm001813 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a31 24 [ "لِلَّهِ" ]) (words_at
+  Quran-S012-a31 24 [ "لِلَّهِ" ]) (rfl) }
+
+pub qm001829 : Mention allah Quran-S012-a64 12 [ "فَٱللَّهُ" ]
+qm001829 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a64 12 [ "فَٱللَّهُ" ]) (words_at
+  Quran-S012-a64 12 [ "فَٱللَّهُ" ]) (rfl) }
+
+pub qm001802 : Mention yusuf Quran-S012-a9 1 [ "يُوسُفَ" ]
+qm001802 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a9 1 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a9 1 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001855 : Mention allah Quran-S012-a88 19 [ "ٱللَّهَ" ]
+qm001855 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a88 19 [ "ٱللَّهَ" ]) (words_at
+  Quran-S012-a88 19 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm001825 : Mention allah Quran-S012-a51 11 [ "لِلَّهِ" ]
+qm001825 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a51 11 [ "لِلَّهِ" ]) (words_at
+  Quran-S012-a51 11 [ "لِلَّهِ" ]) (rfl) }
+
+pub qm001854 : Mention allah Quran-S012-a87 17 [ "ٱللَّهِ" ]
+qm001854 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a87 17 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a87 17 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001850 : Mention allah Quran-S012-a86 6 [ "ٱللَّهِ" ]
+qm001850 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a86 6 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a86 6 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001817 : Mention yaqub Quran-S012-a38 5 [ "وَيَعْقُوبَ" ]
+qm001817 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a38 5 [ "وَيَعْقُوبَ" ]) (words_at
+  Quran-S012-a38 5 [ "وَيَعْقُوبَ" ]) (rfl) }
+
+pub qm001870 : Mention allah Quran-S012-a106 3 [ "بِٱللَّهِ" ]
+qm001870 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a106 3 [ "بِٱللَّهِ" ]) (words_at
+  Quran-S012-a106 3 [ "بِٱللَّهِ" ]) (rfl) }
+
+pub qm001812 : Mention yusuf Quran-S012-a29 0 [ "يُوسُفُ" ]
+qm001812 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a29 0 [ "يُوسُفُ" ]) (words_at
+  Quran-S012-a29 0 [ "يُوسُفُ" ]) (rfl) }
+
+pub qm001861 : Mention allah Quran-S012-a91 1 [ "تَٱللَّهِ" ]
+qm001861 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a91 1 [ "تَٱللَّهِ" ]) (words_at
+  Quran-S012-a91 1 [ "تَٱللَّهِ" ]) (rfl) }
+
+pub qm001869 : Mention allah Quran-S012-a99 12 [ "ٱللَّهُ" ]
+qm001869 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a99 12 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a99 12 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001824 : Mention yusuf Quran-S012-a51 5 [ "يُوسُفَ" ]
+qm001824 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a51 5 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a51 5 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001843 : Mention allah Quran-S012-a80 17 [ "ٱللَّهِ" ]
+qm001843 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a80 17 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a80 17 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001865 : Mention allah Quran-S012-a95 1 [ "تَٱللَّهِ" ]
+qm001865 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a95 1 [ "تَٱللَّهِ" ]) (words_at
+  Quran-S012-a95 1 [ "تَٱللَّهِ" ]) (rfl) }
+
+pub qm001805 : Mention yusuf Quran-S012-a17 6 [ "يُوسُفَ" ]
+qm001805 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a17 6 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a17 6 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001801 : Mention yusuf Quran-S012-a8 2 [ "لَيُوسُفُ" ]
+qm001801 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a8 2 [ "لَيُوسُفُ" ]) (words_at
+  Quran-S012-a8 2 [ "لَيُوسُفُ" ]) (rfl) }
+
+pub qm001814 : Mention allah Quran-S012-a37 23 [ "بِٱللَّهِ" ]
+qm001814 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a37 23 [ "بِٱللَّهِ" ]) (words_at
+  Quran-S012-a37 23 [ "بِٱللَّهِ" ]) (rfl) }
+
+pub qm001815 : Mention ibrahim Quran-S012-a38 3 [ "إِبْرَٰهِيمَ" ]
+qm001815 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a38 3 [ "إِبْرَٰهِيمَ" ]) (words_at
+  Quran-S012-a38 3 [ "إِبْرَٰهِيمَ" ]) (rfl) }
+
+pub qm001848 : Mention allah Quran-S012-a85 1 [ "تَٱللَّهِ" ]
+qm001848 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a85 1 [ "تَٱللَّهِ" ]) (words_at
+  Quran-S012-a85 1 [ "تَٱللَّهِ" ]) (rfl) }
+
+pub qm001809 : Mention yusuf Quran-S012-a21 17 [ "لِيُوسُفَ" ]
+qm001809 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a21 17 [ "لِيُوسُفَ" ]) (words_at
+  Quran-S012-a21 17 [ "لِيُوسُفَ" ]) (rfl) }
+
+pub qm001839 : Mention allah Quran-S012-a76 25 [ "ٱللَّهُ" ]
+qm001839 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a76 25 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a76 25 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001807 : Mention allah Quran-S012-a19 15 [ "وَٱللَّهُ" ]
+qm001807 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a19 15 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S012-a19 15 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm001836 : Mention yusuf Quran-S012-a69 3 [ "يُوسُفَ" ]
+qm001836 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a69 3 [ "يُوسُفَ" ]) (words_at
+  Quran-S012-a69 3 [ "يُوسُفَ" ]) (rfl) }
+
+pub qm001821 : Mention allah Quran-S012-a40 11 [ "ٱللَّهُ" ]
+qm001821 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a40 11 [ "ٱللَّهُ" ]) (words_at
+  Quran-S012-a40 11 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm001838 : Mention yusuf Quran-S012-a76 13 [ "لِيُوسُفَ" ]
+qm001838 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a76 13 [ "لِيُوسُفَ" ]) (words_at
+  Quran-S012-a76 13 [ "لِيُوسُفَ" ]) (rfl) }
+
+pub qm001866 : Mention allah Quran-S012-a96 17 [ "ٱللَّهِ" ]
+qm001866 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a96 17 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a96 17 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003687 : Mention quran Quran-S012-a3 9 [ "ٱلْقُرْءَانَ" ]
+qm003687 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a3 9 [ "ٱلْقُرْءَانَ" ]) (words_at
+  Quran-S012-a3 9 [ "ٱلْقُرْءَانَ" ]) (rfl) }
+
+pub qm000001 : Mention yusuf Quran-S012-a4 2 [ "يُوسُفُ" ]
+qm000001 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a4 2 [ "يُوسُفُ" ]) (words_at
+  Quran-S012-a4 2 [ "يُوسُفُ" ]) (rfl) }
+
+pub qm001871 : Mention allah Quran-S012-a107 6 [ "ٱللَّهِ" ]
+qm001871 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S012-a107 6 [ "ٱللَّهِ" ]) (words_at
+  Quran-S012-a107 6 [ "ٱللَّهِ" ]) (rfl) }

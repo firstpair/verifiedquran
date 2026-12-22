@@ -1,0 +1,75 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-ayka, Quran-Catalog-hijr, Quran-Catalog-lut, allah,
+    iblis, ibrahim, jahannam, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S015 use Quran-S015-a1, Quran-S015-a31, Quran-S015-a32, Quran-S015-a43,
+    Quran-S015-a51, Quran-S015-a59, Quran-S015-a61, Quran-S015-a69, Quran-S015-a78, Quran-S015-a80,
+    Quran-S015-a87, Quran-S015-a91, Quran-S015-a96
+
+pub qm001958 : Mention Quran-Catalog-lut Quran-S015-a59 2 [ "لُوطٍ" ]
+qm001958 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a59 2 [ "لُوطٍ" ]) (words_at
+  Quran-S015-a59 2 [ "لُوطٍ" ]) (rfl) }
+
+pub qm001961 : Mention Quran-Catalog-ayka Quran-S015-a78 3 [ "ٱلْأَيْكَةِ" ]
+qm001961 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a78 3 [ "ٱلْأَيْكَةِ" ]) (words_at
+  Quran-S015-a78 3 [ "ٱلْأَيْكَةِ" ]) (rfl) }
+
+pub qm003695 : Mention quran Quran-S015-a87 5 [ "وَٱلْقُرْءَانَ" ]
+qm003695 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a87 5 [ "وَٱلْقُرْءَانَ" ]) (words_at
+  Quran-S015-a87 5 [ "وَٱلْقُرْءَانَ" ]) (rfl) }
+
+pub qm003696 : Mention quran Quran-S015-a91 2 [ "ٱلْقُرْءَانَ" ]
+qm003696 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a91 2 [ "ٱلْقُرْءَانَ" ]) (words_at
+  Quran-S015-a91 2 [ "ٱلْقُرْءَانَ" ]) (rfl) }
+
+pub qm001955 : Mention iblis Quran-S015-a31 1 [ "إِبْلِيسَ" ]
+qm001955 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a31 1 [ "إِبْلِيسَ" ]) (words_at
+  Quran-S015-a31 1 [ "إِبْلِيسَ" ]) (rfl) }
+
+pub qm001956 : Mention iblis Quran-S015-a32 1 [ "يَـٰٓإِبْلِيسُ" ]
+qm001956 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a32 1 [ "يَـٰٓإِبْلِيسُ" ]) (words_at
+  Quran-S015-a32 1 [ "يَـٰٓإِبْلِيسُ" ]) (rfl) }
+
+pub qm001960 : Mention allah Quran-S015-a69 1 [ "ٱللَّهَ" ]
+qm001960 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a69 1 [ "ٱللَّهَ" ]) (words_at
+  Quran-S015-a69 1 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm003693 : Mention quran Quran-S015-a1 5 [ "وَقُرْءَانٍ" ]
+qm003693 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a1 5 [ "وَقُرْءَانٍ" ]) (words_at
+  Quran-S015-a1 5 [ "وَقُرْءَانٍ" ]) (rfl) }
+
+pub qm001957 : Mention ibrahim Quran-S015-a51 3 [ "إِبْرَٰهِيمَ" ]
+qm001957 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a51 3 [ "إِبْرَٰهِيمَ" ]) (words_at
+  Quran-S015-a51 3 [ "إِبْرَٰهِيمَ" ]) (rfl) }
+
+pub qm003694 : Mention jahannam Quran-S015-a43 1 [ "جَهَنَّمَ" ]
+qm003694 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a43 1 [ "جَهَنَّمَ" ]) (words_at
+  Quran-S015-a43 1 [ "جَهَنَّمَ" ]) (rfl) }
+
+pub qm001962 : Mention Quran-Catalog-hijr Quran-S015-a80 3 [ "ٱلْحِجْرِ" ]
+qm001962 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a80 3 [ "ٱلْحِجْرِ" ]) (words_at
+  Quran-S015-a80 3 [ "ٱلْحِجْرِ" ]) (rfl) }
+
+pub qm001963 : Mention allah Quran-S015-a96 3 [ "ٱللَّهِ" ]
+qm001963 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a96 3 [ "ٱللَّهِ" ]) (words_at
+  Quran-S015-a96 3 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm001959 : Mention Quran-Catalog-lut Quran-S015-a61 3 [ "لُوطٍ" ]
+qm001959 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S015-a61 3 [ "لُوطٍ" ]) (words_at
+  Quran-S015-a61 3 [ "لُوطٍ" ]) (rfl) }

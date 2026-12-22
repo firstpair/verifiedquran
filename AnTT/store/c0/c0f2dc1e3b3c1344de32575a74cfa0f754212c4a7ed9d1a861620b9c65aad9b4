@@ -1,0 +1,69 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-ad, Quran-Catalog-musa, Quran-Catalog-nuh,
+    Quran-Catalog-rass, allah, harun, jahannam, quran, thamud
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S025 use Quran-S025-a17, Quran-S025-a30, Quran-S025-a32, Quran-S025-a34,
+    Quran-S025-a35, Quran-S025-a37, Quran-S025-a38, Quran-S025-a41, Quran-S025-a55, Quran-S025-a65,
+    Quran-S025-a68, Quran-S025-a70, Quran-S025-a71
+from ml.VerifiedQuran.Names.S025 use qm002408 as qm002408′, qm002411 as qm002411′, qm002414 as
+    qm002414′, qm002407 as qm002407′, qm002403 as qm002403′, qm002409 as qm002409′, qm003735 as
+    qm003735′, qm002406 as qm002406′, qm002410 as qm002410′, qm003736 as qm003736′, qm002405 as
+    qm002405′, qm002404 as qm002404′, qm002412 as qm002412′, qm002415 as qm002415′, qm003734 as
+    qm003734′, qm003737 as qm003737′, qm002402 as qm002402′, qm002413 as qm002413′
+
+pub qm002408 : Mention Quran-Catalog-rass Quran-S025-a38 3 [ "ٱلرَّسِّ" ]
+qm002408 = qm002408′
+
+pub qm002411 : Mention allah Quran-S025-a68 4 [ "ٱللَّهِ" ]
+qm002411 = qm002411′
+
+pub qm002414 : Mention allah Quran-S025-a70 14 [ "ٱللَّهُ" ]
+qm002414 = qm002414′
+
+pub qm002407 : Mention thamud Quran-S025-a38 1 [ "وَثَمُودَا۟" ]
+qm002407 = qm002407′
+
+pub qm002403 : Mention Quran-Catalog-musa Quran-S025-a35 2 [ "مُوسَى" ]
+qm002403 = qm002403′
+
+pub qm002409 : Mention allah Quran-S025-a41 9 [ "ٱللَّهُ" ]
+qm002409 = qm002409′
+
+pub qm003735 : Mention quran Quran-S025-a32 6 [ "ٱلْقُرْءَانُ" ]
+qm003735 = qm003735′
+
+pub qm002406 : Mention Quran-Catalog-ad Quran-S025-a38 0 [ "وَعَادًا" ]
+qm002406 = qm002406′
+
+pub qm002410 : Mention allah Quran-S025-a55 3 [ "ٱللَّهِ" ]
+qm002410 = qm002410′
+
+pub qm003736 : Mention jahannam Quran-S025-a34 5 [ "جَهَنَّمَ" ]
+qm003736 = qm003736′
+
+pub qm002405 : Mention Quran-Catalog-nuh Quran-S025-a37 1 [ "نُوحٍ" ]
+qm002405 = qm002405′
+
+pub qm002404 : Mention harun Quran-S025-a35 7 [ "هَـٰرُونَ" ]
+qm002404 = qm002404′
+
+pub qm002412 : Mention allah Quran-S025-a68 12 [ "ٱللَّهُ" ]
+qm002412 = qm002412′
+
+pub qm002415 : Mention allah Quran-S025-a71 7 [ "ٱللَّهِ" ]
+qm002415 = qm002415′
+
+pub qm003734 : Mention quran Quran-S025-a30 7 [ "ٱلْقُرْءَانَ" ]
+qm003734 = qm003734′
+
+pub qm003737 : Mention jahannam Quran-S025-a65 6 [ "جَهَنَّمَ" ]
+qm003737 = qm003737′
+
+pub qm002402 : Mention allah Quran-S025-a17 6 [ "ٱللَّهِ" ]
+qm002402 = qm002402′
+
+pub qm002413 : Mention allah Quran-S025-a70 9 [ "ٱللَّهُ" ]
+qm002413 = qm002413′

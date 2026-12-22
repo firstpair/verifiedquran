@@ -12,12 +12,12 @@ The text is the [Tanzil Project](https://tanzil.net/) Uthmani edition, version 1
 | Surah verse-count theorems | 114 |
 | Statements about the invocation at surah openings | 6 |
 | Statements arguing about a passage (12:4) | 6 |
-| Names in the index | 94 |
-| Mentions of a name, each with a theorem fixing its words and place | 3,630 |
+| Names in the index | 112 |
+| Mentions of a name, each with a theorem fixing its words and place | 3,823 |
 | Of those, mentions of the divine name | 2,704 |
-| Theorems in all | 9,992 |
-| AnTT batches, all passed | 206 |
-| Items each kernel checked | 1,029,393 |
+| Theorems in all | 10,185 |
+| AnTT batches, all passed | 210 |
+| Items each kernel checked | 1,049,131 |
 
 A wording theorem is a transcription check. It says that verse *k* of a surah is exactly a given list of tokens. It says nothing about meaning. Arguments about meaning are separate modules, and so far there is one, on 12:4. Verses cited by an argument: 2 of 6,236. That number is the one that will grow.
 
@@ -48,7 +48,7 @@ Lean, natively on a Mac or Linux machine with [elan](https://github.com/leanprov
 python3 scripts/import_tanzil.py --check   # the generated modules are what the witness produces
 python3 scripts/build_names.py --check     # the registers are what the reviewed candidates produce
 python3 scripts/build_name_proofs.py --check   # one theorem per mention, words copied from the witness
-lake build                                 # Lean 4.35.0 checks all 214 modules
+lake build                                 # Lean 4.35.0 checks all 218 modules
 python3 scripts/export.py > .lake/statements.json   # every theorem is registered, axioms audited
 python3 scripts/check_mentions.py          # every stored span matches the witness
 python3 scripts/check_links.py             # every linked profile exists on its site (needs both site checkouts)

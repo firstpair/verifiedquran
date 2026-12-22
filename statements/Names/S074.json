@@ -1,5 +1,51 @@
 [
  {
+  "theorem": "Quran.Names.S074.QM003811",
+  "kind": "mention",
+  "title": "Saqar is named in 74:26",
+  "source": "Quran 74:26",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#74:26",
+  "span": {
+   "surah": 74,
+   "ayah": 26,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    12,
+    18
+   ]
+  },
+  "mention": "QM003811",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "saqar"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S074.QM003812",
+  "kind": "mention",
+  "title": "Saqar is named in 74:27",
+  "source": "Quran 74:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#74:27",
+  "span": {
+   "surah": 74,
+   "ayah": 27,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    22,
+    28
+   ]
+  },
+  "mention": "QM003812",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "saqar"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S074.QM003585",
   "kind": "mention",
   "title": "Allah is named in 74:31",
@@ -43,6 +89,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S074.QM003813",
+  "kind": "mention",
+  "title": "Saqar is named in 74:42",
+  "source": "Quran 74:42",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#74:42",
+  "span": {
+   "surah": 74,
+   "ayah": 42,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    19,
+    25
+   ]
+  },
+  "mention": "QM003813",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "saqar"
   ]
  },
  {

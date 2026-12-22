@@ -180,6 +180,7 @@ theorem QM001073 : Mention Catalog.allah S005.a98 2 ["ٱللَّهَ"] := rfl
 theorem QM001074 : Mention Catalog.allah S005.a98 6 ["ٱللَّهَ"] := rfl
 theorem QM001075 : Mention Catalog.allah S005.a99 6 ["وَٱللَّهُ"] := rfl
 theorem QM001076 : Mention Catalog.allah S005.a100 11 ["ٱللَّهَ"] := rfl
+theorem QM003652 : Mention Catalog.quran S005.a101 16 ["ٱلْقُرْءَانُ"] := rfl
 theorem QM001077 : Mention Catalog.allah S005.a101 20 ["ٱللَّهُ"] := rfl
 theorem QM001078 : Mention Catalog.allah S005.a101 23 ["وَٱللَّهُ"] := rfl
 theorem QM001079 : Mention Catalog.allah S005.a103 2 ["ٱللَّهُ"] := rfl

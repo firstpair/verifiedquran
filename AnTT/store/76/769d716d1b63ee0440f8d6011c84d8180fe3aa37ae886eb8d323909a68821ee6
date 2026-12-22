@@ -1,0 +1,8 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Init.Prelude use List, String
+
+abbrev pub Quran-S056-a77 : List {0} String
+Quran-S056-a77 =
+  [ "\u{625}\u{650}\u{646}\u{651}\u{64e}\u{647}\u{64f}\u{6e5}",
+       "\u{644}\u{64e}\u{642}\u{64f}\u{631}\u{652}\u{621}\u{64e}\u{627}\u{646}\u{64c}",
+       "\u{643}\u{64e}\u{631}\u{650}\u{64a}\u{645}\u{64c}" ]

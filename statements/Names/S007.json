@@ -46,6 +46,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S007.QM003654",
+  "kind": "mention",
+  "title": "Jahannam is named in 7:18",
+  "source": "Quran 7:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#7:18",
+  "span": {
+   "surah": 7,
+   "ayah": 18,
+   "token_start": 10,
+   "token_count": 1,
+   "scalars": [
+    86,
+    95
+   ]
+  },
+  "mention": "QM003654",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S007.QM001223",
   "kind": "mention",
   "title": "Adam is named in 7:19",
@@ -388,6 +411,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S007.QM003655",
+  "kind": "mention",
+  "title": "Jahannam is named in 7:41",
+  "source": "Quran 7:41",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#7:41",
+  "span": {
+   "surah": 7,
+   "ayah": 41,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    11,
+    20
+   ]
+  },
+  "mention": "QM003655",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {
@@ -2599,6 +2645,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S007.QM003656",
+  "kind": "mention",
+  "title": "Jahannam is named in 7:179",
+  "source": "Quran 7:179",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#7:179",
+  "span": {
+   "surah": 7,
+   "ayah": 179,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    19,
+    30
+   ]
+  },
+  "mention": "QM003656",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S007.QM001334",
   "kind": "mention",
   "title": "Allah is named in 7:180",
@@ -2826,6 +2895,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S007.QM003657",
+  "kind": "mention",
+  "title": "al-Quran is named in 7:204",
+  "source": "Quran 7:204",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#7:204",
+  "span": {
+   "surah": 7,
+   "ayah": 204,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    15,
+    27
+   ]
+  },
+  "mention": "QM003657",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  }
 ]

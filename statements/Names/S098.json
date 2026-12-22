@@ -46,6 +46,52 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S098.QM003820",
+  "kind": "mention",
+  "title": "Jahannam is named in 98:6",
+  "source": "Quran 98:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#98:6",
+  "span": {
+   "surah": 98,
+   "ayah": 6,
+   "token_start": 9,
+   "token_count": 1,
+   "scalars": [
+    77,
+    86
+   ]
+  },
+  "mention": "QM003820",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S098.QM003821",
+  "kind": "mention",
+  "title": "Adn is named in 98:8",
+  "source": "Quran 98:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#98:8",
+  "span": {
+   "surah": 98,
+   "ayah": 8,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    39,
+    45
+   ]
+  },
+  "mention": "QM003821",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "adn"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S098.QM003623",
   "kind": "mention",
   "title": "Allah is named in 98:8",

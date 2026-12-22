@@ -74,8 +74,10 @@ def build():
                 m["note"] = review["notes"][c["ref"]]
         mentions.append(m)
 
-    entities, used = [], set(FIXED_ENTITY_IDS.values())
-    nxt = 4
+    entities = []
+    eids_path = ROOT / "index/entity-ids.json"
+    eids = json.loads(eids_path.read_text()) if eids_path.exists() else dict(FIXED_ENTITY_IDS)
+    nxt = max(int(v[2:]) for v in eids.values()) + 1
     for slug, kind, name, translated, russian, forms, evidence in name_forms.ROWS:
         mine = [c for c in accepted if c["entity"] == slug]
         if not mine:
@@ -84,11 +86,10 @@ def build():
                            or "(?:" + " ".join(forms[0][2:]) + ")")]
         plain = Counter(c["surface"] for c in mine if bare[0].fullmatch(c["key"]))
         shown = (plain or Counter(c["surface"] for c in mine)).most_common(1)[0][0]
-        if slug in FIXED_ENTITY_IDS:
-            eid = FIXED_ENTITY_IDS[slug]
-        else:
-            eid = f"QE{nxt:06d}"
+        if slug not in eids:
+            eids[slug] = f"QE{nxt:06d}"
             nxt += 1
+        eid = eids[slug]
         entities.append({"id": eid, "slug": slug, "kind": kind, "arabic": shown, "english": name,
                          "translated": translated, "russian": russian, "redirects": [],
                          "mentions": len(mine), "verses": len({(c["surah"], c["ayah"]) for c in mine}),
@@ -100,7 +101,7 @@ def build():
             "ids": "The id never changes. A slug may gain a redirect.",
             "arabic": "Copied from the witness, with its case ending as printed: the commonest form of the name that carries no prefix, or the commonest form of all when the name always carries one.",
             "names": "English and Russian names and the transliteration are editorial.",
-            "not_covered": "Places of the hereafter, the names of the Quran itself, months and days, and the epithets of God are not indexed yet.",
+            "not_covered": "Not indexed yet: the epithets of God, the other names of the Quran such as the Criterion, the rivers and springs of the hereafter, pronouns, and most participants a verse leaves unnamed.",
         },
         "entities": entities,
     }
@@ -114,6 +115,7 @@ def build():
                 "basis": "Why the candidate was accepted: a distinctive form, the English witness naming the entity in the same verse, or a reviewer's decision.",
             },
             "mentions": mentions}, ensure_ascii=False, indent=0) + "\n",
+        "index/entity-ids.json": json.dumps(eids, indent=0) + "\n",
         "index/mention-ids.json": json.dumps(dict(sorted(ids.items(), key=lambda kv: kv[1])), indent=0) + "\n",
         "VerifiedQuran/Catalog.lean": "import VerifiedQuran.Entity\n\n/-! One constant per entry of index/names.json, under the same slug.\n"
         "Written by scripts/build_names.py. -/\nnamespace Quran.Catalog\n\n"

@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S050.QM003783",
+  "kind": "mention",
+  "title": "al-Quran is named in 50:1",
+  "source": "Quran 50:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#50:1",
+  "span": {
+   "surah": 50,
+   "ayah": 1,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    5,
+    19
+   ]
+  },
+  "mention": "QM003783",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S050.QM003249",
   "kind": "mention",
   "title": "Nuh is named in 50:12",
@@ -184,6 +207,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S050.QM003784",
+  "kind": "mention",
+  "title": "Jahannam is named in 50:24",
+  "source": "Quran 50:24",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#50:24",
+  "span": {
+   "surah": 50,
+   "ayah": 24,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    14,
+    23
+   ]
+  },
+  "mention": "QM003784",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S050.QM003257",
   "kind": "mention",
   "title": "Allah is named in 50:26",
@@ -204,6 +250,52 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S050.QM003785",
+  "kind": "mention",
+  "title": "Jahannam is named in 50:30",
+  "source": "Quran 50:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#50:30",
+  "span": {
+   "surah": 50,
+   "ayah": 30,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    15,
+    26
+   ]
+  },
+  "mention": "QM003785",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S050.QM003786",
+  "kind": "mention",
+  "title": "al-Quran is named in 50:45",
+  "source": "Quran 50:45",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#50:45",
+  "span": {
+   "surah": 50,
+   "ayah": 45,
+   "token_start": 11,
+   "token_count": 1,
+   "scalars": [
+    82,
+    96
+   ]
+  },
+  "mention": "QM003786",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  }
 ]

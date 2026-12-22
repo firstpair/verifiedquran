@@ -69,6 +69,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S040.QM003765",
+  "kind": "mention",
+  "title": "Adn is named in 40:8",
+  "source": "Quran 40:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#40:8",
+  "span": {
+   "surah": 40,
+   "ayah": 8,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    34,
+    40
+   ]
+  },
+  "mention": "QM003765",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "adn"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S040.QM002965",
   "kind": "mention",
   "title": "Allah is named in 40:10",
@@ -1196,6 +1219,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S040.QM003766",
+  "kind": "mention",
+  "title": "Jahannam is named in 40:49",
+  "source": "Quran 40:49",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#40:49",
+  "span": {
+   "surah": 40,
+   "ayah": 49,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    42,
+    51
+   ]
+  },
+  "mention": "QM003766",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S040.QM003014",
   "kind": "mention",
   "title": "Musa is named in 40:53",
@@ -1308,6 +1354,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S040.QM003767",
+  "kind": "mention",
+  "title": "Jahannam is named in 40:60",
+  "source": "Quran 40:60",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#40:60",
+  "span": {
+   "surah": 40,
+   "ayah": 60,
+   "token_start": 12,
+   "token_count": 1,
+   "scalars": [
+    111,
+    120
+   ]
+  },
+  "mention": "QM003767",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {
@@ -1584,6 +1653,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S040.QM003768",
+  "kind": "mention",
+  "title": "Jahannam is named in 40:76",
+  "source": "Quran 40:76",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#40:76",
+  "span": {
+   "surah": 40,
+   "ayah": 76,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    22,
+    31
+   ]
+  },
+  "mention": "QM003768",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {

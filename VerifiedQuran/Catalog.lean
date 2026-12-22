@@ -97,6 +97,24 @@ def lat : Entity := ⟨"lat"⟩
 def uzza : Entity := ⟨"uzza"⟩
 def manat : Entity := ⟨"manat"⟩
 def baal : Entity := ⟨"baal"⟩
+def asbat : Entity := ⟨"asbat"⟩
+def ansar : Entity := ⟨"ansar"⟩
+def muhajirun : Entity := ⟨"muhajirun"⟩
+def arab : Entity := ⟨"arab"⟩
+def ashab_al_kahf : Entity := ⟨"ashab-al-kahf"⟩
+def ashab_al_fil : Entity := ⟨"ashab-al-fil"⟩
+def ashab_as_sabt : Entity := ⟨"ashab-as-sabt"⟩
+def mutafikat : Entity := ⟨"mutafikat"⟩
+def bakka : Entity := ⟨"bakka"⟩
+def quran : Entity := ⟨"quran"⟩
+def jahannam : Entity := ⟨"jahannam"⟩
+def saqar : Entity := ⟨"saqar"⟩
+def laza : Entity := ⟨"laza"⟩
+def hutama : Entity := ⟨"hutama"⟩
+def firdaws : Entity := ⟨"firdaws"⟩
+def adn : Entity := ⟨"adn"⟩
+def ramadan : Entity := ⟨"ramadan"⟩
+def shira : Entity := ⟨"shira"⟩
 def allah : Entity := ⟨"allah"⟩
 
 end Quran.Catalog

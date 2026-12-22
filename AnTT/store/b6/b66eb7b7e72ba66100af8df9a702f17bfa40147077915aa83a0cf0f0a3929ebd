@@ -1,0 +1,8 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub quran : Entity
+quran = record { slug = "quran" }
+
+abbrev pub jahannam : Entity
+jahannam =
+  record { slug = "jahannam" }

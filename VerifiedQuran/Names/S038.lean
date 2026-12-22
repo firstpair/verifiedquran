@@ -7,6 +7,7 @@ Written by scripts/build_name_proofs.py. Words are copied from the witness. -/
 namespace Quran.Names.S038
 open Quran
 
+theorem QM003755 : Mention Catalog.quran S038.a1 2 ["وَٱلْقُرْءَانِ"] := rfl
 theorem QM002877 : Mention Catalog.nuh S038.a12 3 ["نُوحٍ"] := rfl
 theorem QM002878 : Mention Catalog.ad S038.a12 4 ["وَعَادٌ"] := rfl
 theorem QM002879 : Mention Catalog.firawn S038.a12 5 ["وَفِرْعَوْنُ"] := rfl
@@ -29,8 +30,11 @@ theorem QM002895 : Mention Catalog.yaqub S038.a45 4 ["وَيَعْقُوبَ"] :
 theorem QM002896 : Mention Catalog.ismail S038.a48 1 ["إِسْمَـٰعِيلَ"] := rfl
 theorem QM002897 : Mention Catalog.alyasa S038.a48 2 ["وَٱلْيَسَعَ"] := rfl
 theorem QM002898 : Mention Catalog.dhul_kifl S038.a48 3 ["وَذَا", "ٱلْكِفْلِ"] := rfl
+theorem QM003756 : Mention Catalog.adn S038.a50 1 ["عَدْنٍ"] := rfl
+theorem QM003757 : Mention Catalog.jahannam S038.a56 0 ["جَهَنَّمَ"] := rfl
 theorem QM002899 : Mention Catalog.allah S038.a65 9 ["ٱللَّهُ"] := rfl
 theorem QM002900 : Mention Catalog.iblis S038.a74 1 ["إِبْلِيسَ"] := rfl
 theorem QM002901 : Mention Catalog.iblis S038.a75 1 ["يَـٰٓإِبْلِيسُ"] := rfl
+theorem QM003758 : Mention Catalog.jahannam S038.a85 1 ["جَهَنَّمَ"] := rfl
 
 end Quran.Names.S038

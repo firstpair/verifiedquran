@@ -4,8 +4,10 @@
    "angel",
    "divine",
    "group",
+   "hereafter",
    "idol",
    "jinn",
+   "other",
    "person",
    "place",
    "scripture"
@@ -14,7 +16,7 @@
   "ids": "The id never changes. A slug may gain a redirect.",
   "arabic": "Copied from the witness, with its case ending as printed: the commonest form of the name that carries no prefix, or the commonest form of all when the name always carries one.",
   "names": "English and Russian names and the transliteration are editorial.",
-  "not_covered": "Places of the hereafter, the names of the Quran itself, months and days, and the epithets of God are not indexed yet."
+  "not_covered": "Not indexed yet: the epithets of God, the other names of the Quran such as the Criterion, the rivers and springs of the hereafter, pronouns, and most participants a verse leaves unnamed."
  },
  "entities": [
   {
@@ -1412,6 +1414,277 @@
     "Baal"
    ],
    "russian": "Баал",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000095",
+   "slug": "asbat",
+   "kind": "group",
+   "arabic": "وَٱلْأَسْبَاطِ",
+   "english": "al-Asbat",
+   "translated": [
+    "the Tribes",
+    "the descendants of Jacob"
+   ],
+   "russian": "колена",
+   "redirects": [],
+   "mentions": 4,
+   "verses": 4,
+   "forms": 2
+  },
+  {
+   "id": "QE000096",
+   "slug": "ansar",
+   "kind": "group",
+   "arabic": "وَٱلْأَنصَارِ",
+   "english": "al-Ansar",
+   "translated": [
+    "the Helpers"
+   ],
+   "russian": "ансары",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 1
+  },
+  {
+   "id": "QE000097",
+   "slug": "muhajirun",
+   "kind": "group",
+   "arabic": "ٱلْمُهَـٰجِرِينَ",
+   "english": "al-Muhajirun",
+   "translated": [
+    "the Emigrants"
+   ],
+   "russian": "мухаджиры",
+   "redirects": [],
+   "mentions": 5,
+   "verses": 5,
+   "forms": 2
+  },
+  {
+   "id": "QE000098",
+   "slug": "arab",
+   "kind": "group",
+   "arabic": "ٱلْأَعْرَابِ",
+   "english": "al-A'rab",
+   "translated": [
+    "the Bedouins"
+   ],
+   "russian": "бедуины",
+   "redirects": [],
+   "mentions": 10,
+   "verses": 10,
+   "forms": 2
+  },
+  {
+   "id": "QE000099",
+   "slug": "ashab-al-kahf",
+   "kind": "group",
+   "arabic": "أَصْحَـٰبَ ٱلْكَهْفِ",
+   "english": "Ashab al-Kahf",
+   "translated": [
+    "the People of the Cave"
+   ],
+   "russian": "люди пещеры",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000100",
+   "slug": "ashab-al-fil",
+   "kind": "group",
+   "arabic": "بِأَصْحَـٰبِ ٱلْفِيلِ",
+   "english": "Ashab al-Fil",
+   "translated": [
+    "the People of the Elephant"
+   ],
+   "russian": "владельцы слона",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000101",
+   "slug": "ashab-as-sabt",
+   "kind": "group",
+   "arabic": "أَصْحَـٰبَ ٱلسَّبْتِ",
+   "english": "Ashab as-Sabt",
+   "translated": [
+    "the Sabbath-breakers"
+   ],
+   "russian": "люди субботы",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000102",
+   "slug": "mutafikat",
+   "kind": "place",
+   "arabic": "وَٱلْمُؤْتَفِكَـٰتِ",
+   "english": "al-Mu'tafikat",
+   "translated": [
+    "the overturned cities"
+   ],
+   "russian": "опрокинутые селения",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 3
+  },
+  {
+   "id": "QE000103",
+   "slug": "bakka",
+   "kind": "place",
+   "arabic": "بِبَكَّةَ",
+   "english": "Bakka",
+   "translated": [
+    "Bakkah"
+   ],
+   "russian": "Бекка",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000104",
+   "slug": "quran",
+   "kind": "scripture",
+   "arabic": "ٱلْقُرْءَانَ",
+   "english": "al-Quran",
+   "translated": [
+    "the Quran"
+   ],
+   "russian": "Коран",
+   "redirects": [],
+   "mentions": 66,
+   "verses": 66,
+   "forms": 15
+  },
+  {
+   "id": "QE000105",
+   "slug": "jahannam",
+   "kind": "hereafter",
+   "arabic": "جَهَنَّمَ",
+   "english": "Jahannam",
+   "translated": [
+    "Hell"
+   ],
+   "russian": "Геенна",
+   "redirects": [],
+   "mentions": 77,
+   "verses": 77,
+   "forms": 4
+  },
+  {
+   "id": "QE000106",
+   "slug": "saqar",
+   "kind": "hereafter",
+   "arabic": "سَقَرَ",
+   "english": "Saqar",
+   "translated": [
+    "Saqar"
+   ],
+   "russian": "Сакар",
+   "redirects": [],
+   "mentions": 4,
+   "verses": 4,
+   "forms": 2
+  },
+  {
+   "id": "QE000107",
+   "slug": "laza",
+   "kind": "hereafter",
+   "arabic": "لَظَىٰ",
+   "english": "Laza",
+   "translated": [
+    "the Blazing Fire"
+   ],
+   "russian": "Лаза",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000108",
+   "slug": "hutama",
+   "kind": "hereafter",
+   "arabic": "ٱلْحُطَمَةِ",
+   "english": "al-Hutama",
+   "translated": [
+    "the Crusher"
+   ],
+   "russian": "Хутама",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000109",
+   "slug": "firdaws",
+   "kind": "hereafter",
+   "arabic": "ٱلْفِرْدَوْسِ",
+   "english": "al-Firdaws",
+   "translated": [
+    "Paradise"
+   ],
+   "russian": "Фирдаус",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000110",
+   "slug": "adn",
+   "kind": "hereafter",
+   "arabic": "عَدْنٍ",
+   "english": "Adn",
+   "translated": [
+    "Eden"
+   ],
+   "russian": "Эдем",
+   "redirects": [],
+   "mentions": 11,
+   "verses": 11,
+   "forms": 1
+  },
+  {
+   "id": "QE000111",
+   "slug": "ramadan",
+   "kind": "other",
+   "arabic": "رَمَضَانَ",
+   "english": "Ramadan",
+   "translated": [
+    "Ramadan"
+   ],
+   "russian": "Рамадан",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000112",
+   "slug": "shira",
+   "kind": "other",
+   "arabic": "ٱلشِّعْرَىٰ",
+   "english": "ash-Shi'ra",
+   "translated": [
+    "Sirius"
+   ],
+   "russian": "Сириус",
    "redirects": [],
    "mentions": 1,
    "verses": 1,

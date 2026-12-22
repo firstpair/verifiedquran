@@ -2001,6 +2001,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S011.QM003685",
+  "kind": "mention",
+  "title": "Jahannam is named in 11:119",
+  "source": "Quran 11:119",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#11:119",
+  "span": {
+   "surah": 11,
+   "ayah": 119,
+   "token_start": 12,
+   "token_count": 1,
+   "scalars": [
+    95,
+    104
+   ]
+  },
+  "mention": "QM003685",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S011.QM001797",
   "kind": "mention",
   "title": "Allah is named in 11:123",

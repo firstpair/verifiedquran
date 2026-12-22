@@ -7,9 +7,11 @@ Written by scripts/build_name_proofs.py. Words are copied from the witness. -/
 namespace Quran.Names.S073
 open Quran
 
+theorem QM003809 : Mention Catalog.quran S073.a4 4 ["ٱلْقُرْءَانَ"] := rfl
 theorem QM003576 : Mention Catalog.firawn S073.a15 9 ["فِرْعَوْنَ"] := rfl
 theorem QM003577 : Mention Catalog.firawn S073.a16 1 ["فِرْعَوْنُ"] := rfl
 theorem QM003578 : Mention Catalog.allah S073.a20 17 ["وَٱللَّهُ"] := rfl
+theorem QM003810 : Mention Catalog.quran S073.a20 33 ["ٱلْقُرْءَانِ"] := rfl
 theorem QM003579 : Mention Catalog.allah S073.a20 48 ["ٱللَّهِ"] := rfl
 theorem QM003580 : Mention Catalog.allah S073.a20 54 ["ٱللَّهِ"] := rfl
 theorem QM003581 : Mention Catalog.allah S073.a20 66 ["ٱللَّهَ"] := rfl

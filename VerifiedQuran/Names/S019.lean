@@ -36,7 +36,10 @@ theorem QM002129 : Mention Catalog.adam S019.a58 9 ["ءَادَمَ"] := rfl
 theorem QM002130 : Mention Catalog.nuh S019.a58 13 ["نُوحٍ"] := rfl
 theorem QM002131 : Mention Catalog.ibrahim S019.a58 16 ["إِبْرَٰهِيمَ"] := rfl
 theorem QM002132 : Mention Catalog.yaqub S019.a58 17 ["وَإِسْرَٰٓءِيلَ"] := rfl
+theorem QM003721 : Mention Catalog.adn S019.a61 1 ["عَدْنٍ"] := rfl
+theorem QM003722 : Mention Catalog.jahannam S019.a68 6 ["جَهَنَّمَ"] := rfl
 theorem QM002133 : Mention Catalog.allah S019.a76 1 ["ٱللَّهُ"] := rfl
 theorem QM002134 : Mention Catalog.allah S019.a81 3 ["ٱللَّهِ"] := rfl
+theorem QM003723 : Mention Catalog.jahannam S019.a86 3 ["جَهَنَّمَ"] := rfl
 
 end Quran.Names.S019

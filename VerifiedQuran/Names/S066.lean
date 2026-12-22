@@ -18,6 +18,7 @@ theorem QM003526 : Mention Catalog.jibril S066.a4 15 ["وَجِبْرِيلُ"] 
 theorem QM003527 : Mention Catalog.allah S066.a6 16 ["ٱللَّهَ"] := rfl
 theorem QM003528 : Mention Catalog.allah S066.a8 5 ["ٱللَّهِ"] := rfl
 theorem QM003529 : Mention Catalog.allah S066.a8 23 ["ٱللَّهُ"] := rfl
+theorem QM003802 : Mention Catalog.jahannam S066.a9 9 ["جَهَنَّمُ"] := rfl
 theorem QM003530 : Mention Catalog.allah S066.a10 1 ["ٱللَّهُ"] := rfl
 theorem QM003531 : Mention Catalog.nuh S066.a10 6 ["نُوحٍ"] := rfl
 theorem QM003532 : Mention Catalog.lut S066.a10 8 ["لُوطٍ"] := rfl

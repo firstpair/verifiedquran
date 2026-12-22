@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S023.QM003731",
+  "kind": "mention",
+  "title": "al-Firdaws is named in 23:11",
+  "source": "Quran 23:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#23:11",
+  "span": {
+   "surah": 23,
+   "ayah": 11,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    33
+   ]
+  },
+  "mention": "QM003731",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firdaws"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S023.QM002301",
   "kind": "mention",
   "title": "Allah is named in 23:14",
@@ -434,6 +457,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S023.QM003732",
+  "kind": "mention",
+  "title": "Jahannam is named in 23:103",
+  "source": "Quran 23:103",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#23:103",
+  "span": {
+   "surah": 23,
+   "ayah": 103,
+   "token_start": 8,
+   "token_count": 1,
+   "scalars": [
+    82,
+    91
+   ]
+  },
+  "mention": "QM003732",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {

@@ -1,0 +1,11 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use jahannam
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S078 use Quran-S078-a21
+from ml.VerifiedQuran.Names.S078 use qm003815 as qm003815′
+
+pub qm003815 : Mention jahannam Quran-S078-a21 1 [ "جَهَنَّمَ" ]
+qm003815 = qm003815′

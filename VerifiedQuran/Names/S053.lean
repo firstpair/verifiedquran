@@ -16,9 +16,11 @@ theorem QM003276 : Mention Catalog.allah S053.a26 15 ["ٱللَّهُ"] := rfl
 theorem QM003277 : Mention Catalog.allah S053.a31 0 ["وَلِلَّهِ"] := rfl
 theorem QM003278 : Mention Catalog.musa S053.a36 6 ["مُوسَىٰ"] := rfl
 theorem QM003279 : Mention Catalog.ibrahim S053.a37 0 ["وَإِبْرَٰهِيمَ"] := rfl
+theorem QM003788 : Mention Catalog.shira S053.a49 3 ["ٱلشِّعْرَىٰ"] := rfl
 theorem QM003280 : Mention Catalog.ad S053.a50 2 ["عَادًا"] := rfl
 theorem QM003281 : Mention Catalog.thamud S053.a51 0 ["وَثَمُودَا۟"] := rfl
 theorem QM003282 : Mention Catalog.nuh S053.a52 1 ["نُوحٍ"] := rfl
+theorem QM003789 : Mention Catalog.mutafikat S053.a53 0 ["وَٱلْمُؤْتَفِكَةَ"] := rfl
 theorem QM003283 : Mention Catalog.allah S053.a58 4 ["ٱللَّهِ"] := rfl
 theorem QM003284 : Mention Catalog.allah S053.a62 1 ["لِلَّهِ"] := rfl
 

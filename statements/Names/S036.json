@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S036.QM003752",
+  "kind": "mention",
+  "title": "al-Quran is named in 36:2",
+  "source": "Quran 36:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#36:2",
+  "span": {
+   "surah": 36,
+   "ayah": 2,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    14
+   ]
+  },
+  "mention": "QM003752",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S036.QM002842",
   "kind": "mention",
   "title": "Allah is named in 36:47",
@@ -66,6 +89,52 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "adam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S036.QM003753",
+  "kind": "mention",
+  "title": "Jahannam is named in 36:63",
+  "source": "Quran 36:63",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#36:63",
+  "span": {
+   "surah": 36,
+   "ayah": 63,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    10,
+    19
+   ]
+  },
+  "mention": "QM003753",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S036.QM003754",
+  "kind": "mention",
+  "title": "al-Quran is named in 36:69",
+  "source": "Quran 36:69",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#36:69",
+  "span": {
+   "surah": 36,
+   "ayah": 69,
+   "token_start": 11,
+   "token_count": 1,
+   "scalars": [
+    79,
+    90
+   ]
+  },
+  "mention": "QM003754",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "quran"
   ]
  },
  {

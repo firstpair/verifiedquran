@@ -1,0 +1,12 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use ashab_al_fil
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S105 use Quran-S105-a1
+
+pub qm003824 : Mention ashab_al_fil Quran-S105-a1 5 [ "\u{628}\u{650}\u{623}\u{64e}\u{635}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{628}\u{650}", "\u{671}\u{644}\u{652}\u{641}\u{650}\u{64a}\u{644}\u{650}" ]
+qm003824 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S105-a1 5 [ "\u{628}\u{650}\u{623}\u{64e}\u{635}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{628}\u{650}", "\u{671}\u{644}\u{652}\u{641}\u{650}\u{64a}\u{644}\u{650}" ])
+  (words_at Quran-S105-a1 5 [ "\u{628}\u{650}\u{623}\u{64e}\u{635}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{628}\u{650}", "\u{671}\u{644}\u{652}\u{641}\u{650}\u{64a}\u{644}\u{650}" ]) (rfl) }

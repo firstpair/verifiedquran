@@ -23,6 +23,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S032.QM003746",
+  "kind": "mention",
+  "title": "Jahannam is named in 32:13",
+  "source": "Quran 32:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#32:13",
+  "span": {
+   "surah": 32,
+   "ayah": 13,
+   "token_start": 11,
+   "token_count": 1,
+   "scalars": [
+    100,
+    109
+   ]
+  },
+  "mention": "QM003746",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S032.QM002691",
   "kind": "mention",
   "title": "Musa is named in 32:23",

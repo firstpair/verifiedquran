@@ -299,6 +299,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S008.QM003658",
+  "kind": "mention",
+  "title": "Jahannam is named in 8:16",
+  "source": "Quran 8:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#8:16",
+  "span": {
+   "surah": 8,
+   "ayah": 16,
+   "token_start": 17,
+   "token_count": 1,
+   "scalars": [
+    153,
+    162
+   ]
+  },
+  "mention": "QM003658",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S008.QM001357",
   "kind": "mention",
   "title": "Allah is named in 8:17",
@@ -828,6 +851,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S008.QM003659",
+  "kind": "mention",
+  "title": "Jahannam is named in 8:36",
+  "source": "Quran 8:36",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#8:36",
+  "span": {
+   "surah": 8,
+   "ayah": 36,
+   "token_start": 21,
+   "token_count": 1,
+   "scalars": [
+    188,
+    197
+   ]
+  },
+  "mention": "QM003659",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S008.QM001380",
   "kind": "mention",
   "title": "Allah is named in 8:37",
@@ -848,6 +894,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S008.QM003660",
+  "kind": "mention",
+  "title": "Jahannam is named in 8:37",
+  "source": "Quran 8:37",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#8:37",
+  "span": {
+   "surah": 8,
+   "ayah": 37,
+   "token_start": 14,
+   "token_count": 1,
+   "scalars": [
+    132,
+    141
+   ]
+  },
+  "mention": "QM003660",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {

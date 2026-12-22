@@ -230,6 +230,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S034.QM003749",
+  "kind": "mention",
+  "title": "al-Quran is named in 34:31",
+  "source": "Quran 34:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#34:31",
+  "span": {
+   "surah": 34,
+   "ayah": 31,
+   "token_start": 6,
+   "token_count": 1,
+   "scalars": [
+    52,
+    64
+   ]
+  },
+  "mention": "QM003749",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S034.QM002803",
   "kind": "mention",
   "title": "Allah is named in 34:33",

@@ -23,6 +23,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S054.QM003790",
+  "kind": "mention",
+  "title": "al-Quran is named in 54:17",
+  "source": "Quran 54:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:17",
+  "span": {
+   "surah": 54,
+   "ayah": 17,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    32
+   ]
+  },
+  "mention": "QM003790",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S054.QM003286",
   "kind": "mention",
   "title": "Ad is named in 54:18",
@@ -46,6 +69,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S054.QM003791",
+  "kind": "mention",
+  "title": "al-Quran is named in 54:22",
+  "source": "Quran 54:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:22",
+  "span": {
+   "surah": 54,
+   "ayah": 22,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    32
+   ]
+  },
+  "mention": "QM003791",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S054.QM003287",
   "kind": "mention",
   "title": "Thamud is named in 54:23",
@@ -66,6 +112,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "thamud"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003792",
+  "kind": "mention",
+  "title": "al-Quran is named in 54:32",
+  "source": "Quran 54:32",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:32",
+  "span": {
+   "surah": 54,
+   "ayah": 32,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    32
+   ]
+  },
+  "mention": "QM003792",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {
@@ -115,6 +184,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S054.QM003793",
+  "kind": "mention",
+  "title": "al-Quran is named in 54:40",
+  "source": "Quran 54:40",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:40",
+  "span": {
+   "surah": 54,
+   "ayah": 40,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    32
+   ]
+  },
+  "mention": "QM003793",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S054.QM003290",
   "kind": "mention",
   "title": "Firawn is meant by a title in 54:41",
@@ -135,6 +227,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "firawn"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003794",
+  "kind": "mention",
+  "title": "Saqar is named in 54:48",
+  "source": "Quran 54:48",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:48",
+  "span": {
+   "surah": 54,
+   "ayah": 48,
+   "token_start": 8,
+   "token_count": 1,
+   "scalars": [
+    66,
+    72
+   ]
+  },
+  "mention": "QM003794",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "saqar"
   ]
  }
 ]

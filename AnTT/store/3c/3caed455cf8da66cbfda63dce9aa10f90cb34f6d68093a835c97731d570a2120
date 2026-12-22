@@ -1,0 +1,62 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub firawn : Entity
+firawn = record { slug = "firawn" }
+
+abbrev pub Quran-Catalog-ayka : Entity
+Quran-Catalog-ayka = record { slug = "ayka" }
+
+abbrev pub Quran-Catalog-ad : Entity
+Quran-Catalog-ad = record { slug = "ad" }
+
+abbrev pub Quran-Catalog-lut : Entity
+Quran-Catalog-lut = record { slug = "lut" }
+
+abbrev pub dawud : Entity
+dawud = record { slug = "dawud" }
+
+abbrev pub Quran-Catalog-adn : Entity
+Quran-Catalog-adn = record { slug = "adn" }
+
+abbrev pub dhul_kifl : Entity
+dhul_kifl = record { slug = "dhul-kifl" }
+
+abbrev pub allah : Entity
+allah = record { slug = "allah" }
+
+abbrev pub Quran-Catalog-nuh : Entity
+Quran-Catalog-nuh = record { slug = "nuh" }
+
+abbrev pub thamud : Entity
+thamud = record { slug = "thamud" }
+
+abbrev pub alyasa : Entity
+alyasa = record { slug = "alyasa" }
+
+abbrev pub ismail : Entity
+ismail = record { slug = "ismail" }
+
+abbrev pub quran : Entity
+quran = record { slug = "quran" }
+
+abbrev pub ayyub : Entity
+ayyub = record { slug = "ayyub" }
+
+abbrev pub ishaq : Entity
+ishaq = record { slug = "ishaq" }
+
+abbrev pub yaqub : Entity
+yaqub = record { slug = "yaqub" }
+
+abbrev pub sulayman : Entity
+sulayman = record { slug = "sulayman" }
+
+abbrev pub jahannam : Entity
+jahannam =
+  record { slug = "jahannam" }
+
+abbrev pub ibrahim : Entity
+ibrahim = record { slug = "ibrahim" }
+
+abbrev pub iblis : Entity
+iblis = record { slug = "iblis" }

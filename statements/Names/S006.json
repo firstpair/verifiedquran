@@ -138,6 +138,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S006.QM003653",
+  "kind": "mention",
+  "title": "al-Quran is named in 6:19",
+  "source": "Quran 6:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#6:19",
+  "span": {
+   "surah": 6,
+   "ayah": 19,
+   "token_start": 16,
+   "token_count": 1,
+   "scalars": [
+    113,
+    125
+   ]
+  },
+  "mention": "QM003653",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S006.QM001116",
   "kind": "mention",
   "title": "Allah is named in 6:19",

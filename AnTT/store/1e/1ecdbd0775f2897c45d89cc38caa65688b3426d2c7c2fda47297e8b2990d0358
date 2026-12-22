@@ -1,0 +1,38 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-tur, allah, jahannam
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S067 use Quran-S067-a26, Quran-S067-a28, Quran-S067-a3, Quran-S067-a6,
+    Quran-S067-a9
+
+pub qm003540 : Mention allah Quran-S067-a9 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003540 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S067-a9 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003542 : Mention allah Quran-S067-a28 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003542 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S067-a28 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003803 : Mention jahannam Quran-S067-a6 4 [ "\u{62c}\u{64e}\u{647}\u{64e}\u{646}\u{651}\u{64e}\u{645}\u{64e}" ]
+qm003803 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Quran-S067-a6 4 [ "\u{62c}\u{64e}\u{647}\u{64e}\u{646}\u{651}\u{64e}\u{645}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub qm003539 : Mention Quran-Catalog-tur Quran-S067-a3 19 [ "\u{641}\u{64f}\u{637}\u{64f}\u{648}\u{631}\u{64d}" ]
+qm003539 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S067-a3 19 [ "\u{641}\u{64f}\u{637}\u{64f}\u{648}\u{631}\u{64d}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003541 : Mention allah Quran-S067-a26 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003541 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S067-a26 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

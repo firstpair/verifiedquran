@@ -1,9 +1,26 @@
 {
  "policy": "One row per candidate a reviewer decided by hand, keyed surah:ayah:token:count:entity. Reviewed by Claude against the Arabic and both translations on 2026-12-22; no human scholar has reviewed these yet.",
  "decisions": {
-  "1:4:0:1:malik": {"status": "rejected", "reason": "Here the word is a title of God, Master of the Day of Judgment. The angel Malik is named only in 43:77."},
-  "3:26:2:1:malik": {"status": "rejected", "reason": "Owner of sovereignty, said of God."},
-  "2:61:33:1:misr": {"status": "unresolved", "reason": "The word is indefinite here. It is read either as any town or as Egypt. The English witness has a town."}
+  "1:4:0:1:malik": {
+   "status": "rejected",
+   "reason": "Here the word is a title of God, Master of the Day of Judgment. The angel Malik is named only in 43:77."
+  },
+  "3:26:2:1:malik": {
+   "status": "rejected",
+   "reason": "Owner of sovereignty, said of God."
+  },
+  "2:61:33:1:misr": {
+   "status": "unresolved",
+   "reason": "The word is indefinite here. It is read either as any town or as Egypt. The English witness has a town."
+  },
+  "17:78:7:1:quran": {
+   "status": "rejected",
+   "reason": "The word here is the common noun recitation: the recitation of dawn. The English witness reads it so."
+  },
+  "17:78:11:1:quran": {
+   "status": "rejected",
+   "reason": "The word here is the common noun recitation: the recitation of dawn. The English witness reads it so."
+  }
  },
  "notes": {
   "19:28:1:1:harun": "The people address Maryam as sister of Harun. Readers differ on whether this is Harun the brother of Musa, named as her forebear, or a man of her own time with the same name. The mention records the name. It does not settle the referent.",

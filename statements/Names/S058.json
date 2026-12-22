@@ -368,6 +368,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S058.QM003798",
+  "kind": "mention",
+  "title": "Jahannam is named in 58:8",
+  "source": "Quran 58:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#58:8",
+  "span": {
+   "surah": 58,
+   "ayah": 8,
+   "token_start": 35,
+   "token_count": 1,
+   "scalars": [
+    307,
+    316
+   ]
+  },
+  "mention": "QM003798",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S058.QM003344",
   "kind": "mention",
   "title": "Allah is named in 58:9",

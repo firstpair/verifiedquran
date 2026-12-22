@@ -1,0 +1,112 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, muhajirun, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S059 use Quran-S059-a1, Quran-S059-a11, Quran-S059-a13, Quran-S059-a16,
+    Quran-S059-a18, Quran-S059-a19, Quran-S059-a2, Quran-S059-a21, Quran-S059-a22, Quran-S059-a23,
+    Quran-S059-a24, Quran-S059-a3, Quran-S059-a4, Quran-S059-a5, Quran-S059-a6, Quran-S059-a7,
+    Quran-S059-a8
+from ml.VerifiedQuran.Names.S059 use qm003383 as qm003383′, qm003368 as qm003368′, qm003377 as
+    qm003377′, qm003381 as qm003381′, qm003800 as qm003800′, qm003799 as qm003799′, qm003372 as
+    qm003372′, qm003369 as qm003369′, qm003375 as qm003375′, qm003391 as qm003391′, qm003378 as
+    qm003378′, qm003370 as qm003370′, qm003376 as qm003376′, qm003389 as qm003389′, qm003371 as
+    qm003371′, qm003373 as qm003373′, qm003385 as qm003385′, qm003387 as qm003387′, qm003382 as
+    qm003382′, qm003384 as qm003384′, qm003394 as qm003394′, qm003379 as qm003379′, qm003386 as
+    qm003386′, qm003392 as qm003392′, qm003374 as qm003374′, qm003393 as qm003393′, qm003380 as
+    qm003380′, qm003388 as qm003388′, qm003390 as qm003390′, qm003395 as qm003395′, qm003396 as
+    qm003396′
+
+pub qm003383 : Mention allah Quran-S059-a8 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003383 = qm003383′
+
+pub qm003368 : Mention allah Quran-S059-a1 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003368 = qm003368′
+
+pub qm003377 : Mention allah Quran-S059-a6 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003377 = qm003377′
+
+pub qm003381 : Mention allah Quran-S059-a7 34 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003381 = qm003381′
+
+pub qm003800 : Mention quran Quran-S059-a21 3 [ "\u{671}\u{644}\u{652}\u{642}\u{64f}\u{631}\u{652}\u{621}\u{64e}\u{627}\u{646}\u{64e}" ]
+qm003800 = qm003800′
+
+pub qm003799 : Mention muhajirun Quran-S059-a8 1 [ "\u{671}\u{644}\u{652}\u{645}\u{64f}\u{647}\u{64e}\u{640}\u{670}\u{62c}\u{650}\u{631}\u{650}\u{64a}\u{646}\u{64e}" ]
+qm003799 = qm003799′
+
+pub qm003372 : Mention allah Quran-S059-a4 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003372 = qm003372′
+
+pub qm003369 : Mention allah Quran-S059-a2 23 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003369 = qm003369′
+
+pub qm003375 : Mention allah Quran-S059-a5 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003375 = qm003375′
+
+pub qm003391 : Mention allah Quran-S059-a19 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003391 = qm003391′
+
+pub qm003378 : Mention allah Quran-S059-a6 21 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003378 = qm003378′
+
+pub qm003370 : Mention allah Quran-S059-a2 25 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003370 = qm003370′
+
+pub qm003376 : Mention allah Quran-S059-a6 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003376 = qm003376′
+
+pub qm003389 : Mention allah Quran-S059-a18 12 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003389 = qm003389′
+
+pub qm003371 : Mention allah Quran-S059-a3 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003371 = qm003371′
+
+pub qm003373 : Mention allah Quran-S059-a4 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003373 = qm003373′
+
+pub qm003385 : Mention allah Quran-S059-a11 25 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003385 = qm003385′
+
+pub qm003387 : Mention allah Quran-S059-a16 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003387 = qm003387′
+
+pub qm003382 : Mention allah Quran-S059-a7 37 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003382 = qm003382′
+
+pub qm003384 : Mention allah Quran-S059-a8 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003384 = qm003384′
+
+pub qm003394 : Mention allah Quran-S059-a23 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003394 = qm003394′
+
+pub qm003379 : Mention allah Quran-S059-a7 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003379 = qm003379′
+
+pub qm003386 : Mention allah Quran-S059-a13 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003386 = qm003386′
+
+pub qm003392 : Mention allah Quran-S059-a21 11 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003392 = qm003392′
+
+pub qm003374 : Mention allah Quran-S059-a4 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003374 = qm003374′
+
+pub qm003393 : Mention allah Quran-S059-a22 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003393 = qm003393′
+
+pub qm003380 : Mention allah Quran-S059-a7 8 [ "\u{641}\u{64e}\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003380 = qm003380′
+
+pub qm003388 : Mention allah Quran-S059-a18 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003388 = qm003388′
+
+pub qm003390 : Mention allah Quran-S059-a18 15 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003390 = qm003390′
+
+pub qm003395 : Mention allah Quran-S059-a23 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003395 = qm003395′
+
+pub qm003396 : Mention allah Quran-S059-a24 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003396 = qm003396′

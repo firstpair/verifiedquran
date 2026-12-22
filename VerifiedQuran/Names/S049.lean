@@ -24,6 +24,7 @@ theorem QM003235 : Mention Catalog.allah S049.a12 29 ["ٱللَّهَ"] := rfl
 theorem QM003236 : Mention Catalog.allah S049.a12 32 ["ٱللَّهَ"] := rfl
 theorem QM003237 : Mention Catalog.allah S049.a13 15 ["ٱللَّهِ"] := rfl
 theorem QM003238 : Mention Catalog.allah S049.a13 19 ["ٱللَّهَ"] := rfl
+theorem QM003782 : Mention Catalog.arab S049.a14 2 ["ٱلْأَعْرَابُ"] := rfl
 theorem QM003239 : Mention Catalog.allah S049.a14 19 ["ٱللَّهَ"] := rfl
 theorem QM003240 : Mention Catalog.allah S049.a14 28 ["ٱللَّهَ"] := rfl
 theorem QM003241 : Mention Catalog.allah S049.a15 4 ["بِٱللَّهِ"] := rfl

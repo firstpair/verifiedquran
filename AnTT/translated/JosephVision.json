@@ -12,7 +12,7 @@
   "Quran.JosephVision.father_unnamed_in_this_verse"
  ],
  "sources": {
-  "VerifiedQuran/Catalog.lean": "0f4fe7fb23ac9a185f56e42d1624bbdc9bf503791bb33f6eca2e87164f2ae502",
+  "VerifiedQuran/Catalog.lean": "f2a4a8bf20c24d2d9dd12d3b806d8127081358ad2d5de6e3cfc3f0ff89413100",
   "VerifiedQuran/Entity.lean": "c189ec0ccb16a7a73d063ec83e953b1b0ef235f05ee94d69a809961af4b29400",
   "VerifiedQuran/JosephVision.lean": "a9656c7a1f4aa977f07c03894408c14673aa0164f2a19f7c300bd84d2fb45f00",
   "VerifiedQuran/Text/S012.lean": "39a119f82c37fb439c010901f503dd5692b39bad0b61a08693af399cb590c52c"
@@ -58,7 +58,7 @@
  },
  "cache_sha256": "c6e2024033d9a1dbd122c3c2c2de271ec318a7ab29965f8b8bc59b90f6f01508",
  "verdict": "PASSED: 286 of 286 declarations; each kernel checked 4724 items.",
- "archive_sha256": "93fd510cb4b813efdba9cb957821b40076bd8348c57fda5edce351347594683f",
+ "archive_sha256": "f39a544c718f787ecc6f06ff0bf247995c6608471f4a33c4e89aec6233a72b4c",
  "files": {
   "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
   "reading/src/VerifiedQuran/Catalog.antt.in": "5ba7431c144aee59f743fcdcdd3f4c08b407e633e2872dae3a5da4ba787d1646",

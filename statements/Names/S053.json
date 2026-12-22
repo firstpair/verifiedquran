@@ -207,6 +207,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S053.QM003788",
+  "kind": "mention",
+  "title": "ash-Shi'ra is named in 53:49",
+  "source": "Quran 53:49",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#53:49",
+  "span": {
+   "surah": 53,
+   "ayah": 49,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    22,
+    33
+   ]
+  },
+  "mention": "QM003788",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "shira"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S053.QM003280",
   "kind": "mention",
   "title": "Ad is named in 53:50",
@@ -273,6 +296,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "nuh"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S053.QM003789",
+  "kind": "mention",
+  "title": "al-Mu'tafikat is named in 53:53",
+  "source": "Quran 53:53",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#53:53",
+  "span": {
+   "surah": 53,
+   "ayah": 53,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    17
+   ]
+  },
+  "mention": "QM003789",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "mutafikat"
   ]
  },
  {

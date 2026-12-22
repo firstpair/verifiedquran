@@ -3266,6 +3266,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S002.QM003632",
+  "kind": "mention",
+  "title": "al-Asbat is named in 2:136",
+  "source": "Quran 2:136",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#2:136",
+  "span": {
+   "surah": 2,
+   "ayah": 136,
+   "token_start": 13,
+   "token_count": 1,
+   "scalars": [
+    133,
+    147
+   ]
+  },
+  "mention": "QM003632",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "asbat"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S002.QM000149",
   "kind": "mention",
   "title": "Musa is named in 2:136",
@@ -3493,6 +3516,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "yaqub"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S002.QM003633",
+  "kind": "mention",
+  "title": "al-Asbat is named in 2:140",
+  "source": "Quran 2:140",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#2:140",
+  "span": {
+   "surah": 2,
+   "ayah": 140,
+   "token_start": 7,
+   "token_count": 1,
+   "scalars": [
+    77,
+    91
+   ]
+  },
+  "mention": "QM003633",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "asbat"
   ]
  },
  {
@@ -4485,6 +4531,52 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S002.QM003634",
+  "kind": "mention",
+  "title": "Ramadan is named in 2:185",
+  "source": "Quran 2:185",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#2:185",
+  "span": {
+   "surah": 2,
+   "ayah": 185,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    7,
+    16
+   ]
+  },
+  "mention": "QM003634",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "ramadan"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S002.QM003635",
+  "kind": "mention",
+  "title": "al-Quran is named in 2:185",
+  "source": "Quran 2:185",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#2:185",
+  "span": {
+   "surah": 2,
+   "ayah": 185,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    40,
+    52
+   ]
+  },
+  "mention": "QM003635",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S002.QM000202",
   "kind": "mention",
   "title": "Allah is named in 2:185",
@@ -5218,6 +5310,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S002.QM003636",
+  "kind": "mention",
+  "title": "Jahannam is named in 2:206",
+  "source": "Quran 2:206",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#2:206",
+  "span": {
+   "surah": 2,
+   "ayah": 206,
+   "token_start": 10,
+   "token_count": 1,
+   "scalars": [
+    82,
+    91
+   ]
+  },
+  "mention": "QM003636",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {

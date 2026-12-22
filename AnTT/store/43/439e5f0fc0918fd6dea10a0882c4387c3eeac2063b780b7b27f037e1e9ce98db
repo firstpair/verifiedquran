@@ -1,0 +1,5 @@
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+
+abbrev pub Quran-S105-a1 : List String
+Quran-S105-a1 = [ "\u{623}\u{64e}\u{644}\u{64e}\u{645}\u{652}", "\u{62a}\u{64e}\u{631}\u{64e}", "\u{643}\u{64e}\u{64a}\u{652}\u{641}\u{64e}", "\u{641}\u{64e}\u{639}\u{64e}\u{644}\u{64e}", "\u{631}\u{64e}\u{628}\u{651}\u{64f}\u{643}\u{64e}", "\u{628}\u{650}\u{623}\u{64e}\u{635}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{628}\u{650}", "\u{671}\u{644}\u{652}\u{641}\u{650}\u{64a}\u{644}\u{650}" ]

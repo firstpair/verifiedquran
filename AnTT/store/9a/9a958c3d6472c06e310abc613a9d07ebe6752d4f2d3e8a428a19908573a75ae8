@@ -1,0 +1,47 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-ad, Quran-Catalog-lut, Quran-Catalog-nuh, firawn,
+    quran, saqar, thamud
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S054 use Quran-S054-a17, Quran-S054-a18, Quran-S054-a22, Quran-S054-a23,
+    Quran-S054-a32, Quran-S054-a33, Quran-S054-a34, Quran-S054-a40, Quran-S054-a41, Quran-S054-a48,
+    Quran-S054-a9
+from ml.VerifiedQuran.Names.S054 use qm003285 as qm003285′, qm003287 as qm003287′, qm003791 as
+    qm003791′, qm003288 as qm003288′, qm003289 as qm003289′, qm003792 as qm003792′, qm003286 as
+    qm003286′, qm003794 as qm003794′, qm003790 as qm003790′, qm003290 as qm003290′, qm003793 as
+    qm003793′
+
+pub qm003285 : Mention Quran-Catalog-nuh Quran-S054-a9 4 [ "نُوحٍ" ]
+qm003285 = qm003285′
+
+pub qm003287 : Mention thamud Quran-S054-a23 1 [ "ثَمُودُ" ]
+qm003287 = qm003287′
+
+pub qm003791 : Mention quran Quran-S054-a22 2 [ "ٱلْقُرْءَانَ" ]
+qm003791 = qm003791′
+
+pub qm003288 : Mention Quran-Catalog-lut Quran-S054-a33 2 [ "لُوطٍۭ" ]
+qm003288 = qm003288′
+
+pub qm003289 : Mention Quran-Catalog-lut Quran-S054-a34 6 [ "لُوطٍ" ]
+qm003289 = qm003289′
+
+pub qm003792 : Mention quran Quran-S054-a32 2 [ "ٱلْقُرْءَانَ" ]
+qm003792 = qm003792′
+
+pub qm003286 : Mention Quran-Catalog-ad Quran-S054-a18 1 [ "عَادٌ" ]
+qm003286 = qm003286′
+
+pub qm003794 : Mention saqar Quran-S054-a48 8 [ "سَقَرَ" ]
+qm003794 = qm003794′
+
+pub qm003790 : Mention quran Quran-S054-a17 2 [ "ٱلْقُرْءَانَ" ]
+qm003790 = qm003790′
+
+pub qm003290 : Mention firawn Quran-S054-a41 3 [ "فِرْعَوْنَ" ]
+qm003290 = qm003290′
+
+pub qm003793 : Mention quran Quran-S054-a40 2 [ "ٱلْقُرْءَانَ" ]
+qm003793 = qm003793′

@@ -3979,6 +3979,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S005.QM003652",
+  "kind": "mention",
+  "title": "al-Quran is named in 5:101",
+  "source": "Quran 5:101",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#5:101",
+  "span": {
+   "surah": 5,
+   "ayah": 101,
+   "token_start": 16,
+   "token_count": 1,
+   "scalars": [
+    140,
+    152
+   ]
+  },
+  "mention": "QM003652",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S005.QM001077",
   "kind": "mention",
   "title": "Allah is named in 5:101",

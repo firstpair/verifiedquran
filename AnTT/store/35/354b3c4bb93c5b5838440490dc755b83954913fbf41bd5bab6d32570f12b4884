@@ -1,0 +1,12 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use ashab_al_fil
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S105 use Quran-S105-a1
+
+pub qm003824 : Mention ashab_al_fil Quran-S105-a1 5 [ "بِأَصْحَـٰبِ", "ٱلْفِيلِ" ]
+qm003824 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Quran-S105-a1 5 [ "بِأَصْحَـٰبِ", "ٱلْفِيلِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }

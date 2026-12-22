@@ -115,6 +115,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S069.QM003804",
+  "kind": "mention",
+  "title": "al-Mu'tafikat is named in 69:9",
+  "source": "Quran 69:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#69:9",
+  "span": {
+   "surah": 69,
+   "ayah": 9,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    36,
+    55
+   ]
+  },
+  "mention": "QM003804",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "mutafikat"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S069.QM003549",
   "kind": "mention",
   "title": "Allah is named in 69:33",

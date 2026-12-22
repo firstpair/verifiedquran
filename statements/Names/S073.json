@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S073.QM003809",
+  "kind": "mention",
+  "title": "al-Quran is named in 73:4",
+  "source": "Quran 73:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#73:4",
+  "span": {
+   "surah": 73,
+   "ayah": 4,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    29,
+    41
+   ]
+  },
+  "mention": "QM003809",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S073.QM003576",
   "kind": "mention",
   "title": "Firawn is meant by a title in 73:15",
@@ -66,6 +89,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S073.QM003810",
+  "kind": "mention",
+  "title": "al-Quran is named in 73:20",
+  "source": "Quran 73:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#73:20",
+  "span": {
+   "surah": 73,
+   "ayah": 20,
+   "token_start": 33,
+   "token_count": 1,
+   "scalars": [
+    257,
+    269
+   ]
+  },
+  "mention": "QM003810",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {

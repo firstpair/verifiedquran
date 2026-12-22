@@ -56,6 +56,7 @@ theorem QM002617 : Mention Catalog.allah S029.a45 20 ["وَٱللَّهُ"] := r
 theorem QM002618 : Mention Catalog.allah S029.a50 12 ["ٱللَّهِ"] := rfl
 theorem QM002619 : Mention Catalog.allah S029.a52 2 ["بِٱللَّهِ"] := rfl
 theorem QM002620 : Mention Catalog.allah S029.a52 17 ["بِٱللَّهِ"] := rfl
+theorem QM003743 : Mention Catalog.jahannam S029.a54 3 ["جَهَنَّمَ"] := rfl
 theorem QM002621 : Mention Catalog.allah S029.a60 6 ["ٱللَّهُ"] := rfl
 theorem QM002622 : Mention Catalog.allah S029.a61 10 ["ٱللَّهُ"] := rfl
 theorem QM002623 : Mention Catalog.allah S029.a62 0 ["ٱللَّهُ"] := rfl
@@ -65,6 +66,7 @@ theorem QM002626 : Mention Catalog.allah S029.a63 18 ["لِلَّهِ"] := rfl
 theorem QM002627 : Mention Catalog.allah S029.a65 5 ["ٱللَّهَ"] := rfl
 theorem QM002628 : Mention Catalog.allah S029.a67 14 ["ٱللَّهِ"] := rfl
 theorem QM002629 : Mention Catalog.allah S029.a68 5 ["ٱللَّهِ"] := rfl
+theorem QM003744 : Mention Catalog.jahannam S029.a68 15 ["جَهَنَّمَ"] := rfl
 theorem QM002630 : Mention Catalog.allah S029.a69 7 ["ٱللَّهَ"] := rfl
 
 end Quran.Names.S029

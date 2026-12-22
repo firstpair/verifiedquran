@@ -7,15 +7,17 @@
   "Quran.Names.S085.QM003600",
   "Quran.Names.S085.QM003601",
   "Quran.Names.S085.QM003602",
+  "Quran.Names.S085.QM003817",
   "Quran.Names.S085.QM003603",
   "Quran.Names.S085.QM003604",
-  "Quran.Names.S085.QM003605"
+  "Quran.Names.S085.QM003605",
+  "Quran.Names.S085.QM003818"
  ],
  "sources": {
-  "VerifiedQuran/Catalog.lean": "0f4fe7fb23ac9a185f56e42d1624bbdc9bf503791bb33f6eca2e87164f2ae502",
+  "VerifiedQuran/Catalog.lean": "f2a4a8bf20c24d2d9dd12d3b806d8127081358ad2d5de6e3cfc3f0ff89413100",
   "VerifiedQuran/Entity.lean": "c189ec0ccb16a7a73d063ec83e953b1b0ef235f05ee94d69a809961af4b29400",
   "VerifiedQuran/Mention.lean": "8891f5a93076565ac7537627d6d85ce2cce0e8720150b9eb8f4518052a8c9be5",
-  "VerifiedQuran/Names/S085.lean": "ba240dbff0c6a61449a348cd547c3fb6e853e583bfbfc35d45bbbd04d9c412a3",
+  "VerifiedQuran/Names/S085.lean": "2e30fc8941c0509a1824a22af3d5270e9fb3098ceb113a81e9d94485a6f14870",
   "VerifiedQuran/Text/S085.lean": "9c49ea739aefb33a9d3d63805c78528e1fa3ed9b445b87424cc830e0d2b5279a"
  },
  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
@@ -41,30 +43,30 @@
   "Prim.Axiom.lem",
   "ml.Base.Choice.eps"
  ],
- "items": 4601,
+ "items": 4611,
  "parallel": true,
  "kernels": {
   "new": {
-   "items": 4601,
+   "items": 4611,
    "modules": 64,
    "exit": 0,
    "threads": 1
   },
   "proved": {
-   "items": 4601,
+   "items": 4611,
    "modules": 64,
    "exit": 0,
    "threads": 1
   }
  },
- "cache_sha256": "78d4459b84d6ff7a7010ece52273cf0be1ff5528f4878ad6f945280532c47386",
- "verdict": "PASSED: 184 of 184 declarations; each kernel checked 4601 items.",
- "archive_sha256": "44fd4f2d6a985f515d4cd806954d9818739d768cf3bcbc7de08524266dc330d8",
+ "cache_sha256": "b855dedee708fa8bebd8a3fca351feb5892453bfe0425e9a031f86be55ed44d1",
+ "verdict": "PASSED: 190 of 190 declarations; each kernel checked 4611 items.",
+ "archive_sha256": "c854c0ff2cbbb7cff9612e54fa74c56aeed7a7d8362ac00c0d4be9241a42ef98",
  "files": {
   "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
-  "reading/src/VerifiedQuran/Catalog.antt.in": "28ebb036a99e9e09e950997118a5b699c6a4af903fedfb4d22df9e3834a21166",
-  "reading/src/VerifiedQuran/Names/S085.antt.in": "b1a63baacedbeeb82de9115cf2cdc08f1ce03f5c363b7da6dff6acd62163ed77",
-  "reading/src/VerifiedQuran/Text/S085.antt.in": "49c6f0484cc7616786f30713b998c58533465bae6f56c9adb10c8bcabc200c93",
+  "reading/src/VerifiedQuran/Catalog.antt.in": "727af2da6d86273eec9f4719a9fb459cf29dd42ddcbcc4183b298b6e4c6697f6",
+  "reading/src/VerifiedQuran/Names/S085.antt.in": "944f0127438b907b3d3388ba60eb9112bc4a7b5f91c18550a33d0ae2b65cf54c",
+  "reading/src/VerifiedQuran/Text/S085.antt.in": "31c4987383409a810b2a978daa05b1b38875ea556069840d9e809f2a23f48891",
   "src/Base.antt": "f7da1911e6076fd9dde31176e915eda9ccd31f634ac12325c2c650f085852c42",
   "src/Base/Cases.antt": "7a669432e8e430db17617bed12417590e2e99f5e0c7d55bcebc36e8a0e4c31ed",
   "src/Base/Choice.antt": "d1d18435a7db7dd2095db71e1bd8788d763a52e225454085b86bf359cff4beed",
@@ -92,16 +94,16 @@
   "src/Init/Data.antt": "a9d2e481778a0722dcbe3a8d3e1db121ac4d27527aea9308c2bf753a62941fcd",
   "src/Init/Data/List.antt": "80124e396e677dcfeca8abd3e42df93adb48e1c7fe87af42066075f2e88420d2",
   "src/Init/Data/List/Basic.antt": "1bd223ea269fa58fdaace24838c0508e12c52f16738cb5ec89e4e181b93ad0be",
-  "src/Init/Prelude.antt": "037a3737e2f3091ce49b56615aaa58114fcf55256c4c30c88eae7b9d0d4c5e5e",
+  "src/Init/Prelude.antt": "795042de9904da3e5147d29ff498967d6f9a7e073818fad98c660cf48b3e6580",
   "src/LeanText.antt": "21f8654f3a38b49174d1ee2b2a72109493b4458ed6efce8a77431aff05647645",
   "src/Lib.antt": "ee38582e99cc2082a778a293aaf5a684df1980a57aa8913c4f47955a812b2d11",
   "src/VerifiedQuran.antt": "a3026ff13f1d7fe56e481ceb4e71d71d10da6850452838d889c2a1528ee496f5",
-  "src/VerifiedQuran/Catalog.antt": "8f5d7c5c4bb224501ac90dd469efc2073c2f39457e914ae8d42d1997822e999b",
+  "src/VerifiedQuran/Catalog.antt": "d7f2c41829a1ac9252c4b98e642dfea5ab8c2bd3178b97f768ecfeac1803f3c2",
   "src/VerifiedQuran/Entity.antt": "3125b7d5d55b9515287385dac954732f21c6ef9b64fe87702919773017f50b79",
   "src/VerifiedQuran/Mention.antt": "f95a78f8a73f7ee6bb1b21f4c4d608835a716d7ab9ebba5551108d4f67579412",
   "src/VerifiedQuran/Names.antt": "fd35ccbb608ddd03249ea12604dbf7e65271748f96389b9df8081ddb22b58cef",
-  "src/VerifiedQuran/Names/S085.antt": "efdd5650d7d7153aa70b77ef05ad3af496d7a51dd4418b4fc9332ff06e407147",
+  "src/VerifiedQuran/Names/S085.antt": "50c3e78bd59fd4306a507a429d61cad2f0f428f9ddfb31729999d47211d2188b",
   "src/VerifiedQuran/Text.antt": "fd35ccbb608ddd03249ea12604dbf7e65271748f96389b9df8081ddb22b58cef",
-  "src/VerifiedQuran/Text/S085.antt": "1d3e64de3f5b051c95308e91f3a498ec52f1ac850a0036d205eded9f89c90a9b"
+  "src/VerifiedQuran/Text/S085.antt": "7aa131c311c752dd7903026fd4e743248e7fc02e57c2ad82a101fb81ecd4c16e"
  }
 }

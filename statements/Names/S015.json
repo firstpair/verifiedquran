@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S015.QM003693",
+  "kind": "mention",
+  "title": "al-Quran is named in 15:1",
+  "source": "Quran 15:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#15:1",
+  "span": {
+   "surah": 15,
+   "ayah": 1,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    36,
+    47
+   ]
+  },
+  "mention": "QM003693",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S015.QM001955",
   "kind": "mention",
   "title": "Iblis is named in 15:31",
@@ -43,6 +66,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "iblis"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S015.QM003694",
+  "kind": "mention",
+  "title": "Jahannam is named in 15:43",
+  "source": "Quran 15:43",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#15:43",
+  "span": {
+   "surah": 15,
+   "ayah": 43,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    8,
+    17
+   ]
+  },
+  "mention": "QM003694",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {
@@ -181,6 +227,52 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
   "entities": [
    "hijr"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S015.QM003695",
+  "kind": "mention",
+  "title": "al-Quran is named in 15:87",
+  "source": "Quran 15:87",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#15:87",
+  "span": {
+   "surah": 15,
+   "ayah": 87,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    49,
+    63
+   ]
+  },
+  "mention": "QM003695",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S015.QM003696",
+  "kind": "mention",
+  "title": "al-Quran is named in 15:91",
+  "source": "Quran 15:91",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#15:91",
+  "span": {
+   "surah": 15,
+   "ayah": 91,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    32
+   ]
+  },
+  "mention": "QM003696",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {

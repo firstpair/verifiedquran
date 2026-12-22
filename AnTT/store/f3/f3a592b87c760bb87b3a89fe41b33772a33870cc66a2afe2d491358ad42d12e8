@@ -1,5 +1,0 @@
-from ml.Init.Prelude use List, String
-from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
-
-abbrev pub Quran-S084-a23 : List String
-Quran-S084-a23 = [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}", "\u{623}\u{64e}\u{639}\u{652}\u{644}\u{64e}\u{645}\u{64f}", "\u{628}\u{650}\u{645}\u{64e}\u{627}", "\u{64a}\u{64f}\u{648}\u{639}\u{64f}\u{648}\u{646}\u{64e}" ]

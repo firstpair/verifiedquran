@@ -23,6 +23,75 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S025.QM003734",
+  "kind": "mention",
+  "title": "al-Quran is named in 25:30",
+  "source": "Quran 25:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#25:30",
+  "span": {
+   "surah": 25,
+   "ayah": 30,
+   "token_start": 7,
+   "token_count": 1,
+   "scalars": [
+    63,
+    75
+   ]
+  },
+  "mention": "QM003734",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S025.QM003735",
+  "kind": "mention",
+  "title": "al-Quran is named in 25:32",
+  "source": "Quran 25:32",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#25:32",
+  "span": {
+   "surah": 25,
+   "ayah": 32,
+   "token_start": 6,
+   "token_count": 1,
+   "scalars": [
+    53,
+    65
+   ]
+  },
+  "mention": "QM003735",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S025.QM003736",
+  "kind": "mention",
+  "title": "Jahannam is named in 25:34",
+  "source": "Quran 25:34",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#25:34",
+  "span": {
+   "surah": 25,
+   "ayah": 34,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    48,
+    57
+   ]
+  },
+  "mention": "QM003736",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S025.QM002403",
   "kind": "mention",
   "title": "Musa is named in 25:35",
@@ -204,6 +273,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S025.QM003737",
+  "kind": "mention",
+  "title": "Jahannam is named in 25:65",
+  "source": "Quran 25:65",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#25:65",
+  "span": {
+   "surah": 25,
+   "ayah": 65,
+   "token_start": 6,
+   "token_count": 1,
+   "scalars": [
+    55,
+    64
+   ]
+  },
+  "mention": "QM003737",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {

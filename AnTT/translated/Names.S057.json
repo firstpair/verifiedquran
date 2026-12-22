@@ -43,7 +43,7 @@
   "Quran.Names.S057.QM003327"
  ],
  "sources": {
-  "VerifiedQuran/Catalog.lean": "0f4fe7fb23ac9a185f56e42d1624bbdc9bf503791bb33f6eca2e87164f2ae502",
+  "VerifiedQuran/Catalog.lean": "f2a4a8bf20c24d2d9dd12d3b806d8127081358ad2d5de6e3cfc3f0ff89413100",
   "VerifiedQuran/Entity.lean": "c189ec0ccb16a7a73d063ec83e953b1b0ef235f05ee94d69a809961af4b29400",
   "VerifiedQuran/Mention.lean": "8891f5a93076565ac7537627d6d85ce2cce0e8720150b9eb8f4518052a8c9be5",
   "VerifiedQuran/Names/S057.lean": "a5753007d85e34658995fedc83d5f5c88bfa23a68f69f28d52a2c68c1933f2b3",
@@ -90,7 +90,7 @@
  },
  "cache_sha256": "ca89c71a79789759e50af4f7344d091a3f71a92e5253b3e9515cb429c95bda29",
  "verdict": "PASSED: 236 of 236 declarations; each kernel checked 4715 items.",
- "archive_sha256": "14430ee982b508efb3e722f16935ed581c208571ceaeebdb63e6d19b14d18684",
+ "archive_sha256": "b34876546c7adb48b03ec6874767c8ae8ffc17eed84def91effe43f6ec7d2902",
  "files": {
   "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
   "reading/src/VerifiedQuran/Catalog.antt.in": "47e955a2b21b3e0fa61b38ca9061d37464f3056c5f098d9fc3876b1d360935e4",

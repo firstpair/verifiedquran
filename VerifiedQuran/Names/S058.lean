@@ -23,6 +23,7 @@ theorem QM003340 : Mention Catalog.allah S058.a7 3 ["ٱللَّهَ"] := rfl
 theorem QM003341 : Mention Catalog.allah S058.a7 46 ["ٱللَّهَ"] := rfl
 theorem QM003342 : Mention Catalog.allah S058.a8 24 ["ٱللَّهُ"] := rfl
 theorem QM003343 : Mention Catalog.allah S058.a8 30 ["ٱللَّهُ"] := rfl
+theorem QM003798 : Mention Catalog.jahannam S058.a8 35 ["جَهَنَّمُ"] := rfl
 theorem QM003344 : Mention Catalog.allah S058.a9 16 ["ٱللَّهَ"] := rfl
 theorem QM003345 : Mention Catalog.allah S058.a10 12 ["ٱللَّهِ"] := rfl
 theorem QM003346 : Mention Catalog.allah S058.a10 15 ["ٱللَّهِ"] := rfl

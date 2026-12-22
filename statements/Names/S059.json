@@ -345,6 +345,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S059.QM003799",
+  "kind": "mention",
+  "title": "al-Muhajirun is named in 59:8",
+  "source": "Quran 59:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#59:8",
+  "span": {
+   "surah": 59,
+   "ayah": 8,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    15,
+    31
+   ]
+  },
+  "mention": "QM003799",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "muhajirun"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S059.QM003383",
   "kind": "mention",
   "title": "Allah is named in 59:8",
@@ -549,6 +572,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S059.QM003800",
+  "kind": "mention",
+  "title": "al-Quran is named in 59:21",
+  "source": "Quran 59:21",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#59:21",
+  "span": {
+   "surah": 59,
+   "ayah": 21,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    24,
+    36
+   ]
+  },
+  "mention": "QM003800",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {

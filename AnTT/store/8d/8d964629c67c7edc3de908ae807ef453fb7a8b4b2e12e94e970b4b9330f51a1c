@@ -1,0 +1,141 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-rum, allah, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S030 use Quran-S030-a10, Quran-S030-a11, Quran-S030-a17, Quran-S030-a2,
+    Quran-S030-a29, Quran-S030-a30, Quran-S030-a37, Quran-S030-a38, Quran-S030-a39, Quran-S030-a4,
+    Quran-S030-a40, Quran-S030-a43, Quran-S030-a48, Quran-S030-a5, Quran-S030-a50, Quran-S030-a54,
+    Quran-S030-a56, Quran-S030-a58, Quran-S030-a59, Quran-S030-a6, Quran-S030-a60, Quran-S030-a8,
+    Quran-S030-a9
+
+pub qm002648 : Mention allah Quran-S030-a40 0 [ "ٱللَّهُ" ]
+qm002648 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a40 0 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a40 0 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002632 : Mention allah Quran-S030-a4 4 [ "لِلَّهِ" ]
+qm002632 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a4 4 [ "لِلَّهِ" ]) (words_at
+  Quran-S030-a4 4 [ "لِلَّهِ" ]) (rfl) }
+
+pub qm002641 : Mention allah Quran-S030-a29 12 [ "ٱللَّهُ" ]
+qm002641 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a29 12 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a29 12 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002644 : Mention allah Quran-S030-a37 3 [ "ٱللَّهَ" ]
+qm002644 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a37 3 [ "ٱللَّهَ" ]) (words_at
+  Quran-S030-a37 3 [ "ٱللَّهَ" ]) (rfl) }
+
+pub qm002647 : Mention allah Quran-S030-a39 19 [ "ٱللَّهِ" ]
+qm002647 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a39 19 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a39 19 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002636 : Mention allah Quran-S030-a8 7 [ "ٱللَّهُ" ]
+qm002636 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a8 7 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a8 7 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002655 : Mention allah Quran-S030-a60 3 [ "ٱللَّهِ" ]
+qm002655 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a60 3 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a60 3 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002650 : Mention allah Quran-S030-a48 0 [ "ٱللَّهُ" ]
+qm002650 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a48 0 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a48 0 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002651 : Mention allah Quran-S030-a50 4 [ "ٱللَّهِ" ]
+qm002651 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a50 4 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a50 4 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002635 : Mention allah Quran-S030-a6 5 [ "ٱللَّهُ" ]
+qm002635 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a6 5 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a6 5 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002638 : Mention allah Quran-S030-a10 9 [ "ٱللَّهِ" ]
+qm002638 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a10 9 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a10 9 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002634 : Mention allah Quran-S030-a6 1 [ "ٱللَّهِ" ]
+qm002634 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a6 1 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a6 1 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002637 : Mention allah Quran-S030-a9 28 [ "ٱللَّهُ" ]
+qm002637 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a9 28 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a9 28 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002649 : Mention allah Quran-S030-a43 13 [ "ٱللَّهِ" ]
+qm002649 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a43 13 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a43 13 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002654 : Mention allah Quran-S030-a59 2 [ "ٱللَّهُ" ]
+qm002654 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a59 2 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a59 2 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002640 : Mention allah Quran-S030-a17 1 [ "ٱللَّهِ" ]
+qm002640 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a17 1 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a17 1 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002642 : Mention allah Quran-S030-a30 6 [ "ٱللَّهِ" ]
+qm002642 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a30 6 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a30 6 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002646 : Mention allah Quran-S030-a39 11 [ "ٱللَّهِ" ]
+qm002646 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a39 11 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a39 11 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003745 : Mention quran Quran-S030-a58 5 [ "ٱلْقُرْءَانِ" ]
+qm003745 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a58 5 [ "ٱلْقُرْءَانِ" ]) (words_at
+  Quran-S030-a58 5 [ "ٱلْقُرْءَانِ" ]) (rfl) }
+
+pub qm002631 : Mention Quran-Catalog-rum Quran-S030-a2 1 [ "ٱلرُّومُ" ]
+qm002631 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a2 1 [ "ٱلرُّومُ" ]) (words_at
+  Quran-S030-a2 1 [ "ٱلرُّومُ" ]) (rfl) }
+
+pub qm002645 : Mention allah Quran-S030-a38 13 [ "ٱللَّهِ" ]
+qm002645 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a38 13 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a38 13 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002633 : Mention allah Quran-S030-a5 1 [ "ٱللَّهِ" ]
+qm002633 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a5 1 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a5 1 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002639 : Mention allah Quran-S030-a11 0 [ "ٱللَّهُ" ]
+qm002639 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a11 0 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a11 0 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002643 : Mention allah Quran-S030-a30 15 [ "ٱللَّهِ" ]
+qm002643 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a30 15 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a30 15 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002653 : Mention allah Quran-S030-a56 9 [ "ٱللَّهِ" ]
+qm002653 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a56 9 [ "ٱللَّهِ" ]) (words_at
+  Quran-S030-a56 9 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002652 : Mention allah Quran-S030-a54 1 [ "ٱللَّهُ" ]
+qm002652 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S030-a54 1 [ "ٱللَّهُ" ]) (words_at
+  Quran-S030-a54 1 [ "ٱللَّهُ" ]) (rfl) }

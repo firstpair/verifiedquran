@@ -1,0 +1,38 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S076 use Quran-S076-a11, Quran-S076-a23, Quran-S076-a30, Quran-S076-a6,
+    Quran-S076-a9
+
+pub qm003590 : Mention allah Quran-S076-a11 1 [ "ٱللَّهُ" ]
+qm003590 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S076-a11 1 [ "ٱللَّهُ" ]) (words_at
+  Quran-S076-a11 1 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm003588 : Mention allah Quran-S076-a6 4 [ "ٱللَّهِ" ]
+qm003588 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S076-a6 4 [ "ٱللَّهِ" ]) (words_at
+  Quran-S076-a6 4 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003589 : Mention allah Quran-S076-a9 3 [ "ٱللَّهِ" ]
+qm003589 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S076-a9 3 [ "ٱللَّهِ" ]) (words_at
+  Quran-S076-a9 3 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003591 : Mention allah Quran-S076-a30 5 [ "ٱللَّهُ" ]
+qm003591 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S076-a30 5 [ "ٱللَّهُ" ]) (words_at
+  Quran-S076-a30 5 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm003814 : Mention quran Quran-S076-a23 4 [ "ٱلْقُرْءَانَ" ]
+qm003814 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S076-a23 4 [ "ٱلْقُرْءَانَ" ]) (words_at
+  Quran-S076-a23 4 [ "ٱلْقُرْءَانَ" ]) (rfl) }
+
+pub qm003592 : Mention allah Quran-S076-a30 8 [ "ٱللَّهَ" ]
+qm003592 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S076-a30 8 [ "ٱللَّهَ" ]) (words_at
+  Quran-S076-a30 8 [ "ٱللَّهَ" ]) (rfl) }

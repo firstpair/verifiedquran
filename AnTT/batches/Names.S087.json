@@ -9,7 +9,7 @@
   "Quran.Names.S087.QM003608"
  ],
  "sources": {
-  "VerifiedQuran/Catalog.lean": "0f4fe7fb23ac9a185f56e42d1624bbdc9bf503791bb33f6eca2e87164f2ae502",
+  "VerifiedQuran/Catalog.lean": "f2a4a8bf20c24d2d9dd12d3b806d8127081358ad2d5de6e3cfc3f0ff89413100",
   "VerifiedQuran/Entity.lean": "c189ec0ccb16a7a73d063ec83e953b1b0ef235f05ee94d69a809961af4b29400",
   "VerifiedQuran/Mention.lean": "8891f5a93076565ac7537627d6d85ce2cce0e8720150b9eb8f4518052a8c9be5",
   "VerifiedQuran/Names/S087.lean": "6a9ad3766f65a6a8ade86b5cb040a0332f44016968adab6ee140f6be323da928",
@@ -53,7 +53,7 @@
  "translated": {
   "manifest": "translated/Names.S087.json",
   "items": 4588,
-  "archive_sha256": "70dd1d2676c627d958520c51eed98f72bb0443b2626077821a57fa2dadd15aab"
+  "archive_sha256": "6960cfcde4fa847e5c0e959b7edeef7d4404acd1ca18ef2086f1ec81482485bf"
  },
  "elaborations_tried": 1,
  "files": {

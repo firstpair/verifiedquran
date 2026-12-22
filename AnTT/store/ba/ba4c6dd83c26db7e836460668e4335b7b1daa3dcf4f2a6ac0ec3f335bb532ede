@@ -1,0 +1,24 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-adn, allah, jahannam
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S098 use Quran-S098-a2, Quran-S098-a5, Quran-S098-a6, Quran-S098-a8
+from ml.VerifiedQuran.Names.S098 use qm003623 as qm003623′, qm003621 as qm003621′, qm003622 as
+    qm003622′, qm003821 as qm003821′, qm003820 as qm003820′
+
+pub qm003623 : Mention allah Quran-S098-a8 14 [ "ٱللَّهُ" ]
+qm003623 = qm003623′
+
+pub qm003621 : Mention allah Quran-S098-a2 2 [ "ٱللَّهِ" ]
+qm003621 = qm003621′
+
+pub qm003622 : Mention allah Quran-S098-a5 4 [ "ٱللَّهَ" ]
+qm003622 = qm003622′
+
+pub qm003821 : Mention Quran-Catalog-adn Quran-S098-a8 4 [ "عَدْنٍ" ]
+qm003821 = qm003821′
+
+pub qm003820 : Mention jahannam Quran-S098-a6 9 [ "جَهَنَّمَ" ]
+qm003820 = qm003820′

@@ -10,6 +10,7 @@
   "Quran.Names.S006.QM001113",
   "Quran.Names.S006.QM001114",
   "Quran.Names.S006.QM001115",
+  "Quran.Names.S006.QM003653",
   "Quran.Names.S006.QM001116",
   "Quran.Names.S006.QM001117",
   "Quran.Names.S006.QM001118",
@@ -117,10 +118,10 @@
   "Quran.Names.S006.QM001220"
  ],
  "sources": {
-  "VerifiedQuran/Catalog.lean": "0f4fe7fb23ac9a185f56e42d1624bbdc9bf503791bb33f6eca2e87164f2ae502",
+  "VerifiedQuran/Catalog.lean": "f2a4a8bf20c24d2d9dd12d3b806d8127081358ad2d5de6e3cfc3f0ff89413100",
   "VerifiedQuran/Entity.lean": "c189ec0ccb16a7a73d063ec83e953b1b0ef235f05ee94d69a809961af4b29400",
   "VerifiedQuran/Mention.lean": "8891f5a93076565ac7537627d6d85ce2cce0e8720150b9eb8f4518052a8c9be5",
-  "VerifiedQuran/Names/S006.lean": "af1d8e8810bcb0e2ed79357ed34056e890f68795a585623d9aab69ba67f5f745",
+  "VerifiedQuran/Names/S006.lean": "5d1c597a9de841fa5c579ff9be58b3c6f9617f59a620bcb82e657769c583db05",
   "VerifiedQuran/Text/S006.lean": "814823e55b4ca1c38d400e0503ae8cd52d4e2c883ba695935c65a2088b43bd80"
  },
  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
@@ -146,29 +147,29 @@
   "Prim.Axiom.lem",
   "ml.Base.Choice.eps"
  ],
- "items": 5001,
+ "items": 5005,
  "parallel": true,
  "kernels": {
   "new": {
-   "items": 5001,
+   "items": 5005,
    "modules": 64,
    "exit": 0,
    "threads": 1
   },
   "proved": {
-   "items": 5001,
+   "items": 5005,
    "modules": 64,
    "exit": 0,
    "threads": 1
   }
  },
- "cache_sha256": "da518004aeffefe09bcd96feac7a1ecfddddf12c142f0f83345abc444e0e39f0",
- "verdict": "PASSED: 374 of 374 declarations; each kernel checked 5001 items.",
- "archive_sha256": "1916d1a0c248434221d5c113a5cc4931c51d5e3ba40fc16a429055232c177d13",
+ "cache_sha256": "1483bf08567f95892cdade4a7e6fe4b89723a35446976fffb4f4388f60dd8b7c",
+ "verdict": "PASSED: 376 of 376 declarations; each kernel checked 5005 items.",
+ "archive_sha256": "77901cdc49d2404261dc8760f96412776245801e04c2b57fe36de8ceae375e71",
  "files": {
   "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
-  "reading/src/VerifiedQuran/Catalog.antt.in": "d49fc45582b24412abcb9607a75fa81053221a8b161c6ae9241e71296dd7bf30",
-  "reading/src/VerifiedQuran/Names/S006.antt.in": "ad4163b46d85a1478f594fa69ca6753687fb694c3a1f10d855ed02b81c861ca7",
+  "reading/src/VerifiedQuran/Catalog.antt.in": "810253a3ca8a221e61e9207a9fe19dd3615ace65bbaf206d8a6e668cdfc216de",
+  "reading/src/VerifiedQuran/Names/S006.antt.in": "0f7f5c9eb2610a84a8184f20d7f05ecdbd4c93f52e30d44ab1d2f273ed5d8f50",
   "reading/src/VerifiedQuran/Text/S006.antt.in": "e3c0f63983926fc6ed889cd249fed3e71c69d6ea03752b397960ffdaae63a671",
   "src/Base.antt": "f7da1911e6076fd9dde31176e915eda9ccd31f634ac12325c2c650f085852c42",
   "src/Base/Cases.antt": "7a669432e8e430db17617bed12417590e2e99f5e0c7d55bcebc36e8a0e4c31ed",
@@ -201,11 +202,11 @@
   "src/LeanText.antt": "21f8654f3a38b49174d1ee2b2a72109493b4458ed6efce8a77431aff05647645",
   "src/Lib.antt": "ee38582e99cc2082a778a293aaf5a684df1980a57aa8913c4f47955a812b2d11",
   "src/VerifiedQuran.antt": "a3026ff13f1d7fe56e481ceb4e71d71d10da6850452838d889c2a1528ee496f5",
-  "src/VerifiedQuran/Catalog.antt": "b278ecad5e9f4577411a769a92d4a553988d724be99994af114d0a0c4ba6c2bb",
+  "src/VerifiedQuran/Catalog.antt": "196ffd894b3e5ea9a2da282f886afcc045ae6b79703b8660eaf1bd4581149c5c",
   "src/VerifiedQuran/Entity.antt": "3125b7d5d55b9515287385dac954732f21c6ef9b64fe87702919773017f50b79",
   "src/VerifiedQuran/Mention.antt": "f95a78f8a73f7ee6bb1b21f4c4d608835a716d7ab9ebba5551108d4f67579412",
   "src/VerifiedQuran/Names.antt": "0a09e4c9a82d2833692c92d181697892603fab5bc2502b6e5f4a534721e9da48",
-  "src/VerifiedQuran/Names/S006.antt": "530608add38b4bb2ae3618a3baad5d861c700d6c7a787ba13a6a3ec5d5a02c53",
+  "src/VerifiedQuran/Names/S006.antt": "52a93088ca23c80ac37a6bd5771110b9aac04371f3d2c140a61fd79f9bb0220b",
   "src/VerifiedQuran/Text.antt": "0a09e4c9a82d2833692c92d181697892603fab5bc2502b6e5f4a534721e9da48",
   "src/VerifiedQuran/Text/S006.antt": "be3ac1d7ce21f195c9041af582f901bd0a4ca914898bdde04cbe13422c2e9f07"
  }

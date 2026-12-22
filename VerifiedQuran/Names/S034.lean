@@ -17,6 +17,7 @@ theorem QM002799 : Mention Catalog.iblis S034.a20 3 ["إِبْلِيسُ"] := rf
 theorem QM002800 : Mention Catalog.allah S034.a22 6 ["ٱللَّهِ"] := rfl
 theorem QM002801 : Mention Catalog.allah S034.a24 9 ["ٱللَّهُ"] := rfl
 theorem QM002802 : Mention Catalog.allah S034.a27 11 ["ٱللَّهُ"] := rfl
+theorem QM003749 : Mention Catalog.quran S034.a31 6 ["ٱلْقُرْءَانِ"] := rfl
 theorem QM002803 : Mention Catalog.allah S034.a33 13 ["بِٱللَّهِ"] := rfl
 theorem QM002804 : Mention Catalog.allah S034.a46 8 ["لِلَّهِ"] := rfl
 theorem QM002805 : Mention Catalog.allah S034.a47 12 ["ٱللَّهِ"] := rfl

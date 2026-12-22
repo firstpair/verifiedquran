@@ -1,0 +1,17 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use jahannam, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S055 use Quran-S055-a2, Quran-S055-a43
+
+pub qm003795 : Mention quran Quran-S055-a2 1 [ "ٱلْقُرْءَانَ" ]
+qm003795 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S055-a2 1 [ "ٱلْقُرْءَانَ" ]) (words_at
+  Quran-S055-a2 1 [ "ٱلْقُرْءَانَ" ]) (rfl) }
+
+pub qm003796 : Mention jahannam Quran-S055-a43 1 [ "جَهَنَّمُ" ]
+qm003796 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S055-a43 1 [ "جَهَنَّمُ" ]) (words_at
+  Quran-S055-a43 1 [ "جَهَنَّمُ" ]) (rfl) }

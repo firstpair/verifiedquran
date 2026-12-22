@@ -7,6 +7,8 @@ Written by scripts/build_name_proofs.py. Words are copied from the witness. -/
 namespace Quran.Names.S027
 open Quran
 
+theorem QM003738 : Mention Catalog.quran S027.a1 4 ["ٱلْقُرْءَانِ"] := rfl
+theorem QM003739 : Mention Catalog.quran S027.a6 2 ["ٱلْقُرْءَانَ"] := rfl
 theorem QM002463 : Mention Catalog.musa S027.a7 2 ["مُوسَىٰ"] := rfl
 theorem QM002464 : Mention Catalog.allah S027.a8 11 ["ٱللَّهِ"] := rfl
 theorem QM002465 : Mention Catalog.musa S027.a9 0 ["يَـٰمُوسَىٰٓ"] := rfl
@@ -48,10 +50,12 @@ theorem QM002499 : Mention Catalog.allah S027.a63 16 ["ٱللَّهِ"] := rfl
 theorem QM002500 : Mention Catalog.allah S027.a63 19 ["ٱللَّهُ"] := rfl
 theorem QM002501 : Mention Catalog.allah S027.a64 13 ["ٱللَّهِ"] := rfl
 theorem QM002502 : Mention Catalog.allah S027.a65 9 ["ٱللَّهُ"] := rfl
+theorem QM003740 : Mention Catalog.quran S027.a76 2 ["ٱلْقُرْءَانَ"] := rfl
 theorem QM002503 : Mention Catalog.bani_israil S027.a76 5 ["بَنِىٓ", "إِسْرَٰٓءِيلَ"] := rfl
 theorem QM002504 : Mention Catalog.allah S027.a79 2 ["ٱللَّهِ"] := rfl
 theorem QM002505 : Mention Catalog.allah S027.a87 14 ["ٱللَّهُ"] := rfl
 theorem QM002506 : Mention Catalog.allah S027.a88 10 ["ٱللَّهِ"] := rfl
+theorem QM003741 : Mention Catalog.quran S027.a92 2 ["ٱلْقُرْءَانَ"] := rfl
 theorem QM002507 : Mention Catalog.allah S027.a93 2 ["لِلَّهِ"] := rfl
 
 end Quran.Names.S027

@@ -94,6 +94,7 @@ theorem QM001793 : Mention Catalog.allah S011.a101 14 ["ٱللَّهِ"] := rfl
 theorem QM001794 : Mention Catalog.musa S011.a110 2 ["مُوسَى"] := rfl
 theorem QM001795 : Mention Catalog.allah S011.a113 11 ["ٱللَّهِ"] := rfl
 theorem QM001796 : Mention Catalog.allah S011.a115 2 ["ٱللَّهَ"] := rfl
+theorem QM003685 : Mention Catalog.jahannam S011.a119 12 ["جَهَنَّمَ"] := rfl
 theorem QM001797 : Mention Catalog.allah S011.a123 0 ["وَلِلَّهِ"] := rfl
 
 end Quran.Names.S011

@@ -26,6 +26,7 @@ theorem QM003435 : Mention Catalog.allah S061.a8 3 ["ٱللَّهِ"] := rfl
 theorem QM003436 : Mention Catalog.allah S061.a8 5 ["وَٱللَّهُ"] := rfl
 theorem QM003437 : Mention Catalog.allah S061.a11 1 ["بِٱللَّهِ"] := rfl
 theorem QM003438 : Mention Catalog.allah S061.a11 6 ["ٱللَّهِ"] := rfl
+theorem QM003801 : Mention Catalog.adn S061.a12 13 ["عَدْنٍ"] := rfl
 theorem QM003439 : Mention Catalog.allah S061.a13 5 ["ٱللَّهِ"] := rfl
 theorem QM003440 : Mention Catalog.allah S061.a14 5 ["ٱللَّهِ"] := rfl
 theorem QM003441 : Mention Catalog.isa S061.a14 8 ["عِيسَى"] := rfl

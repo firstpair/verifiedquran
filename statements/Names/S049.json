@@ -391,6 +391,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S049.QM003782",
+  "kind": "mention",
+  "title": "al-A'rab is named in 49:14",
+  "source": "Quran 49:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#49:14",
+  "span": {
+   "surah": 49,
+   "ayah": 14,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    10,
+    22
+   ]
+  },
+  "mention": "QM003782",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "arab"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S049.QM003239",
   "kind": "mention",
   "title": "Allah is named in 49:14",

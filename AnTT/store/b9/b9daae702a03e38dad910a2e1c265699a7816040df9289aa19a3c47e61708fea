@@ -1,5 +1,0 @@
-from ml.Init.Prelude use List, String
-
-abbrev pub Quran-S104-a6 : List {0} String
-Quran-S104-a6 =
-  [ "نَارُ", "ٱللَّهِ", "ٱلْمُوقَدَةُ" ]

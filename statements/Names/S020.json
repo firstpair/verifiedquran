@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S020.QM003724",
+  "kind": "mention",
+  "title": "al-Quran is named in 20:2",
+  "source": "Quran 20:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#20:2",
+  "span": {
+   "surah": 20,
+   "ayah": 2,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    25,
+    37
+   ]
+  },
+  "mention": "QM003724",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S020.QM002135",
   "kind": "mention",
   "title": "Allah is named in 20:8",
@@ -552,6 +575,52 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S020.QM003725",
+  "kind": "mention",
+  "title": "Jahannam is named in 20:74",
+  "source": "Quran 20:74",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#20:74",
+  "span": {
+   "surah": 20,
+   "ayah": 74,
+   "token_start": 7,
+   "token_count": 1,
+   "scalars": [
+    53,
+    62
+   ]
+  },
+  "mention": "QM003725",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S020.QM003726",
+  "kind": "mention",
+  "title": "Adn is named in 20:76",
+  "source": "Quran 20:76",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#20:76",
+  "span": {
+   "surah": 20,
+   "ayah": 76,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    10,
+    16
+   ]
+  },
+  "mention": "QM003726",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "adn"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S020.QM002159",
   "kind": "mention",
   "title": "Musa is named in 20:77",
@@ -920,6 +989,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S020.QM003727",
+  "kind": "mention",
+  "title": "al-Quran is named in 20:113",
+  "source": "Quran 20:113",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#20:113",
+  "span": {
+   "surah": 20,
+   "ayah": 113,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    26,
+    36
+   ]
+  },
+  "mention": "QM003727",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S020.QM002174",
   "kind": "mention",
   "title": "Allah is named in 20:114",
@@ -940,6 +1032,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S020.QM003728",
+  "kind": "mention",
+  "title": "al-Quran is named in 20:114",
+  "source": "Quran 20:114",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#20:114",
+  "span": {
+   "surah": 20,
+   "ayah": 114,
+   "token_start": 7,
+   "token_count": 1,
+   "scalars": [
+    56,
+    70
+   ]
+  },
+  "mention": "QM003728",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {

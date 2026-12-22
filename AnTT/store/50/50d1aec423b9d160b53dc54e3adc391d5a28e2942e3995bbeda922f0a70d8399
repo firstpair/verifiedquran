@@ -1,0 +1,43 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-adam, allah, jahannam, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S036 use Quran-S036-a2, Quran-S036-a47, Quran-S036-a60, Quran-S036-a63,
+    Quran-S036-a69, Quran-S036-a74
+
+pub qm002842 : Mention allah Quran-S036-a47 6 [ "ٱللَّهُ" ]
+qm002842 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a47 6 [ "ٱللَّهُ" ]) (words_at
+  Quran-S036-a47 6 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm003753 : Mention jahannam Quran-S036-a63 1 [ "جَهَنَّمُ" ]
+qm003753 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a63 1 [ "جَهَنَّمُ" ]) (words_at
+  Quran-S036-a63 1 [ "جَهَنَّمُ" ]) (rfl) }
+
+pub qm002845 : Mention allah Quran-S036-a74 3 [ "ٱللَّهِ" ]
+qm002845 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a74 3 [ "ٱللَّهِ" ]) (words_at
+  Quran-S036-a74 3 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003754 : Mention quran Quran-S036-a69 11 [ "وَقُرْءَانٌ" ]
+qm003754 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a69 11 [ "وَقُرْءَانٌ" ]) (words_at
+  Quran-S036-a69 11 [ "وَقُرْءَانٌ" ]) (rfl) }
+
+pub qm002843 : Mention allah Quran-S036-a47 16 [ "ٱللَّهُ" ]
+qm002843 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a47 16 [ "ٱللَّهُ" ]) (words_at
+  Quran-S036-a47 16 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm003752 : Mention quran Quran-S036-a2 0 [ "وَٱلْقُرْءَانِ" ]
+qm003752 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a2 0 [ "وَٱلْقُرْءَانِ" ]) (words_at
+  Quran-S036-a2 0 [ "وَٱلْقُرْءَانِ" ]) (rfl) }
+
+pub qm002844 : Mention Quran-Catalog-adam Quran-S036-a60 5 [ "ءَادَمَ" ]
+qm002844 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S036-a60 5 [ "ءَادَمَ" ]) (words_at
+  Quran-S036-a60 5 [ "ءَادَمَ" ]) (rfl) }

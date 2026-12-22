@@ -1,0 +1,5 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub ashab_al_fil : Entity
+ashab_al_fil =
+  record { slug = "ashab-al-fil" }

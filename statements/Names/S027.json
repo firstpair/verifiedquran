@@ -1,5 +1,51 @@
 [
  {
+  "theorem": "Quran.Names.S027.QM003738",
+  "kind": "mention",
+  "title": "al-Quran is named in 27:1",
+  "source": "Quran 27:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#27:1",
+  "span": {
+   "surah": 27,
+   "ayah": 1,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    23,
+    35
+   ]
+  },
+  "mention": "QM003738",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S027.QM003739",
+  "kind": "mention",
+  "title": "al-Quran is named in 27:6",
+  "source": "Quran 27:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#27:6",
+  "span": {
+   "surah": 27,
+   "ayah": 6,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    21,
+    33
+   ]
+  },
+  "mention": "QM003739",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S027.QM002463",
   "kind": "mention",
   "title": "Musa is named in 27:7",
@@ -943,6 +989,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S027.QM003740",
+  "kind": "mention",
+  "title": "al-Quran is named in 27:76",
+  "source": "Quran 27:76",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#27:76",
+  "span": {
+   "surah": 27,
+   "ayah": 76,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    14,
+    26
+   ]
+  },
+  "mention": "QM003740",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S027.QM002503",
   "kind": "mention",
   "title": "Bani Israil is named in 27:76",
@@ -1032,6 +1101,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S027.QM003741",
+  "kind": "mention",
+  "title": "al-Quran is named in 27:92",
+  "source": "Quran 27:92",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#27:92",
+  "span": {
+   "surah": 27,
+   "ayah": 92,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    18,
+    30
+   ]
+  },
+  "mention": "QM003741",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {

@@ -46,6 +46,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S018.QM003714",
+  "kind": "mention",
+  "title": "Ashab al-Kahf is named in 18:9",
+  "source": "Quran 18:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:9",
+  "span": {
+   "surah": 18,
+   "ayah": 9,
+   "token_start": 3,
+   "token_count": 2,
+   "scalars": [
+    20,
+    40
+   ]
+  },
+  "mention": "QM003714",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "ashab-al-kahf"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S018.QM002081",
   "kind": "mention",
   "title": "Allah is named in 18:15",
@@ -204,6 +227,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S018.QM003715",
+  "kind": "mention",
+  "title": "Adn is named in 18:31",
+  "source": "Quran 18:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:31",
+  "span": {
+   "surah": 18,
+   "ayah": 31,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    31,
+    37
+   ]
+  },
+  "mention": "QM003715",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "adn"
   ]
  },
  {
@@ -391,6 +437,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S018.QM003716",
+  "kind": "mention",
+  "title": "al-Quran is named in 18:54",
+  "source": "Quran 18:54",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:54",
+  "span": {
+   "surah": 18,
+   "ayah": 54,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    32,
+    44
+   ]
+  },
+  "mention": "QM003716",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S018.QM002096",
   "kind": "mention",
   "title": "Musa is named in 18:60",
@@ -572,6 +641,98 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "majuj"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S018.QM003717",
+  "kind": "mention",
+  "title": "Jahannam is named in 18:100",
+  "source": "Quran 18:100",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:100",
+  "span": {
+   "surah": 18,
+   "ayah": 100,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    12,
+    21
+   ]
+  },
+  "mention": "QM003717",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S018.QM003718",
+  "kind": "mention",
+  "title": "Jahannam is named in 18:102",
+  "source": "Quran 18:102",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:102",
+  "span": {
+   "surah": 18,
+   "ayah": 102,
+   "token_start": 12,
+   "token_count": 1,
+   "scalars": [
+    105,
+    114
+   ]
+  },
+  "mention": "QM003718",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S018.QM003719",
+  "kind": "mention",
+  "title": "Jahannam is named in 18:106",
+  "source": "Quran 18:106",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:106",
+  "span": {
+   "surah": 18,
+   "ayah": 106,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    21,
+    30
+   ]
+  },
+  "mention": "QM003719",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S018.QM003720",
+  "kind": "mention",
+  "title": "al-Firdaws is named in 18:107",
+  "source": "Quran 18:107",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#18:107",
+  "span": {
+   "surah": 18,
+   "ayah": 107,
+   "token_start": 8,
+   "token_count": 1,
+   "scalars": [
+    80,
+    93
+   ]
+  },
+  "mention": "QM003720",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firdaws"
   ]
  }
 ]

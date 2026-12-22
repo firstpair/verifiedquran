@@ -23,6 +23,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S067.QM003803",
+  "kind": "mention",
+  "title": "Jahannam is named in 67:6",
+  "source": "Quran 67:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#67:6",
+  "span": {
+   "surah": 67,
+   "ayah": 6,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    43,
+    52
+   ]
+  },
+  "mention": "QM003803",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S067.QM003540",
   "kind": "mention",
   "title": "Allah is named in 67:9",

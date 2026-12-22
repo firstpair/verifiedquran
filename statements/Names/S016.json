@@ -207,6 +207,52 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S016.QM003697",
+  "kind": "mention",
+  "title": "Jahannam is named in 16:29",
+  "source": "Quran 16:29",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#16:29",
+  "span": {
+   "surah": 16,
+   "ayah": 29,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    24,
+    33
+   ]
+  },
+  "mention": "QM003697",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S016.QM003698",
+  "kind": "mention",
+  "title": "Adn is named in 16:31",
+  "source": "Quran 16:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#16:31",
+  "span": {
+   "surah": 16,
+   "ayah": 31,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    10,
+    16
+   ]
+  },
+  "mention": "QM003698",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "adn"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S016.QM001973",
   "kind": "mention",
   "title": "Allah is named in 16:31",
@@ -1446,6 +1492,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S016.QM003699",
+  "kind": "mention",
+  "title": "al-Quran is named in 16:98",
+  "source": "Quran 16:98",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#16:98",
+  "span": {
+   "surah": 16,
+   "ayah": 98,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    17,
+    29
+   ]
+  },
+  "mention": "QM003699",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
   ]
  },
  {

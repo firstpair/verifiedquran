@@ -1,0 +1,44 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, firawn, quran
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S073 use Quran-S073-a15, Quran-S073-a16, Quran-S073-a20, Quran-S073-a4
+from ml.VerifiedQuran.Names.S073 use qm003810 as qm003810′, qm003579 as qm003579′, qm003577 as
+    qm003577′, qm003581 as qm003581′, qm003582 as qm003582′, qm003578 as qm003578′, qm003580 as
+    qm003580′, qm003584 as qm003584′, qm003809 as qm003809′, qm003583 as qm003583′, qm003576 as
+    qm003576′
+
+pub qm003810 : Mention quran Quran-S073-a20 33 [ "\u{671}\u{644}\u{652}\u{642}\u{64f}\u{631}\u{652}\u{621}\u{64e}\u{627}\u{646}\u{650}" ]
+qm003810 = qm003810′
+
+pub qm003579 : Mention allah Quran-S073-a20 48 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003579 = qm003579′
+
+pub qm003577 : Mention firawn Quran-S073-a16 1 [ "\u{641}\u{650}\u{631}\u{652}\u{639}\u{64e}\u{648}\u{652}\u{646}\u{64f}" ]
+qm003577 = qm003577′
+
+pub qm003581 : Mention allah Quran-S073-a20 66 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003581 = qm003581′
+
+pub qm003582 : Mention allah Quran-S073-a20 77 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003582 = qm003582′
+
+pub qm003578 : Mention allah Quran-S073-a20 17 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003578 = qm003578′
+
+pub qm003580 : Mention allah Quran-S073-a20 54 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003580 = qm003580′
+
+pub qm003584 : Mention allah Quran-S073-a20 87 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003584 = qm003584′
+
+pub qm003809 : Mention quran Quran-S073-a4 4 [ "\u{671}\u{644}\u{652}\u{642}\u{64f}\u{631}\u{652}\u{621}\u{64e}\u{627}\u{646}\u{64e}" ]
+qm003809 = qm003809′
+
+pub qm003583 : Mention allah Quran-S073-a20 84 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003583 = qm003583′
+
+pub qm003576 : Mention firawn Quran-S073-a15 9 [ "\u{641}\u{650}\u{631}\u{652}\u{639}\u{64e}\u{648}\u{652}\u{646}\u{64e}" ]
+qm003576 = qm003576′

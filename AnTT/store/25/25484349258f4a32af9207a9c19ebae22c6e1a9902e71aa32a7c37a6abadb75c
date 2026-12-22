@@ -1,0 +1,48 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, firawn, jahannam, quran, thamud, ukhdud
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S085 use Quran-S085-a10, Quran-S085-a18, Quran-S085-a20, Quran-S085-a21,
+    Quran-S085-a4, Quran-S085-a8, Quran-S085-a9
+
+pub qm003600 : Mention ukhdud Quran-S085-a4 2 [ "ٱلْأُخْدُودِ" ]
+qm003600 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a4 2 [ "ٱلْأُخْدُودِ" ]) (words_at
+  Quran-S085-a4 2 [ "ٱلْأُخْدُودِ" ]) (rfl) }
+
+pub qm003605 : Mention allah Quran-S085-a20 0 [ "وَٱللَّهُ" ]
+qm003605 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a20 0 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S085-a20 0 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm003604 : Mention thamud Quran-S085-a18 1 [ "وَثَمُودَ" ]
+qm003604 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a18 1 [ "وَثَمُودَ" ]) (words_at
+  Quran-S085-a18 1 [ "وَثَمُودَ" ]) (rfl) }
+
+pub qm003601 : Mention allah Quran-S085-a8 6 [ "بِٱللَّهِ" ]
+qm003601 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a8 6 [ "بِٱللَّهِ" ]) (words_at
+  Quran-S085-a8 6 [ "بِٱللَّهِ" ]) (rfl) }
+
+pub qm003817 : Mention jahannam Quran-S085-a10 10 [ "جَهَنَّمَ" ]
+qm003817 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a10 10 [ "جَهَنَّمَ" ]) (words_at
+  Quran-S085-a10 10 [ "جَهَنَّمَ" ]) (rfl) }
+
+pub qm003818 : Mention quran Quran-S085-a21 2 [ "قُرْءَانٌ" ]
+qm003818 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a21 2 [ "قُرْءَانٌ" ]) (words_at
+  Quran-S085-a21 2 [ "قُرْءَانٌ" ]) (rfl) }
+
+pub qm003602 : Mention allah Quran-S085-a9 6 [ "وَٱللَّهُ" ]
+qm003602 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a9 6 [ "وَٱللَّهُ" ]) (words_at
+  Quran-S085-a9 6 [ "وَٱللَّهُ" ]) (rfl) }
+
+pub qm003603 : Mention firawn Quran-S085-a18 0 [ "فِرْعَوْنَ" ]
+qm003603 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S085-a18 0 [ "فِرْعَوْنَ" ]) (words_at
+  Quran-S085-a18 0 [ "فِرْعَوْنَ" ]) (rfl) }

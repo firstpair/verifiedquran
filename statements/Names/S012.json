@@ -1,5 +1,51 @@
 [
  {
+  "theorem": "Quran.Names.S012.QM003686",
+  "kind": "mention",
+  "title": "al-Quran is named in 12:2",
+  "source": "Quran 12:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#12:2",
+  "span": {
+   "surah": 12,
+   "ayah": 2,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    22,
+    32
+   ]
+  },
+  "mention": "QM003686",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S012.QM003687",
+  "kind": "mention",
+  "title": "al-Quran is named in 12:3",
+  "source": "Quran 12:3",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#12:3",
+  "span": {
+   "surah": 12,
+   "ayah": 3,
+   "token_start": 9,
+   "token_count": 1,
+   "scalars": [
+    80,
+    92
+   ]
+  },
+  "mention": "QM003687",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S012.QM000001",
   "kind": "mention",
   "title": "Yusuf is named in 12:4",

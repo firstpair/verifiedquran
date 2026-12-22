@@ -52,6 +52,8 @@ import VerifiedQuran.Names.S051
 import VerifiedQuran.Names.S052
 import VerifiedQuran.Names.S053
 import VerifiedQuran.Names.S054
+import VerifiedQuran.Names.S055
+import VerifiedQuran.Names.S056
 import VerifiedQuran.Names.S057
 import VerifiedQuran.Names.S058
 import VerifiedQuran.Names.S059
@@ -71,6 +73,7 @@ import VerifiedQuran.Names.S072
 import VerifiedQuran.Names.S073
 import VerifiedQuran.Names.S074
 import VerifiedQuran.Names.S076
+import VerifiedQuran.Names.S078
 import VerifiedQuran.Names.S079
 import VerifiedQuran.Names.S081
 import VerifiedQuran.Names.S082
@@ -84,6 +87,7 @@ import VerifiedQuran.Names.S095
 import VerifiedQuran.Names.S096
 import VerifiedQuran.Names.S098
 import VerifiedQuran.Names.S104
+import VerifiedQuran.Names.S105
 import VerifiedQuran.Names.S106
 import VerifiedQuran.Names.S110
 import VerifiedQuran.Names.S111

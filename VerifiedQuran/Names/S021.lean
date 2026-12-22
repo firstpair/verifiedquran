@@ -9,6 +9,7 @@ open Quran
 
 theorem QM002181 : Mention Catalog.allah S021.a22 5 ["ٱللَّهُ"] := rfl
 theorem QM002182 : Mention Catalog.allah S021.a22 9 ["ٱللَّهِ"] := rfl
+theorem QM003729 : Mention Catalog.jahannam S021.a29 10 ["جَهَنَّمَ"] := rfl
 theorem QM002183 : Mention Catalog.musa S021.a48 2 ["مُوسَىٰ"] := rfl
 theorem QM002184 : Mention Catalog.harun S021.a48 3 ["وَهَـٰرُونَ"] := rfl
 theorem QM002185 : Mention Catalog.ibrahim S021.a51 3 ["إِبْرَٰهِيمَ"] := rfl
@@ -38,6 +39,7 @@ theorem QM002208 : Mention Catalog.yahya S021.a90 4 ["يَحْيَىٰ"] := rfl
 theorem QM002209 : Mention Catalog.yajuj S021.a96 3 ["يَأْجُوجُ"] := rfl
 theorem QM002210 : Mention Catalog.majuj S021.a96 4 ["وَمَأْجُوجُ"] := rfl
 theorem QM002211 : Mention Catalog.allah S021.a98 5 ["ٱللَّهِ"] := rfl
+theorem QM003730 : Mention Catalog.jahannam S021.a98 7 ["جَهَنَّمَ"] := rfl
 theorem QM002212 : Mention Catalog.zabur S021.a105 3 ["ٱلزَّبُورِ"] := rfl
 
 end Quran.Names.S021

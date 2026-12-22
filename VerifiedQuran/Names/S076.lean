@@ -10,6 +10,7 @@ open Quran
 theorem QM003588 : Mention Catalog.allah S076.a6 4 ["ٱللَّهِ"] := rfl
 theorem QM003589 : Mention Catalog.allah S076.a9 3 ["ٱللَّهِ"] := rfl
 theorem QM003590 : Mention Catalog.allah S076.a11 1 ["ٱللَّهُ"] := rfl
+theorem QM003814 : Mention Catalog.quran S076.a23 4 ["ٱلْقُرْءَانَ"] := rfl
 theorem QM003591 : Mention Catalog.allah S076.a30 5 ["ٱللَّهُ"] := rfl
 theorem QM003592 : Mention Catalog.allah S076.a30 8 ["ٱللَّهَ"] := rfl
 

@@ -3438,6 +3438,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003632",
+"witness": "tanzil-uthmani-1.1",
+"surah": 2,
+"ayah": 136,
+"token_start": 13,
+"token_count": 1,
+"scalars": [
+133,
+147
+],
+"surface": "وَٱلْأَسْبَاطِ",
+"before": [
+"وَإِسْحَـٰقَ",
+"وَيَعْقُوبَ"
+],
+"after": [
+"وَمَآ",
+"أُوتِىَ"
+],
+"kind": "named",
+"entity": "asbat",
+"basis": "distinctive form"
+},
+{
 "id": "QM000149",
 "witness": "tanzil-uthmani-1.1",
 "surah": 2,
@@ -3674,6 +3698,30 @@
 ],
 "kind": "named",
 "entity": "yaqub",
+"basis": "distinctive form"
+},
+{
+"id": "QM003633",
+"witness": "tanzil-uthmani-1.1",
+"surah": 2,
+"ayah": 140,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+77,
+91
+],
+"surface": "وَٱلْأَسْبَاطَ",
+"before": [
+"وَإِسْحَـٰقَ",
+"وَيَعْقُوبَ"
+],
+"after": [
+"كَانُوا۟",
+"هُودًا"
+],
+"kind": "named",
+"entity": "asbat",
 "basis": "distinctive form"
 },
 {
@@ -4709,6 +4757,53 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003634",
+"witness": "tanzil-uthmani-1.1",
+"surah": 2,
+"ayah": 185,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+7,
+16
+],
+"surface": "رَمَضَانَ",
+"before": [
+"شَهْرُ"
+],
+"after": [
+"ٱلَّذِىٓ",
+"أُنزِلَ"
+],
+"kind": "named",
+"entity": "ramadan",
+"basis": "distinctive form"
+},
+{
+"id": "QM003635",
+"witness": "tanzil-uthmani-1.1",
+"surah": 2,
+"ayah": 185,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+40,
+52
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"أُنزِلَ",
+"فِيهِ"
+],
+"after": [
+"هُدًى",
+"لِّلنَّاسِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM000202",
 "witness": "tanzil-uthmani-1.1",
 "surah": 2,
@@ -5474,6 +5569,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003636",
+"witness": "tanzil-uthmani-1.1",
+"surah": 2,
+"ayah": 206,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+82,
+91
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ۚ",
+"فَحَسْبُهُۥ"
+],
+"after": [
+"ۚ",
+"وَلَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -9440,6 +9559,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003637",
+"witness": "tanzil-uthmani-1.1",
+"surah": 3,
+"ayah": 12,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+61,
+70
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وَتُحْشَرُونَ",
+"إِلَىٰ"
+],
+"after": [
+"ۚ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM000400",
 "witness": "tanzil-uthmani-1.1",
 "surah": 3,
@@ -12045,6 +12188,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003638",
+"witness": "tanzil-uthmani-1.1",
+"surah": 3,
+"ayah": 84,
+"token_start": 13,
+"token_count": 1,
+"scalars": [
+127,
+141
+],
+"surface": "وَٱلْأَسْبَاطِ",
+"before": [
+"وَإِسْحَـٰقَ",
+"وَيَعْقُوبَ"
+],
+"after": [
+"وَمَآ",
+"أُوتِىَ"
+],
+"kind": "named",
+"entity": "asbat",
+"basis": "distinctive form"
+},
+{
 "id": "QM000509",
 "witness": "tanzil-uthmani-1.1",
 "surah": 3,
@@ -12379,6 +12546,30 @@
 ],
 "kind": "named",
 "entity": "ibrahim",
+"basis": "distinctive form"
+},
+{
+"id": "QM003639",
+"witness": "tanzil-uthmani-1.1",
+"surah": 3,
+"ayah": 96,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+47,
+56
+],
+"surface": "بِبَكَّةَ",
+"before": [
+"لِلنَّاسِ",
+"لَلَّذِى"
+],
+"after": [
+"مُبَارَكًا",
+"وَهُدًى"
+],
+"kind": "named",
+"entity": "bakka",
 "basis": "distinctive form"
 },
 {
@@ -14312,6 +14503,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003640",
+"witness": "tanzil-uthmani-1.1",
+"surah": 3,
+"ayah": 162,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+86,
+95
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ٱللَّهِ",
+"وَمَأْوَىٰهُ"
+],
+"after": [
+"ۚ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM000604",
 "witness": "tanzil-uthmani-1.1",
 "surah": 3,
@@ -15170,6 +15385,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003641",
+"witness": "tanzil-uthmani-1.1",
+"surah": 3,
+"ayah": 197,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+36,
+45
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ثُمَّ",
+"مَأْوَىٰهُمْ"
+],
+"after": [
+"ۚ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -16599,6 +16838,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003642",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 47,
+"token_start": 22,
+"token_count": 2,
+"scalars": [
+203,
+223
+],
+"surface": "أَصْحَـٰبَ ٱلسَّبْتِ",
+"before": [
+"كَمَا",
+"لَعَنَّآ"
+],
+"after": [
+"ۚ",
+"وَكَانَ"
+],
+"kind": "named",
+"entity": "ashab-as-sabt",
+"basis": "distinctive form"
+},
+{
 "id": "QM000700",
 "witness": "tanzil-uthmani-1.1",
 "surah": 4,
@@ -16810,6 +17073,29 @@
 ],
 "kind": "named",
 "entity": "ibrahim",
+"basis": "distinctive form"
+},
+{
+"id": "QM003643",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 55,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+69,
+80
+],
+"surface": "بِجَهَنَّمَ",
+"before": [
+"ۚ",
+"وَكَفَىٰ"
+],
+"after": [
+"سَعِيرًا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -17578,6 +17864,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003644",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 82,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+23,
+35
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"أَفَلَا",
+"يَتَدَبَّرُونَ"
+],
+"after": [
+"ۚ",
+"وَلَوْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM000741",
 "witness": "tanzil-uthmani-1.1",
 "surah": 4,
@@ -17982,6 +18292,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003645",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 93,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+53,
+62
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"مُّتَعَمِّدًا",
+"فَجَزَآؤُهُۥ"
+],
+"after": [
+"خَـٰلِدًا",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM000758",
 "witness": "tanzil-uthmani-1.1",
 "surah": 4,
@@ -18243,6 +18577,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003646",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 97,
+"token_start": 27,
+"token_count": 1,
+"scalars": [
+244,
+253
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"فَأُو۟لَـٰٓئِكَ",
+"مَأْوَىٰهُمْ"
+],
+"after": [
+"ۖ",
+"وَسَآءَتْ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -18821,6 +19179,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003647",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 115,
+"token_start": 17,
+"token_count": 1,
+"scalars": [
+147,
+156
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"تَوَلَّىٰ",
+"وَنُصْلِهِۦ"
+],
+"after": [
+"ۖ",
+"وَسَآءَتْ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM000793",
 "witness": "tanzil-uthmani-1.1",
 "surah": 4,
@@ -18936,6 +19318,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003648",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 121,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+27,
+36
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"أُو۟لَـٰٓئِكَ",
+"مَأْوَىٰهُمْ"
+],
+"after": [
+"وَلَا",
+"يَجِدُونَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -19715,6 +20121,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003649",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 140,
+"token_start": 33,
+"token_count": 1,
+"scalars": [
+279,
+288
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وَٱلْكَـٰفِرِينَ",
+"فِى"
+],
+"after": [
+"جَمِيعًا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -20653,6 +21082,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003650",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 163,
+"token_start": 18,
+"token_count": 1,
+"scalars": [
+176,
+190
+],
+"surface": "وَٱلْأَسْبَاطِ",
+"before": [
+"وَإِسْحَـٰقَ",
+"وَيَعْقُوبَ"
+],
+"after": [
+"وَعِيسَىٰ",
+"وَأَيُّوبَ"
+],
+"kind": "named",
+"entity": "asbat",
+"basis": "distinctive form"
+},
+{
 "id": "QM000870",
 "witness": "tanzil-uthmani-1.1",
 "surah": 4,
@@ -21003,6 +21456,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003651",
+"witness": "tanzil-uthmani-1.1",
+"surah": 4,
+"ayah": 169,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+15,
+24
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"إِلَّا",
+"طَرِيقَ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَآ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -25603,6 +26080,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003652",
+"witness": "tanzil-uthmani-1.1",
+"surah": 5,
+"ayah": 101,
+"token_start": 16,
+"token_count": 1,
+"scalars": [
+140,
+152
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"حِينَ",
+"يُنَزَّلُ"
+],
+"after": [
+"تُبْدَ",
+"لَكُمْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM001077",
 "witness": "tanzil-uthmani-1.1",
 "surah": 5,
@@ -26528,6 +27029,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003653",
+"witness": "tanzil-uthmani-1.1",
+"surah": 6,
+"ayah": 19,
+"token_start": 16,
+"token_count": 1,
+"scalars": [
+113,
+125
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"إِلَىَّ",
+"هَـٰذَا"
+],
+"after": [
+"لِأُنذِرَكُم",
+"بِهِۦ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -29083,6 +29608,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003654",
+"witness": "tanzil-uthmani-1.1",
+"surah": 7,
+"ayah": 18,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+86,
+95
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"مِنْهُمْ",
+"لَأَمْلَأَنَّ"
+],
+"after": [
+"مِنكُمْ",
+"أَجْمَعِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001223",
 "witness": "tanzil-uthmani-1.1",
 "surah": 7,
@@ -29434,6 +29983,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003655",
+"witness": "tanzil-uthmani-1.1",
+"surah": 7,
+"ayah": 41,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+11,
+20
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"لَهُم",
+"مِّن"
+],
+"after": [
+"مِهَادٌ",
+"وَمِن"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -31718,6 +32291,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003656",
+"witness": "tanzil-uthmani-1.1",
+"surah": 7,
+"ayah": 179,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+19,
+30
+],
+"surface": "لِجَهَنَّمَ",
+"before": [
+"وَلَقَدْ",
+"ذَرَأْنَا"
+],
+"after": [
+"كَثِيرًا",
+"مِّنَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001334",
 "witness": "tanzil-uthmani-1.1",
 "surah": 7,
@@ -31952,6 +32549,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003657",
+"witness": "tanzil-uthmani-1.1",
+"surah": 7,
+"ayah": 204,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+15,
+27
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"وَإِذَا",
+"قُرِئَ"
+],
+"after": [
+"فَٱسْتَمِعُوا۟",
+"لَهُۥ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -32264,6 +32885,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003658",
+"witness": "tanzil-uthmani-1.1",
+"surah": 8,
+"ayah": 16,
+"token_start": 17,
+"token_count": 1,
+"scalars": [
+153,
+162
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ٱللَّهِ",
+"وَمَأْوَىٰهُ"
+],
+"after": [
+"ۖ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -32819,6 +33464,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003659",
+"witness": "tanzil-uthmani-1.1",
+"surah": 8,
+"ayah": 36,
+"token_start": 21,
+"token_count": 1,
+"scalars": [
+188,
+197
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"كَفَرُوٓا۟",
+"إِلَىٰ"
+],
+"after": [
+"يُحْشَرُونَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001380",
 "witness": "tanzil-uthmani-1.1",
 "surah": 8,
@@ -32839,6 +33507,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003660",
+"witness": "tanzil-uthmani-1.1",
+"surah": 8,
+"ayah": 37,
+"token_start": 14,
+"token_count": 1,
+"scalars": [
+132,
+141
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فَيَجْعَلَهُۥ",
+"فِى"
+],
+"after": [
+"ۚ",
+"أُو۟لَـٰٓئِكَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -35600,6 +36292,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003661",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 35,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+36,
+45
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فِى",
+"نَارِ"
+],
+"after": [
+"فَتُكْوَىٰ",
+"بِهَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001496",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -36151,6 +36867,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003662",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 49,
+"token_start": 14,
+"token_count": 1,
+"scalars": [
+97,
+106
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ۗ",
+"وَإِنَّ"
+],
+"after": [
+"لَمُحِيطَةٌۢ",
+"بِٱلْكَـٰفِرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001519",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -36580,6 +37320,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003663",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 63,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+84,
+93
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"لَهُۥ",
+"نَارَ"
+],
+"after": [
+"خَـٰلِدًا",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001537",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -36672,6 +37436,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003664",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 68,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+72,
+81
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وَٱلْكُفَّارَ",
+"نَارَ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -36819,6 +37607,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003665",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 70,
+"token_start": 14,
+"token_count": 1,
+"scalars": [
+125,
+144
+],
+"surface": "وَٱلْمُؤْتَفِكَـٰتِ",
+"before": [
+"وَأَصْحَـٰبِ",
+"مَدْيَنَ"
+],
+"after": [
+"ۚ",
+"أَتَتْهُمْ"
+],
+"kind": "named",
+"entity": "mutafikat",
+"basis": "distinctive form"
+},
+{
 "id": "QM001547",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -36938,6 +37750,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003666",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 72,
+"token_start": 15,
+"token_count": 1,
+"scalars": [
+150,
+156
+],
+"surface": "عَدْنٍ",
+"before": [
+"فِى",
+"جَنَّـٰتِ"
+],
+"after": [
+"ۚ",
+"وَرِضْوَٰنٌ"
+],
+"kind": "named",
+"entity": "adn",
+"basis": "distinctive form"
+},
+{
 "id": "QM001552",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -36959,6 +37795,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003667",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 73,
+"token_start": 9,
+"token_count": 1,
+"scalars": [
+103,
+112
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ۚ",
+"وَمَأْوَىٰهُمْ"
+],
+"after": [
+"ۖ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -37273,6 +38133,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003668",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 81,
+"token_start": 22,
+"token_count": 1,
+"scalars": [
+196,
+205
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"قُلْ",
+"نَارُ"
+],
+"after": [
+"أَشَدُّ",
+"حَرًّا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001566",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -37389,6 +38273,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003669",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 90,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+30,
+42
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"ٱلْمُعَذِّرُونَ",
+"مِنَ"
+],
+"after": [
+"لِيُؤْذَنَ",
+"لَهُمْ"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -37559,6 +38467,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003670",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 95,
+"token_start": 16,
+"token_count": 1,
+"scalars": [
+145,
+154
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ۖ",
+"وَمَأْوَىٰهُمْ"
+],
+"after": [
+"جَزَآءًۢ",
+"بِمَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001578",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -37580,6 +38512,27 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003671",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 97,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+12
+],
+"surface": "ٱلْأَعْرَابُ",
+"before": [],
+"after": [
+"أَشَدُّ",
+"كُفْرًا"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -37631,6 +38584,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003672",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 98,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+7,
+19
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"وَمِنَ"
+],
+"after": [
+"مَن",
+"يَتَّخِذُ"
+],
+"kind": "named",
+"entity": "arab",
+"basis": "distinctive form"
+},
+{
 "id": "QM001581",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -37652,6 +38628,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003673",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 99,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+7,
+19
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"وَمِنَ"
+],
+"after": [
+"مَن",
+"يُؤْمِنُ"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -37751,6 +38750,54 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003674",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 100,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+36,
+52
+],
+"surface": "ٱلْمُهَـٰجِرِينَ",
+"before": [
+"ٱلْأَوَّلُونَ",
+"مِنَ"
+],
+"after": [
+"وَٱلْأَنصَارِ",
+"وَٱلَّذِينَ"
+],
+"kind": "named",
+"entity": "muhajirun",
+"basis": "distinctive form"
+},
+{
+"id": "QM003675",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 100,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+53,
+66
+],
+"surface": "وَٱلْأَنصَارِ",
+"before": [
+"مِنَ",
+"ٱلْمُهَـٰجِرِينَ"
+],
+"after": [
+"وَٱلَّذِينَ",
+"ٱتَّبَعُوهُم"
+],
+"kind": "named",
+"entity": "ansar",
+"basis": "distinctive form"
+},
+{
 "id": "QM001586",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -37772,6 +38819,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003676",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 101,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+26,
+38
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"حَوْلَكُم",
+"مِّنَ"
+],
+"after": [
+"مُنَـٰفِقُونَ",
+"ۖ"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -38087,6 +39158,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003677",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 109,
+"token_start": 21,
+"token_count": 1,
+"scalars": [
+164,
+173
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فِى",
+"نَارِ"
+],
+"after": [
+"ۗ",
+"وَٱللَّهُ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001600",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -38228,6 +39323,30 @@
 ],
 "kind": "named",
 "entity": "injil",
+"basis": "distinctive form"
+},
+{
+"id": "QM003678",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 111,
+"token_start": 25,
+"token_count": 1,
+"scalars": [
+221,
+235
+],
+"surface": "وَٱلْقُرْءَانِ",
+"before": [
+"ٱلتَّوْرَىٰةِ",
+"وَٱلْإِنجِيلِ"
+],
+"after": [
+"ۚ",
+"وَمَنْ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -38470,6 +39589,54 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003679",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 117,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+39,
+57
+],
+"surface": "وَٱلْمُهَـٰجِرِينَ",
+"before": [
+"عَلَى",
+"ٱلنَّبِىِّ"
+],
+"after": [
+"وَٱلْأَنصَارِ",
+"ٱلَّذِينَ"
+],
+"kind": "named",
+"entity": "muhajirun",
+"basis": "distinctive form"
+},
+{
+"id": "QM003680",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 117,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+58,
+71
+],
+"surface": "وَٱلْأَنصَارِ",
+"before": [
+"ٱلنَّبِىِّ",
+"وَٱلْمُهَـٰجِرِينَ"
+],
+"after": [
+"ٱلَّذِينَ",
+"ٱتَّبَعُوهُ"
+],
+"kind": "named",
+"entity": "ansar",
+"basis": "distinctive form"
+},
+{
 "id": "QM001616",
 "witness": "tanzil-uthmani-1.1",
 "surah": 9,
@@ -38564,6 +39731,30 @@
 "kind": "named",
 "entity": "madina",
 "basis": "the English witness names the entity in this verse"
+},
+{
+"id": "QM003681",
+"witness": "tanzil-uthmani-1.1",
+"surah": 9,
+"ayah": 120,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+55,
+67
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"حَوْلَهُم",
+"مِّنَ"
+],
+"after": [
+"أَن",
+"يَتَخَلَّفُوا۟"
+],
+"kind": "named",
+"entity": "arab",
+"basis": "distinctive form"
 },
 {
 "id": "QM001620",
@@ -38924,6 +40115,30 @@
 "kind": "named",
 "entity": "allah",
 "basis": "distinctive form"
+},
+{
+"id": "QM003682",
+"witness": "tanzil-uthmani-1.1",
+"surah": 10,
+"ayah": 15,
+"token_start": 12,
+"token_count": 1,
+"scalars": [
+102,
+113
+],
+"surface": "بِقُرْءَانٍ",
+"before": [
+"لِقَآءَنَا",
+"ٱئْتِ"
+],
+"after": [
+"غَيْرِ",
+"هَـٰذَآ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM001635",
@@ -39329,6 +40544,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003683",
+"witness": "tanzil-uthmani-1.1",
+"surah": 10,
+"ayah": 37,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+20,
+32
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"كَانَ",
+"هَـٰذَا"
+],
+"after": [
+"أَن",
+"يُفْتَرَىٰ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM001652",
 "witness": "tanzil-uthmani-1.1",
 "surah": 10,
@@ -39661,6 +40900,30 @@
 "kind": "named",
 "entity": "allah",
 "basis": "distinctive form"
+},
+{
+"id": "QM003684",
+"witness": "tanzil-uthmani-1.1",
+"surah": 10,
+"ayah": 61,
+"token_start": 8,
+"token_count": 1,
+"scalars": [
+52,
+61
+],
+"surface": "قُرْءَانٍ",
+"before": [
+"مِنْهُ",
+"مِن"
+],
+"after": [
+"وَلَا",
+"تَعْمَلُونَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM001666",
@@ -42764,6 +44027,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003685",
+"witness": "tanzil-uthmani-1.1",
+"surah": 11,
+"ayah": 119,
+"token_start": 12,
+"token_count": 1,
+"scalars": [
+95,
+104
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"رَبِّكَ",
+"لَأَمْلَأَنَّ"
+],
+"after": [
+"مِنَ",
+"ٱلْجِنَّةِ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001797",
 "witness": "tanzil-uthmani-1.1",
 "surah": 11,
@@ -42782,6 +44069,54 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003686",
+"witness": "tanzil-uthmani-1.1",
+"surah": 12,
+"ayah": 2,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+22,
+32
+],
+"surface": "قُرْءَٰنًا",
+"before": [
+"إِنَّآ",
+"أَنزَلْنَـٰهُ"
+],
+"after": [
+"عَرَبِيًّا",
+"لَّعَلَّكُمْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
+"id": "QM003687",
+"witness": "tanzil-uthmani-1.1",
+"surah": 12,
+"ayah": 3,
+"token_start": 9,
+"token_count": 1,
+"scalars": [
+80,
+92
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"إِلَيْكَ",
+"هَـٰذَا"
+],
+"after": [
+"وَإِن",
+"كُنتَ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -44959,6 +46294,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003688",
+"witness": "tanzil-uthmani-1.1",
+"surah": 13,
+"ayah": 18,
+"token_start": 26,
+"token_count": 1,
+"scalars": [
+231,
+240
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ٱلْحِسَابِ",
+"وَمَأْوَىٰهُمْ"
+],
+"after": [
+"ۖ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001886",
 "witness": "tanzil-uthmani-1.1",
 "surah": 13,
@@ -45004,6 +46363,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003689",
+"witness": "tanzil-uthmani-1.1",
+"surah": 13,
+"ayah": 23,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+16
+],
+"surface": "عَدْنٍ",
+"before": [
+"جَنَّـٰتُ"
+],
+"after": [
+"يَدْخُلُونَهَا",
+"وَمَن"
+],
+"kind": "named",
+"entity": "adn",
 "basis": "distinctive form"
 },
 {
@@ -45146,6 +46528,30 @@
 "kind": "named",
 "entity": "allah",
 "basis": "distinctive form"
+},
+{
+"id": "QM003690",
+"witness": "tanzil-uthmani-1.1",
+"surah": 13,
+"ayah": 31,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+13,
+23
+],
+"surface": "قُرْءَانًا",
+"before": [
+"وَلَوْ",
+"أَنَّ"
+],
+"after": [
+"سُيِّرَتْ",
+"بِهِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM001894",
@@ -45959,6 +47365,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003691",
+"witness": "tanzil-uthmani-1.1",
+"surah": 14,
+"ayah": 16,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+17,
+26
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"مِّن",
+"وَرَآئِهِۦ"
+],
+"after": [
+"وَيُسْقَىٰ",
+"مِن"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM001928",
 "witness": "tanzil-uthmani-1.1",
 "surah": 14,
@@ -46241,6 +47671,27 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003692",
+"witness": "tanzil-uthmani-1.1",
+"surah": 14,
+"ayah": 29,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+9
+],
+"surface": "جَهَنَّمَ",
+"before": [],
+"after": [
+"يَصْلَوْنَهَا",
+"ۖ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -46598,6 +48049,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003693",
+"witness": "tanzil-uthmani-1.1",
+"surah": 15,
+"ayah": 1,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+36,
+47
+],
+"surface": "وَقُرْءَانٍ",
+"before": [
+"ءَايَـٰتُ",
+"ٱلْكِتَـٰبِ"
+],
+"after": [
+"مُّبِينٍ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM001955",
 "witness": "tanzil-uthmani-1.1",
 "surah": 15,
@@ -46641,6 +48115,29 @@
 ],
 "kind": "named",
 "entity": "iblis",
+"basis": "distinctive form"
+},
+{
+"id": "QM003694",
+"witness": "tanzil-uthmani-1.1",
+"surah": 15,
+"ayah": 43,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+8,
+17
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وَإِنَّ"
+],
+"after": [
+"لَمَوْعِدُهُمْ",
+"أَجْمَعِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -46779,6 +48276,52 @@
 "kind": "named",
 "entity": "hijr",
 "basis": "the English witness names the entity in this verse"
+},
+{
+"id": "QM003695",
+"witness": "tanzil-uthmani-1.1",
+"surah": 15,
+"ayah": 87,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+49,
+63
+],
+"surface": "وَٱلْقُرْءَانَ",
+"before": [
+"مِّنَ",
+"ٱلْمَثَانِى"
+],
+"after": [
+"ٱلْعَظِيمَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003696",
+"witness": "tanzil-uthmani-1.1",
+"surah": 15,
+"ayah": 91,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+32
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"ٱلَّذِينَ",
+"جَعَلُوا۟"
+],
+"after": [
+"عِضِينَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
 },
 {
 "id": "QM001963",
@@ -47014,6 +48557,53 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003697",
+"witness": "tanzil-uthmani-1.1",
+"surah": 16,
+"ayah": 29,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+24,
+33
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فَٱدْخُلُوٓا۟",
+"أَبْوَٰبَ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003698",
+"witness": "tanzil-uthmani-1.1",
+"surah": 16,
+"ayah": 31,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+16
+],
+"surface": "عَدْنٍ",
+"before": [
+"جَنَّـٰتُ"
+],
+"after": [
+"يَدْخُلُونَهَا",
+"تَجْرِى"
+],
+"kind": "named",
+"entity": "adn",
 "basis": "distinctive form"
 },
 {
@@ -48276,6 +49866,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003699",
+"witness": "tanzil-uthmani-1.1",
+"surah": 16,
+"ayah": 98,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+17,
+29
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"فَإِذَا",
+"قَرَأْتَ"
+],
+"after": [
+"فَٱسْتَعِذْ",
+"بِٱللَّهِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002027",
 "witness": "tanzil-uthmani-1.1",
 "surah": 16,
@@ -48968,6 +50582,54 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003700",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 8,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+74,
+83
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ۘ",
+"وَجَعَلْنَا"
+],
+"after": [
+"لِلْكَـٰفِرِينَ",
+"حَصِيرًا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003701",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 9,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+14,
+26
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"إِنَّ",
+"هَـٰذَا"
+],
+"after": [
+"يَهْدِى",
+"لِلَّتِى"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002056",
 "witness": "tanzil-uthmani-1.1",
 "surah": 17,
@@ -48989,6 +50651,30 @@
 ],
 "kind": "named",
 "entity": "nuh",
+"basis": "distinctive form"
+},
+{
+"id": "QM003702",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 18,
+"token_start": 14,
+"token_count": 1,
+"scalars": [
+106,
+115
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"جَعَلْنَا",
+"لَهُۥ"
+],
+"after": [
+"يَصْلَىٰهَا",
+"مَذْمُومًا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -49064,6 +50750,102 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003703",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 39,
+"token_start": 16,
+"token_count": 1,
+"scalars": [
+123,
+132
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فَتُلْقَىٰ",
+"فِى"
+],
+"after": [
+"مَلُومًا",
+"مَّدْحُورًا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003704",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 41,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+32,
+44
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"فِى",
+"هَـٰذَا"
+],
+"after": [
+"لِيَذَّكَّرُوا۟",
+"وَمَا"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003705",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 45,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+17,
+29
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَإِذَا",
+"قَرَأْتَ"
+],
+"after": [
+"جَعَلْنَا",
+"بَيْنَكَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003706",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 46,
+"token_start": 14,
+"token_count": 1,
+"scalars": [
+116,
+128
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"رَبَّكَ",
+"فِى"
+],
+"after": [
+"وَحْدَهُۥ",
+"وَلَّوْا۟"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002060",
 "witness": "tanzil-uthmani-1.1",
 "surah": 17,
@@ -49132,6 +50914,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003707",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 60,
+"token_start": 19,
+"token_count": 1,
+"scalars": [
+164,
+176
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"ٱلْمَلْعُونَةَ",
+"فِى"
+],
+"after": [
+"ۚ",
+"وَنُخَوِّفُهُمْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002063",
 "witness": "tanzil-uthmani-1.1",
 "surah": 17,
@@ -49180,6 +50986,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003708",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 63,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+46,
+55
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"مِنْهُمْ",
+"فَإِنَّ"
+],
+"after": [
+"جَزَآؤُكُمْ",
+"جَزَآءً"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002065",
 "witness": "tanzil-uthmani-1.1",
 "surah": 17,
@@ -49201,6 +51031,78 @@
 ],
 "kind": "named",
 "entity": "adam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003709",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 82,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+17,
+29
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"وَنُنَزِّلُ",
+"مِنَ"
+],
+"after": [
+"مَا",
+"هُوَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003710",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 88,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+83,
+95
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"بِمِثْلِ",
+"هَـٰذَا"
+],
+"after": [
+"لَا",
+"يَأْتُونَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003711",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 89,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+42,
+54
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"فِى",
+"هَـٰذَا"
+],
+"after": [
+"مِن",
+"كُلِّ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -49297,6 +51199,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003712",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 97,
+"token_start": 25,
+"token_count": 1,
+"scalars": [
+203,
+212
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ۖ",
+"مَّأْوَىٰهُمْ"
+],
+"after": [
+"ۖ",
+"كُلَّمَا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -49466,6 +51392,27 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003713",
+"witness": "tanzil-uthmani-1.1",
+"surah": 17,
+"ayah": 106,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+12
+],
+"surface": "وَقُرْءَانًا",
+"before": [],
+"after": [
+"فَرَقْنَـٰهُ",
+"لِتَقْرَأَهُۥ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM002077",
 "witness": "tanzil-uthmani-1.1",
 "surah": 17,
@@ -49557,6 +51504,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003714",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 9,
+"token_start": 3,
+"token_count": 2,
+"scalars": [
+20,
+40
+],
+"surface": "أَصْحَـٰبَ ٱلْكَهْفِ",
+"before": [
+"حَسِبْتَ",
+"أَنَّ"
+],
+"after": [
+"وَٱلرَّقِيمِ",
+"كَانُوا۟"
+],
+"kind": "named",
+"entity": "ashab-al-kahf",
 "basis": "distinctive form"
 },
 {
@@ -49723,6 +51694,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003715",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 31,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+31,
+37
+],
+"surface": "عَدْنٍ",
+"before": [
+"لَهُمْ",
+"جَنَّـٰتُ"
+],
+"after": [
+"تَجْرِى",
+"مِن"
+],
+"kind": "named",
+"entity": "adn",
 "basis": "distinctive form"
 },
 {
@@ -49918,6 +51913,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003716",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 54,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+32,
+44
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"فِى",
+"هَـٰذَا"
+],
+"after": [
+"لِلنَّاسِ",
+"مِن"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002096",
 "witness": "tanzil-uthmani-1.1",
 "surah": 18,
@@ -50106,6 +52125,100 @@
 ],
 "kind": "named",
 "entity": "majuj",
+"basis": "distinctive form"
+},
+{
+"id": "QM003717",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 100,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+12,
+21
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وَعَرَضْنَا"
+],
+"after": [
+"يَوْمَئِذٍ",
+"لِّلْكَـٰفِرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003718",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 102,
+"token_start": 12,
+"token_count": 1,
+"scalars": [
+105,
+114
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"إِنَّآ",
+"أَعْتَدْنَا"
+],
+"after": [
+"لِلْكَـٰفِرِينَ",
+"نُزُلًا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003719",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 106,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+21,
+30
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ذَٰلِكَ",
+"جَزَآؤُهُمْ"
+],
+"after": [
+"بِمَا",
+"كَفَرُوا۟"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003720",
+"witness": "tanzil-uthmani-1.1",
+"surah": 18,
+"ayah": 107,
+"token_start": 8,
+"token_count": 1,
+"scalars": [
+80,
+93
+],
+"surface": "ٱلْفِرْدَوْسِ",
+"before": [
+"لَهُمْ",
+"جَنَّـٰتُ"
+],
+"after": [
+"نُزُلًا"
+],
+"kind": "named",
+"entity": "firdaws",
 "basis": "distinctive form"
 },
 {
@@ -50794,6 +52907,52 @@
 "note": "The verse says Israil, beside Ibrahim. The English witness glosses the name as Jacob."
 },
 {
+"id": "QM003721",
+"witness": "tanzil-uthmani-1.1",
+"surah": 19,
+"ayah": 61,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+16
+],
+"surface": "عَدْنٍ",
+"before": [
+"جَنَّـٰتِ"
+],
+"after": [
+"ٱلَّتِى",
+"وَعَدَ"
+],
+"kind": "named",
+"entity": "adn",
+"basis": "distinctive form"
+},
+{
+"id": "QM003722",
+"witness": "tanzil-uthmani-1.1",
+"surah": 19,
+"ayah": 68,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+78,
+87
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"لَنُحْضِرَنَّهُمْ",
+"حَوْلَ"
+],
+"after": [
+"جِثِيًّا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002133",
 "witness": "tanzil-uthmani-1.1",
 "surah": 19,
@@ -50838,6 +52997,52 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003723",
+"witness": "tanzil-uthmani-1.1",
+"surah": 19,
+"ayah": 86,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+32,
+41
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ٱلْمُجْرِمِينَ",
+"إِلَىٰ"
+],
+"after": [
+"وِرْدًا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003724",
+"witness": "tanzil-uthmani-1.1",
+"surah": 20,
+"ayah": 2,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+25,
+37
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"أَنزَلْنَا",
+"عَلَيْكَ"
+],
+"after": [
+"لِتَشْقَىٰٓ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -51374,6 +53579,53 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003725",
+"witness": "tanzil-uthmani-1.1",
+"surah": 20,
+"ayah": 74,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+53,
+62
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فَإِنَّ",
+"لَهُۥ"
+],
+"after": [
+"لَا",
+"يَمُوتُ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003726",
+"witness": "tanzil-uthmani-1.1",
+"surah": 20,
+"ayah": 76,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+16
+],
+"surface": "عَدْنٍ",
+"before": [
+"جَنَّـٰتُ"
+],
+"after": [
+"تَجْرِى",
+"مِن"
+],
+"kind": "named",
+"entity": "adn",
+"basis": "distinctive form"
+},
+{
 "id": "QM002159",
 "witness": "tanzil-uthmani-1.1",
 "surah": 20,
@@ -51735,6 +53987,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003727",
+"witness": "tanzil-uthmani-1.1",
+"surah": 20,
+"ayah": 113,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+26,
+36
+],
+"surface": "قُرْءَانًا",
+"before": [
+"وَكَذَٰلِكَ",
+"أَنزَلْنَـٰهُ"
+],
+"after": [
+"عَرَبِيًّا",
+"وَصَرَّفْنَا"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM002174",
 "witness": "tanzil-uthmani-1.1",
 "surah": 20,
@@ -51755,6 +54031,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003728",
+"witness": "tanzil-uthmani-1.1",
+"surah": 20,
+"ayah": 114,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+56,
+70
+],
+"surface": "بِٱلْقُرْءَانِ",
+"before": [
+"وَلَا",
+"تَعْجَلْ"
+],
+"after": [
+"مِن",
+"قَبْلِ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -51945,6 +54245,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003729",
+"witness": "tanzil-uthmani-1.1",
+"surah": 21,
+"ayah": 29,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+75,
+84
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فَذَٰلِكَ",
+"نَجْزِيهِ"
+],
+"after": [
+"ۚ",
+"كَذَٰلِكَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -52603,6 +54927,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003730",
+"witness": "tanzil-uthmani-1.1",
+"surah": 21,
+"ayah": 98,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+53,
+62
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ٱللَّهِ",
+"حَصَبُ"
+],
+"after": [
+"أَنتُمْ",
+"لَهَا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -54722,6 +57070,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003731",
+"witness": "tanzil-uthmani-1.1",
+"surah": 23,
+"ayah": 11,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+33
+],
+"surface": "ٱلْفِرْدَوْسَ",
+"before": [
+"ٱلَّذِينَ",
+"يَرِثُونَ"
+],
+"after": [
+"هُمْ",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "firdaws",
+"basis": "distinctive form"
+},
+{
 "id": "QM002301",
 "witness": "tanzil-uthmani-1.1",
 "surah": 23,
@@ -55171,6 +57543,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003732",
+"witness": "tanzil-uthmani-1.1",
+"surah": 23,
+"ayah": 103,
+"token_start": 8,
+"token_count": 1,
+"scalars": [
+82,
+91
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"أَنفُسَهُمْ",
+"فِى"
+],
+"after": [
+"خَـٰلِدُونَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -55719,6 +58114,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003733",
+"witness": "tanzil-uthmani-1.1",
+"surah": 24,
+"ayah": 22,
+"token_start": 11,
+"token_count": 1,
+"scalars": [
+107,
+125
+],
+"surface": "وَٱلْمُهَـٰجِرِينَ",
+"before": [
+"ٱلْقُرْبَىٰ",
+"وَٱلْمَسَـٰكِينَ"
+],
+"after": [
+"فِى",
+"سَبِيلِ"
+],
+"kind": "named",
+"entity": "muhajirun",
 "basis": "distinctive form"
 },
 {
@@ -57151,6 +59570,77 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003734",
+"witness": "tanzil-uthmani-1.1",
+"surah": 25,
+"ayah": 30,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+63,
+75
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"ٱتَّخَذُوا۟",
+"هَـٰذَا"
+],
+"after": [
+"مَهْجُورًا"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003735",
+"witness": "tanzil-uthmani-1.1",
+"surah": 25,
+"ayah": 32,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+53,
+65
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"نُزِّلَ",
+"عَلَيْهِ"
+],
+"after": [
+"جُمْلَةً",
+"وَٰحِدَةً"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003736",
+"witness": "tanzil-uthmani-1.1",
+"surah": 25,
+"ayah": 34,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+48,
+57
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وُجُوهِهِمْ",
+"إِلَىٰ"
+],
+"after": [
+"أُو۟لَـٰٓئِكَ",
+"شَرٌّ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002403",
 "witness": "tanzil-uthmani-1.1",
 "surah": 25,
@@ -57333,6 +59823,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003737",
+"witness": "tanzil-uthmani-1.1",
+"surah": 25,
+"ayah": 65,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+55,
+64
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"عَنَّا",
+"عَذَابَ"
+],
+"after": [
+"ۖ",
+"إِنَّ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -58526,6 +61040,54 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003738",
+"witness": "tanzil-uthmani-1.1",
+"surah": 27,
+"ayah": 1,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+23,
+35
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"تِلْكَ",
+"ءَايَـٰتُ"
+],
+"after": [
+"وَكِتَابٍ",
+"مُّبِينٍ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003739",
+"witness": "tanzil-uthmani-1.1",
+"surah": 27,
+"ayah": 6,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+21,
+33
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَإِنَّكَ",
+"لَتُلَقَّى"
+],
+"after": [
+"مِن",
+"لَّدُنْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002463",
 "witness": "tanzil-uthmani-1.1",
 "surah": 27,
@@ -59500,6 +62062,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003740",
+"witness": "tanzil-uthmani-1.1",
+"surah": 27,
+"ayah": 76,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+14,
+26
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"إِنَّ",
+"هَـٰذَا"
+],
+"after": [
+"يَقُصُّ",
+"عَلَىٰ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002503",
 "witness": "tanzil-uthmani-1.1",
 "surah": 27,
@@ -59593,6 +62179,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003741",
+"witness": "tanzil-uthmani-1.1",
+"surah": 27,
+"ayah": 92,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+18,
+30
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَأَنْ",
+"أَتْلُوَا۟"
+],
+"after": [
+"ۖ",
+"فَمَنِ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -61103,6 +63713,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003742",
+"witness": "tanzil-uthmani-1.1",
+"surah": 28,
+"ayah": 85,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+30,
+42
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"فَرَضَ",
+"عَلَيْكَ"
+],
+"after": [
+"لَرَآدُّكَ",
+"إِلَىٰ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002570",
 "witness": "tanzil-uthmani-1.1",
 "surah": 28,
@@ -62308,6 +64942,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003743",
+"witness": "tanzil-uthmani-1.1",
+"surah": 29,
+"ayah": 54,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+39,
+48
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"بِٱلْعَذَابِ",
+"وَإِنَّ"
+],
+"after": [
+"لَمُحِيطَةٌۢ",
+"بِٱلْكَـٰفِرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002621",
 "witness": "tanzil-uthmani-1.1",
 "surah": 29,
@@ -62517,6 +65175,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003744",
+"witness": "tanzil-uthmani-1.1",
+"surah": 29,
+"ayah": 68,
+"token_start": 15,
+"token_count": 1,
+"scalars": [
+113,
+122
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"أَلَيْسَ",
+"فِى"
+],
+"after": [
+"مَثْوًى",
+"لِّلْكَـٰفِرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -63076,6 +65758,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003745",
+"witness": "tanzil-uthmani-1.1",
+"surah": 30,
+"ayah": 58,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+41,
+53
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"فِى",
+"هَـٰذَا"
+],
+"after": [
+"مِن",
+"كُلِّ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -63959,6 +66665,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003746",
+"witness": "tanzil-uthmani-1.1",
+"surah": 32,
+"ayah": 13,
+"token_start": 11,
+"token_count": 1,
+"scalars": [
+100,
+109
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"مِنِّى",
+"لَأَمْلَأَنَّ"
+],
+"after": [
+"مِنَ",
+"ٱلْجِنَّةِ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002691",
 "witness": "tanzil-uthmani-1.1",
 "surah": 32,
@@ -64240,6 +66970,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003747",
+"witness": "tanzil-uthmani-1.1",
+"surah": 33,
+"ayah": 6,
+"token_start": 19,
+"token_count": 1,
+"scalars": [
+185,
+203
+],
+"surface": "وَٱلْمُهَـٰجِرِينَ",
+"before": [
+"مِنَ",
+"ٱلْمُؤْمِنِينَ"
+],
+"after": [
+"إِلَّآ",
+"أَن"
+],
+"kind": "named",
+"entity": "muhajirun",
 "basis": "distinctive form"
 },
 {
@@ -64645,6 +67399,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003748",
+"witness": "tanzil-uthmani-1.1",
+"surah": 33,
+"ayah": 20,
+"token_start": 13,
+"token_count": 1,
+"scalars": [
+108,
+120
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"بَادُونَ",
+"فِى"
+],
+"after": [
+"يَسْـَٔلُونَ",
+"عَنْ"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -66622,6 +69400,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003749",
+"witness": "tanzil-uthmani-1.1",
+"surah": 34,
+"ayah": 31,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+52,
+64
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"نُّؤْمِنَ",
+"بِهَـٰذَا"
+],
+"after": [
+"وَلَا",
+"بِٱلَّذِى"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002803",
 "witness": "tanzil-uthmani-1.1",
 "surah": 34,
@@ -67307,6 +70109,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003750",
+"witness": "tanzil-uthmani-1.1",
+"surah": 35,
+"ayah": 33,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+16
+],
+"surface": "عَدْنٍ",
+"before": [
+"جَنَّـٰتُ"
+],
+"after": [
+"يَدْخُلُونَهَا",
+"يُحَلَّوْنَ"
+],
+"kind": "named",
+"entity": "adn",
+"basis": "distinctive form"
+},
+{
 "id": "QM002832",
 "witness": "tanzil-uthmani-1.1",
 "surah": 35,
@@ -67328,6 +70153,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003751",
+"witness": "tanzil-uthmani-1.1",
+"surah": 35,
+"ayah": 36,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+35,
+44
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"لَهُمْ",
+"نَارُ"
+],
+"after": [
+"لَا",
+"يُقْضَىٰ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -67544,6 +70393,26 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003752",
+"witness": "tanzil-uthmani-1.1",
+"surah": 36,
+"ayah": 2,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+14
+],
+"surface": "وَٱلْقُرْءَانِ",
+"before": [],
+"after": [
+"ٱلْحَكِيمِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002842",
 "witness": "tanzil-uthmani-1.1",
 "surah": 36,
@@ -67614,6 +70483,52 @@
 "kind": "named",
 "entity": "adam",
 "basis": "distinctive form"
+},
+{
+"id": "QM003753",
+"witness": "tanzil-uthmani-1.1",
+"surah": 36,
+"ayah": 63,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+19
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"هَـٰذِهِۦ"
+],
+"after": [
+"ٱلَّتِى",
+"كُنتُمْ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003754",
+"witness": "tanzil-uthmani-1.1",
+"surah": 36,
+"ayah": 69,
+"token_start": 11,
+"token_count": 1,
+"scalars": [
+79,
+90
+],
+"surface": "وَقُرْءَانٌ",
+"before": [
+"إِلَّا",
+"ذِكْرٌ"
+],
+"after": [
+"مُّبِينٌ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM002845",
@@ -68342,6 +71257,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003755",
+"witness": "tanzil-uthmani-1.1",
+"surah": 38,
+"ayah": 1,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+5,
+19
+],
+"surface": "وَٱلْقُرْءَانِ",
+"before": [
+"صٓ",
+"ۚ"
+],
+"after": [
+"ذِى",
+"ٱلذِّكْرِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM002877",
 "witness": "tanzil-uthmani-1.1",
 "surah": 38,
@@ -68862,6 +71801,50 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003756",
+"witness": "tanzil-uthmani-1.1",
+"surah": 38,
+"ayah": 50,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+16
+],
+"surface": "عَدْنٍ",
+"before": [
+"جَنَّـٰتِ"
+],
+"after": [
+"مُّفَتَّحَةً",
+"لَّهُمُ"
+],
+"kind": "named",
+"entity": "adn",
+"basis": "distinctive form"
+},
+{
+"id": "QM003757",
+"witness": "tanzil-uthmani-1.1",
+"surah": 38,
+"ayah": 56,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+9
+],
+"surface": "جَهَنَّمَ",
+"before": [],
+"after": [
+"يَصْلَوْنَهَا",
+"فَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002899",
 "witness": "tanzil-uthmani-1.1",
 "surah": 38,
@@ -68929,6 +71912,29 @@
 ],
 "kind": "named",
 "entity": "iblis",
+"basis": "distinctive form"
+},
+{
+"id": "QM003758",
+"witness": "tanzil-uthmani-1.1",
+"surah": 38,
+"ayah": 85,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+14,
+23
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"لَأَمْلَأَنَّ"
+],
+"after": [
+"مِنكَ",
+"وَمِمَّن"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -69573,6 +72579,51 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003759",
+"witness": "tanzil-uthmani-1.1",
+"surah": 39,
+"ayah": 27,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+41,
+53
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"فِى",
+"هَـٰذَا"
+],
+"after": [
+"مِن",
+"كُلِّ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003760",
+"witness": "tanzil-uthmani-1.1",
+"surah": 39,
+"ayah": 28,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+10
+],
+"surface": "قُرْءَانًا",
+"before": [],
+"after": [
+"عَرَبِيًّا",
+"غَيْرَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM002929",
 "witness": "tanzil-uthmani-1.1",
 "surah": 39,
@@ -69641,6 +72692,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003761",
+"witness": "tanzil-uthmani-1.1",
+"surah": 39,
+"ayah": 32,
+"token_start": 14,
+"token_count": 1,
+"scalars": [
+99,
+108
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"أَلَيْسَ",
+"فِى"
+],
+"after": [
+"مَثْوًى",
+"لِّلْكَـٰفِرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -70141,6 +73216,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003762",
+"witness": "tanzil-uthmani-1.1",
+"surah": 39,
+"ayah": 60,
+"token_start": 12,
+"token_count": 1,
+"scalars": [
+102,
+111
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"أَلَيْسَ",
+"فِى"
+],
+"after": [
+"مَثْوًى",
+"لِّلْمُتَكَبِّرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002953",
 "witness": "tanzil-uthmani-1.1",
 "surah": 39,
@@ -70304,6 +73403,54 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003763",
+"witness": "tanzil-uthmani-1.1",
+"surah": 39,
+"ayah": 71,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+36,
+45
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"كَفَرُوٓا۟",
+"إِلَىٰ"
+],
+"after": [
+"زُمَرًا",
+"ۖ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003764",
+"witness": "tanzil-uthmani-1.1",
+"surah": 39,
+"ayah": 72,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+28,
+37
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ٱدْخُلُوٓا۟",
+"أَبْوَٰبَ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM002960",
 "witness": "tanzil-uthmani-1.1",
 "surah": 39,
@@ -70421,6 +73568,30 @@
 ],
 "kind": "named",
 "entity": "nuh",
+"basis": "distinctive form"
+},
+{
+"id": "QM003765",
+"witness": "tanzil-uthmani-1.1",
+"surah": 40,
+"ayah": 8,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+34,
+40
+],
+"surface": "عَدْنٍ",
+"before": [
+"وَأَدْخِلْهُمْ",
+"جَنَّـٰتِ"
+],
+"after": [
+"ٱلَّتِى",
+"وَعَدتَّهُمْ"
+],
+"kind": "named",
+"entity": "adn",
 "basis": "distinctive form"
 },
 {
@@ -71591,6 +74762,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003766",
+"witness": "tanzil-uthmani-1.1",
+"surah": 40,
+"ayah": 49,
+"token_start": 5,
+"token_count": 1,
+"scalars": [
+42,
+51
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ٱلنَّارِ",
+"لِخَزَنَةِ"
+],
+"after": [
+"ٱدْعُوا۟",
+"رَبَّكُمْ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003014",
 "witness": "tanzil-uthmani-1.1",
 "surah": 40,
@@ -71707,6 +74902,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003767",
+"witness": "tanzil-uthmani-1.1",
+"surah": 40,
+"ayah": 60,
+"token_start": 12,
+"token_count": 1,
+"scalars": [
+111,
+120
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"عِبَادَتِى",
+"سَيَدْخُلُونَ"
+],
+"after": [
+"دَاخِرِينَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -71989,6 +75207,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003768",
+"witness": "tanzil-uthmani-1.1",
+"surah": 40,
+"ayah": 76,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+22,
+31
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"ٱدْخُلُوٓا۟",
+"أَبْوَٰبَ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَا"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003031",
 "witness": "tanzil-uthmani-1.1",
 "surah": 40,
@@ -72151,6 +75393,30 @@
 "kind": "named",
 "entity": "allah",
 "basis": "distinctive form"
+},
+{
+"id": "QM003769",
+"witness": "tanzil-uthmani-1.1",
+"surah": 41,
+"ayah": 3,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+32,
+42
+],
+"surface": "قُرْءَانًا",
+"before": [
+"فُصِّلَتْ",
+"ءَايَـٰتُهُۥ"
+],
+"after": [
+"عَرَبِيًّا",
+"لِّقَوْمٍ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM003038",
@@ -72363,6 +75629,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003770",
+"witness": "tanzil-uthmani-1.1",
+"surah": 41,
+"ayah": 26,
+"token_start": 6,
+"token_count": 1,
+"scalars": [
+54,
+66
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"تَسْمَعُوا۟",
+"لِهَـٰذَا"
+],
+"after": [
+"وَٱلْغَوْا۟",
+"فِيهِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003047",
 "witness": "tanzil-uthmani-1.1",
 "surah": 41,
@@ -72483,6 +75773,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003771",
+"witness": "tanzil-uthmani-1.1",
+"surah": 41,
+"ayah": 44,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+30
+],
+"surface": "قُرْءَانًا",
+"before": [
+"وَلَوْ",
+"جَعَلْنَـٰهُ"
+],
+"after": [
+"أَعْجَمِيًّا",
+"لَّقَالُوا۟"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM003052",
 "witness": "tanzil-uthmani-1.1",
 "surah": 41,
@@ -72601,6 +75915,30 @@
 "kind": "named",
 "entity": "allah",
 "basis": "distinctive form"
+},
+{
+"id": "QM003772",
+"witness": "tanzil-uthmani-1.1",
+"surah": 42,
+"ayah": 7,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+34,
+44
+],
+"surface": "قُرْءَانًا",
+"before": [
+"أَوْحَيْنَآ",
+"إِلَيْكَ"
+],
+"after": [
+"عَرَبِيًّا",
+"لِّتُنذِرَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM003057",
@@ -73385,6 +76723,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003773",
+"witness": "tanzil-uthmani-1.1",
+"surah": 43,
+"ayah": 3,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+30
+],
+"surface": "قُرْءَٰنًا",
+"before": [
+"إِنَّا",
+"جَعَلْنَـٰهُ"
+],
+"after": [
+"عَرَبِيًّا",
+"لَّعَلَّكُمْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM003090",
 "witness": "tanzil-uthmani-1.1",
 "surah": 43,
@@ -73406,6 +76768,30 @@
 ],
 "kind": "named",
 "entity": "ibrahim",
+"basis": "distinctive form"
+},
+{
+"id": "QM003774",
+"witness": "tanzil-uthmani-1.1",
+"surah": 43,
+"ayah": 31,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+35,
+47
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"نُزِّلَ",
+"هَـٰذَا"
+],
+"after": [
+"عَلَىٰ",
+"رَجُلٍ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -73616,6 +77002,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003775",
+"witness": "tanzil-uthmani-1.1",
+"surah": 43,
+"ayah": 74,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+33,
+42
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فِى",
+"عَذَابِ"
+],
+"after": [
+"خَـٰلِدُونَ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -73950,6 +77359,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003776",
+"witness": "tanzil-uthmani-1.1",
+"surah": 45,
+"ayah": 10,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+18,
+27
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"مِّن",
+"وَرَآئِهِمْ"
+],
+"after": [
+"ۖ",
+"وَلَا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -74688,6 +78121,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003777",
+"witness": "tanzil-uthmani-1.1",
+"surah": 46,
+"ayah": 29,
+"token_start": 7,
+"token_count": 1,
+"scalars": [
+64,
+76
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"ٱلْجِنِّ",
+"يَسْتَمِعُونَ"
+],
+"after": [
+"فَلَمَّا",
+"حَضَرُوهُ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003145",
 "witness": "tanzil-uthmani-1.1",
 "surah": 46,
@@ -75140,6 +78597,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003778",
+"witness": "tanzil-uthmani-1.1",
+"surah": 47,
+"ayah": 24,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+23,
+35
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"أَفَلَا",
+"يَتَدَبَّرُونَ"
+],
+"after": [
+"أَمْ",
+"عَلَىٰ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -75620,6 +79101,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003779",
+"witness": "tanzil-uthmani-1.1",
+"surah": 48,
+"ayah": 6,
+"token_start": 20,
+"token_count": 1,
+"scalars": [
+218,
+227
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"وَأَعَدَّ",
+"لَهُمْ"
+],
+"after": [
+"ۖ",
+"وَسَآءَتْ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003184",
 "witness": "tanzil-uthmani-1.1",
 "surah": 48,
@@ -75757,6 +79262,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003780",
+"witness": "tanzil-uthmani-1.1",
+"surah": 48,
+"ayah": 11,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+36,
+48
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"ٱلْمُخَلَّفُونَ",
+"مِنَ"
+],
+"after": [
+"شَغَلَتْنَآ",
+"أَمْوَٰلُنَا"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -75922,6 +79451,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003781",
+"witness": "tanzil-uthmani-1.1",
+"surah": 48,
+"ayah": 16,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+27,
+39
+],
+"surface": "ٱلْأَعْرَابِ",
+"before": [
+"لِّلْمُخَلَّفِينَ",
+"مِنَ"
+],
+"after": [
+"سَتُدْعَوْنَ",
+"إِلَىٰ"
+],
+"kind": "named",
+"entity": "arab",
 "basis": "distinctive form"
 },
 {
@@ -76926,6 +80479,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003782",
+"witness": "tanzil-uthmani-1.1",
+"surah": 49,
+"ayah": 14,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+10,
+22
+],
+"surface": "ٱلْأَعْرَابُ",
+"before": [
+"۞",
+"قَالَتِ"
+],
+"after": [
+"ءَامَنَّا",
+"ۖ"
+],
+"kind": "named",
+"entity": "arab",
+"basis": "distinctive form"
+},
+{
 "id": "QM003239",
 "witness": "tanzil-uthmani-1.1",
 "surah": 49,
@@ -77165,6 +80742,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003783",
+"witness": "tanzil-uthmani-1.1",
+"surah": 50,
+"ayah": 1,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+5,
+19
+],
+"surface": "وَٱلْقُرْءَانِ",
+"before": [
+"قٓ",
+"ۚ"
+],
+"after": [
+"ٱلْمَجِيدِ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003249",
 "witness": "tanzil-uthmani-1.1",
 "surah": 50,
@@ -77345,6 +80945,30 @@
 "basis": "the English witness names the entity in this verse"
 },
 {
+"id": "QM003784",
+"witness": "tanzil-uthmani-1.1",
+"surah": 50,
+"ayah": 24,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+14,
+23
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"أَلْقِيَا",
+"فِى"
+],
+"after": [
+"كُلَّ",
+"كَفَّارٍ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003257",
 "witness": "tanzil-uthmani-1.1",
 "surah": 50,
@@ -77366,6 +80990,54 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003785",
+"witness": "tanzil-uthmani-1.1",
+"surah": 50,
+"ayah": 30,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+15,
+26
+],
+"surface": "لِجَهَنَّمَ",
+"before": [
+"يَوْمَ",
+"نَقُولُ"
+],
+"after": [
+"هَلِ",
+"ٱمْتَلَأْتِ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003786",
+"witness": "tanzil-uthmani-1.1",
+"surah": 50,
+"ayah": 45,
+"token_start": 11,
+"token_count": 1,
+"scalars": [
+82,
+96
+],
+"surface": "بِٱلْقُرْءَانِ",
+"before": [
+"ۖ",
+"فَذَكِّرْ"
+],
+"after": [
+"مَن",
+"يَخَافُ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -77594,6 +81266,29 @@
 "after": [],
 "kind": "named",
 "entity": "tur",
+"basis": "distinctive form"
+},
+{
+"id": "QM003787",
+"witness": "tanzil-uthmani-1.1",
+"surah": 52,
+"ayah": 13,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+31,
+40
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"إِلَىٰ",
+"نَارِ"
+],
+"after": [
+"دَعًّا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -77864,6 +81559,27 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003788",
+"witness": "tanzil-uthmani-1.1",
+"surah": 53,
+"ayah": 49,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+22,
+33
+],
+"surface": "ٱلشِّعْرَىٰ",
+"before": [
+"هُوَ",
+"رَبُّ"
+],
+"after": [],
+"kind": "named",
+"entity": "shira",
+"basis": "distinctive form"
+},
+{
 "id": "QM003280",
 "witness": "tanzil-uthmani-1.1",
 "surah": 53,
@@ -77928,6 +81644,26 @@
 ],
 "kind": "named",
 "entity": "nuh",
+"basis": "distinctive form"
+},
+{
+"id": "QM003789",
+"witness": "tanzil-uthmani-1.1",
+"surah": 53,
+"ayah": 53,
+"token_start": 0,
+"token_count": 1,
+"scalars": [
+0,
+17
+],
+"surface": "وَٱلْمُؤْتَفِكَةَ",
+"before": [],
+"after": [
+"أَهْوَىٰ"
+],
+"kind": "named",
+"entity": "mutafikat",
 "basis": "distinctive form"
 },
 {
@@ -78001,6 +81737,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003790",
+"witness": "tanzil-uthmani-1.1",
+"surah": 54,
+"ayah": 17,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+32
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَلَقَدْ",
+"يَسَّرْنَا"
+],
+"after": [
+"لِلذِّكْرِ",
+"فَهَلْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003286",
 "witness": "tanzil-uthmani-1.1",
 "surah": 54,
@@ -78024,6 +81784,30 @@
 "basis": "the English witness names the entity in this verse"
 },
 {
+"id": "QM003791",
+"witness": "tanzil-uthmani-1.1",
+"surah": 54,
+"ayah": 22,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+32
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَلَقَدْ",
+"يَسَّرْنَا"
+],
+"after": [
+"لِلذِّكْرِ",
+"فَهَلْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003287",
 "witness": "tanzil-uthmani-1.1",
 "surah": 54,
@@ -78043,6 +81827,30 @@
 ],
 "kind": "named",
 "entity": "thamud",
+"basis": "distinctive form"
+},
+{
+"id": "QM003792",
+"witness": "tanzil-uthmani-1.1",
+"surah": 54,
+"ayah": 32,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+32
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَلَقَدْ",
+"يَسَّرْنَا"
+],
+"after": [
+"لِلذِّكْرِ",
+"فَهَلْ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -78093,6 +81901,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003793",
+"witness": "tanzil-uthmani-1.1",
+"surah": 54,
+"ayah": 40,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+20,
+32
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"وَلَقَدْ",
+"يَسَّرْنَا"
+],
+"after": [
+"لِلذِّكْرِ",
+"فَهَلْ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003290",
 "witness": "tanzil-uthmani-1.1",
 "surah": 54,
@@ -78114,6 +81946,92 @@
 "kind": "title",
 "entity": "firawn",
 "basis": "distinctive form"
+},
+{
+"id": "QM003794",
+"witness": "tanzil-uthmani-1.1",
+"surah": 54,
+"ayah": 48,
+"token_start": 8,
+"token_count": 1,
+"scalars": [
+66,
+72
+],
+"surface": "سَقَرَ",
+"before": [
+"ذُوقُوا۟",
+"مَسَّ"
+],
+"after": [],
+"kind": "named",
+"entity": "saqar",
+"basis": "distinctive form"
+},
+{
+"id": "QM003795",
+"witness": "tanzil-uthmani-1.1",
+"surah": 55,
+"ayah": 2,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+8,
+20
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"عَلَّمَ"
+],
+"after": [],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
+"id": "QM003796",
+"witness": "tanzil-uthmani-1.1",
+"surah": 55,
+"ayah": 43,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+10,
+19
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"هَـٰذِهِۦ"
+],
+"after": [
+"ٱلَّتِى",
+"يُكَذِّبُ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003797",
+"witness": "tanzil-uthmani-1.1",
+"surah": 56,
+"ayah": 77,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+9,
+20
+],
+"surface": "لَقُرْءَانٌ",
+"before": [
+"إِنَّهُۥ"
+],
+"after": [
+"كَرِيمٌ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM003291",
@@ -79384,6 +83302,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003798",
+"witness": "tanzil-uthmani-1.1",
+"surah": 58,
+"ayah": 8,
+"token_start": 35,
+"token_count": 1,
+"scalars": [
+307,
+316
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ۚ",
+"حَسْبُهُمْ"
+],
+"after": [
+"يَصْلَوْنَهَا",
+"ۖ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003344",
 "witness": "tanzil-uthmani-1.1",
 "surah": 58,
@@ -80317,6 +84259,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003799",
+"witness": "tanzil-uthmani-1.1",
+"surah": 59,
+"ayah": 8,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+15,
+31
+],
+"surface": "ٱلْمُهَـٰجِرِينَ",
+"before": [
+"لِلْفُقَرَآءِ"
+],
+"after": [
+"ٱلَّذِينَ",
+"أُخْرِجُوا۟"
+],
+"kind": "named",
+"entity": "muhajirun",
+"basis": "distinctive form"
+},
+{
 "id": "QM003383",
 "witness": "tanzil-uthmani-1.1",
 "surah": 59,
@@ -80530,6 +84495,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003800",
+"witness": "tanzil-uthmani-1.1",
+"surah": 59,
+"ayah": 21,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+24,
+36
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"أَنزَلْنَا",
+"هَـٰذَا"
+],
+"after": [
+"عَلَىٰ",
+"جَبَلٍ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -81653,6 +85642,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003801",
+"witness": "tanzil-uthmani-1.1",
+"surah": 61,
+"ayah": 12,
+"token_start": 13,
+"token_count": 1,
+"scalars": [
+126,
+132
+],
+"surface": "عَدْنٍ",
+"before": [
+"فِى",
+"جَنَّـٰتِ"
+],
+"after": [
+"ۚ",
+"ذَٰلِكَ"
+],
+"kind": "named",
+"entity": "adn",
 "basis": "distinctive form"
 },
 {
@@ -83827,6 +87840,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003802",
+"witness": "tanzil-uthmani-1.1",
+"surah": 66,
+"ayah": 9,
+"token_start": 9,
+"token_count": 1,
+"scalars": [
+103,
+112
+],
+"surface": "جَهَنَّمُ",
+"before": [
+"ۚ",
+"وَمَأْوَىٰهُمْ"
+],
+"after": [
+"ۖ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003530",
 "witness": "tanzil-uthmani-1.1",
 "surah": 66,
@@ -84059,6 +88096,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003803",
+"witness": "tanzil-uthmani-1.1",
+"surah": 67,
+"ayah": 6,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+43,
+52
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"بِرَبِّهِمْ",
+"عَذَابُ"
+],
+"after": [
+"ۖ",
+"وَبِئْسَ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003540",
 "witness": "tanzil-uthmani-1.1",
 "surah": 67,
@@ -84270,6 +88331,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003804",
+"witness": "tanzil-uthmani-1.1",
+"surah": 69,
+"ayah": 9,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+36,
+55
+],
+"surface": "وَٱلْمُؤْتَفِكَـٰتُ",
+"before": [
+"وَمَن",
+"قَبْلَهُۥ"
+],
+"after": [
+"بِٱلْخَاطِئَةِ"
+],
+"kind": "named",
+"entity": "mutafikat",
+"basis": "distinctive form"
+},
+{
 "id": "QM003549",
 "witness": "tanzil-uthmani-1.1",
 "surah": 69,
@@ -84313,6 +88397,27 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003805",
+"witness": "tanzil-uthmani-1.1",
+"surah": 70,
+"ayah": 15,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+19,
+25
+],
+"surface": "لَظَىٰ",
+"before": [
+"ۖ",
+"إِنَّهَا"
+],
+"after": [],
+"kind": "named",
+"entity": "laza",
 "basis": "distinctive form"
 },
 {
@@ -84662,6 +88767,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003806",
+"witness": "tanzil-uthmani-1.1",
+"surah": 72,
+"ayah": 1,
+"token_start": 11,
+"token_count": 1,
+"scalars": [
+90,
+100
+],
+"surface": "قُرْءَانًا",
+"before": [
+"إِنَّا",
+"سَمِعْنَا"
+],
+"after": [
+"عَجَبًا"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
+},
+{
 "id": "QM003566",
 "witness": "tanzil-uthmani-1.1",
 "surah": 72,
@@ -84752,6 +88880,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003807",
+"witness": "tanzil-uthmani-1.1",
+"surah": 72,
+"ayah": 15,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+35,
+46
+],
+"surface": "لِجَهَنَّمَ",
+"before": [
+"ٱلْقَـٰسِطُونَ",
+"فَكَانُوا۟"
+],
+"after": [
+"حَطَبًا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -84898,6 +89049,53 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003808",
+"witness": "tanzil-uthmani-1.1",
+"surah": 72,
+"ayah": 23,
+"token_start": 13,
+"token_count": 1,
+"scalars": [
+105,
+114
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"لَهُۥ",
+"نَارَ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَآ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003809",
+"witness": "tanzil-uthmani-1.1",
+"surah": 73,
+"ayah": 4,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+29,
+41
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"عَلَيْهِ",
+"وَرَتِّلِ"
+],
+"after": [
+"تَرْتِيلًا"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003576",
 "witness": "tanzil-uthmani-1.1",
 "surah": 73,
@@ -84965,6 +89163,30 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003810",
+"witness": "tanzil-uthmani-1.1",
+"surah": 73,
+"ayah": 20,
+"token_start": 33,
+"token_count": 1,
+"scalars": [
+257,
+269
+],
+"surface": "ٱلْقُرْءَانِ",
+"before": [
+"تَيَسَّرَ",
+"مِنَ"
+],
+"after": [
+"ۚ",
+"عَلِمَ"
+],
+"kind": "named",
+"entity": "quran",
 "basis": "distinctive form"
 },
 {
@@ -85112,6 +89334,47 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003811",
+"witness": "tanzil-uthmani-1.1",
+"surah": 74,
+"ayah": 26,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+12,
+18
+],
+"surface": "سَقَرَ",
+"before": [
+"سَأُصْلِيهِ"
+],
+"after": [],
+"kind": "named",
+"entity": "saqar",
+"basis": "distinctive form"
+},
+{
+"id": "QM003812",
+"witness": "tanzil-uthmani-1.1",
+"surah": 74,
+"ayah": 27,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+22,
+28
+],
+"surface": "سَقَرُ",
+"before": [
+"أَدْرَىٰكَ",
+"مَا"
+],
+"after": [],
+"kind": "named",
+"entity": "saqar",
+"basis": "distinctive form"
+},
+{
 "id": "QM003585",
 "witness": "tanzil-uthmani-1.1",
 "surah": 74,
@@ -85157,6 +89420,27 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003813",
+"witness": "tanzil-uthmani-1.1",
+"surah": 74,
+"ayah": 42,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+19,
+25
+],
+"surface": "سَقَرَ",
+"before": [
+"سَلَكَكُمْ",
+"فِى"
+],
+"after": [],
+"kind": "named",
+"entity": "saqar",
 "basis": "distinctive form"
 },
 {
@@ -85255,6 +89539,29 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003814",
+"witness": "tanzil-uthmani-1.1",
+"surah": 76,
+"ayah": 23,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+34,
+46
+],
+"surface": "ٱلْقُرْءَانَ",
+"before": [
+"نَزَّلْنَا",
+"عَلَيْكَ"
+],
+"after": [
+"تَنزِيلًا"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003591",
 "witness": "tanzil-uthmani-1.1",
 "surah": 76,
@@ -85300,6 +89607,29 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003815",
+"witness": "tanzil-uthmani-1.1",
+"surah": 78,
+"ayah": 21,
+"token_start": 1,
+"token_count": 1,
+"scalars": [
+6,
+15
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"إِنَّ"
+],
+"after": [
+"كَانَتْ",
+"مِرْصَادًا"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -85437,6 +89767,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003816",
+"witness": "tanzil-uthmani-1.1",
+"surah": 84,
+"ayah": 21,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+26,
+38
+],
+"surface": "ٱلْقُرْءَانُ",
+"before": [
+"قُرِئَ",
+"عَلَيْهِمُ"
+],
+"after": [
+"لَا",
+"يَسْجُدُونَ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "distinctive form"
+},
+{
 "id": "QM003599",
 "witness": "tanzil-uthmani-1.1",
 "surah": 84,
@@ -85527,6 +89881,30 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003817",
+"witness": "tanzil-uthmani-1.1",
+"surah": 85,
+"ayah": 10,
+"token_start": 10,
+"token_count": 1,
+"scalars": [
+98,
+107
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فَلَهُمْ",
+"عَذَابُ"
+],
+"after": [
+"وَلَهُمْ",
+"عَذَابُ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
 "id": "QM003603",
 "witness": "tanzil-uthmani-1.1",
 "surah": 85,
@@ -85586,6 +89964,29 @@
 "kind": "named",
 "entity": "allah",
 "basis": "distinctive form"
+},
+{
+"id": "QM003818",
+"witness": "tanzil-uthmani-1.1",
+"surah": 85,
+"ayah": 21,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+10,
+19
+],
+"surface": "قُرْءَانٌ",
+"before": [
+"بَلْ",
+"هُوَ"
+],
+"after": [
+"مَّجِيدٌ"
+],
+"kind": "named",
+"entity": "quran",
+"basis": "the English witness names the entity in this verse"
 },
 {
 "id": "QM003606",
@@ -85759,6 +90160,30 @@
 ],
 "kind": "title",
 "entity": "firawn",
+"basis": "distinctive form"
+},
+{
+"id": "QM003819",
+"witness": "tanzil-uthmani-1.1",
+"surah": 89,
+"ayah": 23,
+"token_start": 2,
+"token_count": 1,
+"scalars": [
+23,
+34
+],
+"surface": "بِجَهَنَّمَ",
+"before": [
+"وَجِا۟ىٓءَ",
+"يَوْمَئِذٍۭ"
+],
+"after": [
+"ۚ",
+"يَوْمَئِذٍ"
+],
+"kind": "named",
+"entity": "jahannam",
 "basis": "distinctive form"
 },
 {
@@ -85965,6 +90390,54 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003820",
+"witness": "tanzil-uthmani-1.1",
+"surah": 98,
+"ayah": 6,
+"token_start": 9,
+"token_count": 1,
+"scalars": [
+77,
+86
+],
+"surface": "جَهَنَّمَ",
+"before": [
+"فِى",
+"نَارِ"
+],
+"after": [
+"خَـٰلِدِينَ",
+"فِيهَآ"
+],
+"kind": "named",
+"entity": "jahannam",
+"basis": "distinctive form"
+},
+{
+"id": "QM003821",
+"witness": "tanzil-uthmani-1.1",
+"surah": 98,
+"ayah": 8,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+39,
+45
+],
+"surface": "عَدْنٍ",
+"before": [
+"رَبِّهِمْ",
+"جَنَّـٰتُ"
+],
+"after": [
+"تَجْرِى",
+"مِن"
+],
+"kind": "named",
+"entity": "adn",
+"basis": "distinctive form"
+},
+{
 "id": "QM003623",
 "witness": "tanzil-uthmani-1.1",
 "surah": 98,
@@ -85989,6 +90462,48 @@
 "basis": "distinctive form"
 },
 {
+"id": "QM003822",
+"witness": "tanzil-uthmani-1.1",
+"surah": 104,
+"ayah": 4,
+"token_start": 4,
+"token_count": 1,
+"scalars": [
+27,
+38
+],
+"surface": "ٱلْحُطَمَةِ",
+"before": [
+"لَيُنۢبَذَنَّ",
+"فِى"
+],
+"after": [],
+"kind": "named",
+"entity": "hutama",
+"basis": "distinctive form"
+},
+{
+"id": "QM003823",
+"witness": "tanzil-uthmani-1.1",
+"surah": 104,
+"ayah": 5,
+"token_start": 3,
+"token_count": 1,
+"scalars": [
+22,
+33
+],
+"surface": "ٱلْحُطَمَةُ",
+"before": [
+"أَدْرَىٰكَ",
+"مَا"
+],
+"after": [],
+"kind": "named",
+"entity": "hutama",
+"basis": "distinctive form"
+},
+{
 "id": "QM003624",
 "witness": "tanzil-uthmani-1.1",
 "surah": 104,
@@ -86008,6 +90523,27 @@
 ],
 "kind": "named",
 "entity": "allah",
+"basis": "distinctive form"
+},
+{
+"id": "QM003824",
+"witness": "tanzil-uthmani-1.1",
+"surah": 105,
+"ayah": 1,
+"token_start": 5,
+"token_count": 2,
+"scalars": [
+34,
+55
+],
+"surface": "بِأَصْحَـٰبِ ٱلْفِيلِ",
+"before": [
+"فَعَلَ",
+"رَبُّكَ"
+],
+"after": [],
+"kind": "named",
+"entity": "ashab-al-fil",
 "basis": "distinctive form"
 },
 {

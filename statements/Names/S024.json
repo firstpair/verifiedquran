@@ -483,6 +483,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S024.QM003733",
+  "kind": "mention",
+  "title": "al-Muhajirun is named in 24:22",
+  "source": "Quran 24:22",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#24:22",
+  "span": {
+   "surah": 24,
+   "ayah": 22,
+   "token_start": 11,
+   "token_count": 1,
+   "scalars": [
+    107,
+    125
+   ]
+  },
+  "mention": "QM003733",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "muhajirun"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S024.QM002343",
   "kind": "mention",
   "title": "Allah is named in 24:22",

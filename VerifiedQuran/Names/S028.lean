@@ -69,6 +69,7 @@ theorem QM002566 : Mention Catalog.allah S028.a80 6 ["ٱللَّهِ"] := rfl
 theorem QM002567 : Mention Catalog.allah S028.a81 12 ["ٱللَّهِ"] := rfl
 theorem QM002568 : Mention Catalog.allah S028.a82 7 ["ٱللَّهَ"] := rfl
 theorem QM002569 : Mention Catalog.allah S028.a82 19 ["ٱللَّهُ"] := rfl
+theorem QM003742 : Mention Catalog.quran S028.a85 4 ["ٱلْقُرْءَانَ"] := rfl
 theorem QM002570 : Mention Catalog.allah S028.a87 4 ["ٱللَّهِ"] := rfl
 theorem QM002571 : Mention Catalog.allah S028.a88 3 ["ٱللَّهِ"] := rfl
 

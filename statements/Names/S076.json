@@ -69,6 +69,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S076.QM003814",
+  "kind": "mention",
+  "title": "al-Quran is named in 76:23",
+  "source": "Quran 76:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#76:23",
+  "span": {
+   "surah": 76,
+   "ayah": 23,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    34,
+    46
+   ]
+  },
+  "mention": "QM003814",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S076.QM003591",
   "kind": "mention",
   "title": "Allah is named in 76:30",

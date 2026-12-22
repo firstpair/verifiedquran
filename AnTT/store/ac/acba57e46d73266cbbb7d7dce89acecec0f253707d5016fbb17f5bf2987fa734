@@ -1,8 +1,0 @@
-from ml.VerifiedQuran.Entity use Entity
-
-abbrev pub bani_israil : Entity
-bani_israil =
-  record { slug = "bani-israil" }
-
-abbrev pub allah : Entity
-allah = record { slug = "allah" }

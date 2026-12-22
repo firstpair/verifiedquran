@@ -115,6 +115,29 @@
   ]
  },
  {
+  "theorem": "Quran.Names.S045.QM003776",
+  "kind": "mention",
+  "title": "Jahannam is named in 45:10",
+  "source": "Quran 45:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#45:10",
+  "span": {
+   "surah": 45,
+   "ayah": 10,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    18,
+    27
+   ]
+  },
+  "mention": "QM003776",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S045.QM003114",
   "kind": "mention",
   "title": "Allah is named in 45:10",

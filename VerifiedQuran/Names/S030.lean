@@ -30,6 +30,7 @@ theorem QM002650 : Mention Catalog.allah S030.a48 0 ["ٱللَّهُ"] := rfl
 theorem QM002651 : Mention Catalog.allah S030.a50 4 ["ٱللَّهِ"] := rfl
 theorem QM002652 : Mention Catalog.allah S030.a54 1 ["ٱللَّهُ"] := rfl
 theorem QM002653 : Mention Catalog.allah S030.a56 9 ["ٱللَّهِ"] := rfl
+theorem QM003745 : Mention Catalog.quran S030.a58 5 ["ٱلْقُرْءَانِ"] := rfl
 theorem QM002654 : Mention Catalog.allah S030.a59 2 ["ٱللَّهُ"] := rfl
 theorem QM002655 : Mention Catalog.allah S030.a60 3 ["ٱللَّهِ"] := rfl
 

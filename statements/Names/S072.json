@@ -1,5 +1,28 @@
 [
  {
+  "theorem": "Quran.Names.S072.QM003806",
+  "kind": "mention",
+  "title": "al-Quran is named in 72:1",
+  "source": "Quran 72:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#72:1",
+  "span": {
+   "surah": 72,
+   "ayah": 1,
+   "token_start": 11,
+   "token_count": 1,
+   "scalars": [
+    90,
+    100
+   ]
+  },
+  "mention": "QM003806",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "quran"
+  ]
+ },
+ {
   "theorem": "Quran.Names.S072.QM003566",
   "kind": "mention",
   "title": "Allah is named in 72:4",
@@ -89,6 +112,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S072.QM003807",
+  "kind": "mention",
+  "title": "Jahannam is named in 72:15",
+  "source": "Quran 72:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#72:15",
+  "span": {
+   "surah": 72,
+   "ayah": 15,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    35,
+    46
+   ]
+  },
+  "mention": "QM003807",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  },
  {
@@ -227,6 +273,29 @@
   "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
   "entities": [
    "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S072.QM003808",
+  "kind": "mention",
+  "title": "Jahannam is named in 72:23",
+  "source": "Quran 72:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#72:23",
+  "span": {
+   "surah": 72,
+   "ayah": 23,
+   "token_start": 13,
+   "token_count": 1,
+   "scalars": [
+    105,
+    114
+   ]
+  },
+  "mention": "QM003808",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "jahannam"
   ]
  }
 ]

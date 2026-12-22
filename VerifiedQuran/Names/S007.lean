@@ -9,6 +9,7 @@ open Quran
 
 theorem QM001221 : Mention Catalog.adam S007.a11 8 ["لِـَٔادَمَ"] := rfl
 theorem QM001222 : Mention Catalog.iblis S007.a11 11 ["إِبْلِيسَ"] := rfl
+theorem QM003654 : Mention Catalog.jahannam S007.a18 10 ["جَهَنَّمَ"] := rfl
 theorem QM001223 : Mention Catalog.adam S007.a19 0 ["وَيَـٰٓـَٔادَمُ"] := rfl
 theorem QM001224 : Mention Catalog.adam S007.a26 1 ["ءَادَمَ"] := rfl
 theorem QM001225 : Mention Catalog.allah S007.a26 18 ["ٱللَّهِ"] := rfl
@@ -24,6 +25,7 @@ theorem QM001234 : Mention Catalog.allah S007.a33 25 ["ٱللَّهِ"] := rfl
 theorem QM001235 : Mention Catalog.adam S007.a35 1 ["ءَادَمَ"] := rfl
 theorem QM001236 : Mention Catalog.allah S007.a37 5 ["ٱللَّهِ"] := rfl
 theorem QM001237 : Mention Catalog.allah S007.a37 29 ["ٱللَّهِ"] := rfl
+theorem QM003655 : Mention Catalog.jahannam S007.a41 2 ["جَهَنَّمَ"] := rfl
 theorem QM001238 : Mention Catalog.allah S007.a43 13 ["لِلَّهِ"] := rfl
 theorem QM001239 : Mention Catalog.allah S007.a43 23 ["ٱللَّهُ"] := rfl
 theorem QM001240 : Mention Catalog.allah S007.a44 27 ["ٱللَّهِ"] := rfl
@@ -120,6 +122,7 @@ theorem QM001330 : Mention Catalog.allah S007.a164 8 ["ٱللَّهُ"] := rfl
 theorem QM001331 : Mention Catalog.allah S007.a169 28 ["ٱللَّهِ"] := rfl
 theorem QM001332 : Mention Catalog.adam S007.a172 5 ["ءَادَمَ"] := rfl
 theorem QM001333 : Mention Catalog.allah S007.a178 2 ["ٱللَّهُ"] := rfl
+theorem QM003656 : Mention Catalog.jahannam S007.a179 2 ["لِجَهَنَّمَ"] := rfl
 theorem QM001334 : Mention Catalog.allah S007.a180 0 ["وَلِلَّهِ"] := rfl
 theorem QM001335 : Mention Catalog.allah S007.a185 8 ["ٱللَّهُ"] := rfl
 theorem QM001336 : Mention Catalog.allah S007.a186 2 ["ٱللَّهُ"] := rfl
@@ -130,5 +133,6 @@ theorem QM001340 : Mention Catalog.allah S007.a190 10 ["ٱللَّهُ"] := rfl
 theorem QM001341 : Mention Catalog.allah S007.a194 5 ["ٱللَّهِ"] := rfl
 theorem QM001342 : Mention Catalog.allah S007.a196 2 ["ٱللَّهُ"] := rfl
 theorem QM001343 : Mention Catalog.allah S007.a200 6 ["بِٱللَّهِ"] := rfl
+theorem QM003657 : Mention Catalog.quran S007.a204 2 ["ٱلْقُرْءَانُ"] := rfl
 
 end Quran.Names.S007

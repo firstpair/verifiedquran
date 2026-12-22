@@ -1,0 +1,277 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-misr, allah, ibrahim, ishaq, quran, yaqub, yusuf
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S012 use Quran-S012-a10, Quran-S012-a106, Quran-S012-a107,
+    Quran-S012-a108, Quran-S012-a11, Quran-S012-a17, Quran-S012-a18, Quran-S012-a19, Quran-S012-a2,
+    Quran-S012-a21, Quran-S012-a23, Quran-S012-a29, Quran-S012-a3, Quran-S012-a31, Quran-S012-a37,
+    Quran-S012-a38, Quran-S012-a39, Quran-S012-a4, Quran-S012-a40, Quran-S012-a46, Quran-S012-a51,
+    Quran-S012-a52, Quran-S012-a56, Quran-S012-a58, Quran-S012-a6, Quran-S012-a64, Quran-S012-a66,
+    Quran-S012-a67, Quran-S012-a68, Quran-S012-a69, Quran-S012-a7, Quran-S012-a73, Quran-S012-a76,
+    Quran-S012-a77, Quran-S012-a79, Quran-S012-a8, Quran-S012-a80, Quran-S012-a83, Quran-S012-a84,
+    Quran-S012-a85, Quran-S012-a86, Quran-S012-a87, Quran-S012-a88, Quran-S012-a89, Quran-S012-a9,
+    Quran-S012-a90, Quran-S012-a91, Quran-S012-a92, Quran-S012-a94, Quran-S012-a95, Quran-S012-a96,
+    Quran-S012-a99
+from ml.VerifiedQuran.Names.S012 use qm001872 as qm001872′, qm001820 as qm001820′, qm001799 as
+    qm001799′, qm001844 as qm001844′, qm001853 as qm001853′, qm001798 as qm001798′, qm001811 as
+    qm001811′, qm001857 as qm001857′, qm001842 as qm001842′, qm001863 as qm001863′, qm001830 as
+    qm001830′, qm001834 as qm001834′, qm001833 as qm001833′, qm001841 as qm001841′, qm001804 as
+    qm001804′, qm001810 as qm001810′, qm003686 as qm003686′, qm001849 as qm001849′, qm001860 as
+    qm001860′, qm001819 as qm001819′, qm001837 as qm001837′, qm001864 as qm001864′, qm001852 as
+    qm001852′, qm001828 as qm001828′, qm001831 as qm001831′, qm001826 as qm001826′, qm001808 as
+    qm001808′, qm001832 as qm001832′, qm001873 as qm001873′, qm001858 as qm001858′, qm001827 as
+    qm001827′, qm001818 as qm001818′, qm001862 as qm001862′, qm001816 as qm001816′, qm001823 as
+    qm001823′, qm001856 as qm001856′, qm001803 as qm001803′, qm001806 as qm001806′, qm001822 as
+    qm001822′, qm000003 as qm000003′, qm001868 as qm001868′, qm001800 as qm001800′, qm001845 as
+    qm001845′, qm001840 as qm001840′, qm001846 as qm001846′, qm001851 as qm001851′, qm001835 as
+    qm001835′, qm001859 as qm001859′, qm001867 as qm001867′, qm001847 as qm001847′, qm001813 as
+    qm001813′, qm001829 as qm001829′, qm001802 as qm001802′, qm001855 as qm001855′, qm001825 as
+    qm001825′, qm001854 as qm001854′, qm001850 as qm001850′, qm001817 as qm001817′, qm001870 as
+    qm001870′, qm001812 as qm001812′, qm001861 as qm001861′, qm001869 as qm001869′, qm001824 as
+    qm001824′, qm001843 as qm001843′, qm001865 as qm001865′, qm001805 as qm001805′, qm001801 as
+    qm001801′, qm001814 as qm001814′, qm001815 as qm001815′, qm001848 as qm001848′, qm001809 as
+    qm001809′, qm001839 as qm001839′, qm001807 as qm001807′, qm001836 as qm001836′, qm001821 as
+    qm001821′, qm001838 as qm001838′, qm001866 as qm001866′, qm003687 as qm003687′, qm000001 as
+    qm000001′, qm001871 as qm001871′
+
+pub qm001872 : Mention allah Quran-S012-a108 5 [ "ٱللَّهِ" ]
+qm001872 = qm001872′
+
+pub qm001820 : Mention allah Quran-S012-a39 6 [ "ٱللَّهُ" ]
+qm001820 = qm001820′
+
+pub qm001799 : Mention ishaq Quran-S012-a6 20 [ "وَإِسْحَـٰقَ" ]
+qm001799 = qm001799′
+
+pub qm001844 : Mention yusuf Quran-S012-a80 23 [ "يُوسُفَ" ]
+qm001844 = qm001844′
+
+pub qm001853 : Mention allah Quran-S012-a87 10 [ "ٱللَّهِ" ]
+qm001853 = qm001853′
+
+pub qm001798 : Mention ibrahim Quran-S012-a6 19 [ "إِبْرَٰهِيمَ" ]
+qm001798 = qm001798′
+
+pub qm001811 : Mention allah Quran-S012-a23 15 [ "ٱللَّهِ" ]
+qm001811 = qm001811′
+
+pub qm001857 : Mention yusuf Quran-S012-a90 3 [ "يُوسُفُ" ]
+qm001857 = qm001857′
+
+pub qm001842 : Mention allah Quran-S012-a79 2 [ "ٱللَّهِ" ]
+qm001842 = qm001842′
+
+pub qm001863 : Mention allah Quran-S012-a92 7 [ "ٱللَّهُ" ]
+qm001863 = qm001863′
+
+pub qm001830 : Mention allah Quran-S012-a66 8 [ "ٱللَّهِ" ]
+qm001830 = qm001830′
+
+pub qm001834 : Mention allah Quran-S012-a68 11 [ "ٱللَّهِ" ]
+qm001834 = qm001834′
+
+pub qm001833 : Mention allah Quran-S012-a67 23 [ "لِلَّهِ" ]
+qm001833 = qm001833′
+
+pub qm001841 : Mention allah Quran-S012-a77 24 [ "وَٱللَّهُ" ]
+qm001841 = qm001841′
+
+pub qm001804 : Mention yusuf Quran-S012-a11 7 [ "يُوسُفَ" ]
+qm001804 = qm001804′
+
+pub qm001810 : Mention allah Quran-S012-a21 25 [ "وَٱللَّهُ" ]
+qm001810 = qm001810′
+
+pub qm003686 : Mention quran Quran-S012-a2 2 [ "قُرْءَٰنًا" ]
+qm003686 = qm003686′
+
+pub qm001849 : Mention yusuf Quran-S012-a85 4 [ "يُوسُفَ" ]
+qm001849 = qm001849′
+
+pub qm001860 : Mention allah Quran-S012-a90 21 [ "ٱللَّهَ" ]
+qm001860 = qm001860′
+
+pub qm001819 : Mention allah Quran-S012-a38 19 [ "ٱللَّهِ" ]
+qm001819 = qm001819′
+
+pub qm001837 : Mention allah Quran-S012-a73 1 [ "تَٱللَّهِ" ]
+qm001837 = qm001837′
+
+pub qm001864 : Mention yusuf Quran-S012-a94 8 [ "يُوسُفَ" ]
+qm001864 = qm001864′
+
+pub qm001852 : Mention yusuf Quran-S012-a87 4 [ "يُوسُفَ" ]
+qm001852 = qm001852′
+
+pub qm001828 : Mention yusuf Quran-S012-a58 2 [ "يُوسُفَ" ]
+qm001828 = qm001828′
+
+pub qm001831 : Mention allah Quran-S012-a66 20 [ "ٱللَّهُ" ]
+qm001831 = qm001831′
+
+pub qm001826 : Mention allah Quran-S012-a52 7 [ "ٱللَّهَ" ]
+qm001826 = qm001826′
+
+pub qm001808 : Mention Quran-Catalog-misr Quran-S012-a21 4 [ "مِّصْرَ" ]
+qm001808 = qm001808′
+
+pub qm001832 : Mention allah Quran-S012-a67 16 [ "ٱللَّهِ" ]
+qm001832 = qm001832′
+
+pub qm001873 : Mention allah Quran-S012-a108 14 [ "ٱللَّهِ" ]
+qm001873 = qm001873′
+
+pub qm001858 : Mention yusuf Quran-S012-a90 7 [ "يُوسُفُ" ]
+qm001858 = qm001858′
+
+pub qm001827 : Mention yusuf Quran-S012-a56 2 [ "لِيُوسُفَ" ]
+qm001827 = qm001827′
+
+pub qm001818 : Mention allah Quran-S012-a38 12 [ "بِٱللَّهِ" ]
+qm001818 = qm001818′
+
+pub qm001862 : Mention allah Quran-S012-a91 4 [ "ٱللَّهُ" ]
+qm001862 = qm001862′
+
+pub qm001816 : Mention ishaq Quran-S012-a38 4 [ "وَإِسْحَـٰقَ" ]
+qm001816 = qm001816′
+
+pub qm001823 : Mention yusuf Quran-S012-a46 0 [ "يُوسُفُ" ]
+qm001823 = qm001823′
+
+pub qm001856 : Mention yusuf Quran-S012-a89 5 [ "بِيُوسُفَ" ]
+qm001856 = qm001856′
+
+pub qm001803 : Mention yusuf Quran-S012-a10 5 [ "يُوسُفَ" ]
+qm001803 = qm001803′
+
+pub qm001806 : Mention allah Quran-S012-a18 16 [ "وَٱللَّهُ" ]
+qm001806 = qm001806′
+
+pub qm001822 : Mention allah Quran-S012-a40 19 [ "لِلَّهِ" ]
+qm001822 = qm001822′
+
+pub qm000003 : Mention yaqub Quran-S012-a6 12 [ "يَعْقُوبَ" ]
+qm000003 = qm000003′
+
+pub qm001868 : Mention Quran-Catalog-misr Quran-S012-a99 9 [ "مِصْرَ" ]
+qm001868 = qm001868′
+
+pub qm001800 : Mention yusuf Quran-S012-a7 4 [ "يُوسُفَ" ]
+qm001800 = qm001800′
+
+pub qm001845 : Mention allah Quran-S012-a80 34 [ "ٱللَّهُ" ]
+qm001845 = qm001845′
+
+pub qm001840 : Mention yusuf Quran-S012-a77 12 [ "يُوسُفُ" ]
+qm001840 = qm001840′
+
+pub qm001846 : Mention allah Quran-S012-a83 11 [ "ٱللَّهُ" ]
+qm001846 = qm001846′
+
+pub qm001851 : Mention allah Quran-S012-a86 9 [ "ٱللَّهِ" ]
+qm001851 = qm001851′
+
+pub qm001835 : Mention yaqub Quran-S012-a68 18 [ "يَعْقُوبَ" ]
+qm001835 = qm001835′
+
+pub qm001859 : Mention allah Quran-S012-a90 13 [ "ٱللَّهُ" ]
+qm001859 = qm001859′
+
+pub qm001867 : Mention yusuf Quran-S012-a99 3 [ "يُوسُفَ" ]
+qm001867 = qm001867′
+
+pub qm001847 : Mention yusuf Quran-S012-a84 5 [ "يُوسُفَ" ]
+qm001847 = qm001847′
+
+pub qm001813 : Mention allah Quran-S012-a31 24 [ "لِلَّهِ" ]
+qm001813 = qm001813′
+
+pub qm001829 : Mention allah Quran-S012-a64 12 [ "فَٱللَّهُ" ]
+qm001829 = qm001829′
+
+pub qm001802 : Mention yusuf Quran-S012-a9 1 [ "يُوسُفَ" ]
+qm001802 = qm001802′
+
+pub qm001855 : Mention allah Quran-S012-a88 19 [ "ٱللَّهَ" ]
+qm001855 = qm001855′
+
+pub qm001825 : Mention allah Quran-S012-a51 11 [ "لِلَّهِ" ]
+qm001825 = qm001825′
+
+pub qm001854 : Mention allah Quran-S012-a87 17 [ "ٱللَّهِ" ]
+qm001854 = qm001854′
+
+pub qm001850 : Mention allah Quran-S012-a86 6 [ "ٱللَّهِ" ]
+qm001850 = qm001850′
+
+pub qm001817 : Mention yaqub Quran-S012-a38 5 [ "وَيَعْقُوبَ" ]
+qm001817 = qm001817′
+
+pub qm001870 : Mention allah Quran-S012-a106 3 [ "بِٱللَّهِ" ]
+qm001870 = qm001870′
+
+pub qm001812 : Mention yusuf Quran-S012-a29 0 [ "يُوسُفُ" ]
+qm001812 = qm001812′
+
+pub qm001861 : Mention allah Quran-S012-a91 1 [ "تَٱللَّهِ" ]
+qm001861 = qm001861′
+
+pub qm001869 : Mention allah Quran-S012-a99 12 [ "ٱللَّهُ" ]
+qm001869 = qm001869′
+
+pub qm001824 : Mention yusuf Quran-S012-a51 5 [ "يُوسُفَ" ]
+qm001824 = qm001824′
+
+pub qm001843 : Mention allah Quran-S012-a80 17 [ "ٱللَّهِ" ]
+qm001843 = qm001843′
+
+pub qm001865 : Mention allah Quran-S012-a95 1 [ "تَٱللَّهِ" ]
+qm001865 = qm001865′
+
+pub qm001805 : Mention yusuf Quran-S012-a17 6 [ "يُوسُفَ" ]
+qm001805 = qm001805′
+
+pub qm001801 : Mention yusuf Quran-S012-a8 2 [ "لَيُوسُفُ" ]
+qm001801 = qm001801′
+
+pub qm001814 : Mention allah Quran-S012-a37 23 [ "بِٱللَّهِ" ]
+qm001814 = qm001814′
+
+pub qm001815 : Mention ibrahim Quran-S012-a38 3 [ "إِبْرَٰهِيمَ" ]
+qm001815 = qm001815′
+
+pub qm001848 : Mention allah Quran-S012-a85 1 [ "تَٱللَّهِ" ]
+qm001848 = qm001848′
+
+pub qm001809 : Mention yusuf Quran-S012-a21 17 [ "لِيُوسُفَ" ]
+qm001809 = qm001809′
+
+pub qm001839 : Mention allah Quran-S012-a76 25 [ "ٱللَّهُ" ]
+qm001839 = qm001839′
+
+pub qm001807 : Mention allah Quran-S012-a19 15 [ "وَٱللَّهُ" ]
+qm001807 = qm001807′
+
+pub qm001836 : Mention yusuf Quran-S012-a69 3 [ "يُوسُفَ" ]
+qm001836 = qm001836′
+
+pub qm001821 : Mention allah Quran-S012-a40 11 [ "ٱللَّهُ" ]
+qm001821 = qm001821′
+
+pub qm001838 : Mention yusuf Quran-S012-a76 13 [ "لِيُوسُفَ" ]
+qm001838 = qm001838′
+
+pub qm001866 : Mention allah Quran-S012-a96 17 [ "ٱللَّهِ" ]
+qm001866 = qm001866′
+
+pub qm003687 : Mention quran Quran-S012-a3 9 [ "ٱلْقُرْءَانَ" ]
+qm003687 = qm003687′
+
+pub qm000001 : Mention yusuf Quran-S012-a4 2 [ "يُوسُفُ" ]
+qm000001 = qm000001′
+
+pub qm001871 : Mention allah Quran-S012-a107 6 [ "ٱللَّهِ" ]
+qm001871 = qm001871′
