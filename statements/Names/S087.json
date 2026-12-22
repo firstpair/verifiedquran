@@ -1,0 +1,71 @@
+[
+ {
+  "theorem": "Quran.Names.S087.QM003606",
+  "kind": "mention",
+  "title": "Allah is named in 87:7",
+  "source": "Quran 87:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#87:7",
+  "span": {
+   "surah": 87,
+   "ayah": 7,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    18,
+    25
+   ]
+  },
+  "mention": "QM003606",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S087.QM003607",
+  "kind": "mention",
+  "title": "Ibrahim is named in 87:19",
+  "source": "Quran 87:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#87:19",
+  "span": {
+   "surah": 87,
+   "ayah": 19,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    7,
+    19
+   ]
+  },
+  "mention": "QM003607",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "ibrahim"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S087.QM003608",
+  "kind": "mention",
+  "title": "Musa is named in 87:19",
+  "source": "Quran 87:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#87:19",
+  "span": {
+   "surah": 87,
+   "ayah": 19,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    29
+   ]
+  },
+  "mention": "QM003608",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "musa"
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+from ml.Init.Prelude use List, String
+
+abbrev pub Quran-S110-a1 : List {0} String
+Quran-S110-a1 =
+  [ "إِذَا", "جَآءَ", "نَصْرُ", "ٱللَّهِ", "وَٱلْفَتْحُ" ]
+
+abbrev pub Quran-S110-a2 : List {0} String
+Quran-S110-a2 =
+  [ "وَرَأَيْتَ", "ٱلنَّاسَ", "يَدْخُلُونَ", "فِى", "دِينِ", "ٱللَّهِ", "أَفْوَاجًا" ]

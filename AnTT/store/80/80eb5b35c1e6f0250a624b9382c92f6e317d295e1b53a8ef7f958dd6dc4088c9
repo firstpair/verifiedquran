@@ -1,0 +1,43 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, bani_israil, firawn, tubba
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S044 use Quran-S044-a17, Quran-S044-a18, Quran-S044-a19, Quran-S044-a30,
+    Quran-S044-a31, Quran-S044-a37, Quran-S044-a42
+
+pub qm003108 : Mention allah Quran-S044-a42 3 [ "ٱللَّهُ" ]
+qm003108 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a42 3 [ "ٱللَّهُ" ]) (words_at
+  Quran-S044-a42 3 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm003102 : Mention firawn Quran-S044-a17 5 [ "فِرْعَوْنَ" ]
+qm003102 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a17 5 [ "فِرْعَوْنَ" ]) (words_at
+  Quran-S044-a17 5 [ "فِرْعَوْنَ" ]) (rfl) }
+
+pub qm003104 : Mention allah Quran-S044-a19 4 [ "ٱللَّهِ" ]
+qm003104 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a19 4 [ "ٱللَّهِ" ]) (words_at
+  Quran-S044-a19 4 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003107 : Mention tubba Quran-S044-a37 4 [ "تُبَّعٍ" ]
+qm003107 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a37 4 [ "تُبَّعٍ" ]) (words_at
+  Quran-S044-a37 4 [ "تُبَّعٍ" ]) (rfl) }
+
+pub qm003106 : Mention firawn Quran-S044-a31 1 [ "فِرْعَوْنَ" ]
+qm003106 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a31 1 [ "فِرْعَوْنَ" ]) (words_at
+  Quran-S044-a31 1 [ "فِرْعَوْنَ" ]) (rfl) }
+
+pub qm003103 : Mention allah Quran-S044-a18 4 [ "ٱللَّهِ" ]
+qm003103 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a18 4 [ "ٱللَّهِ" ]) (words_at
+  Quran-S044-a18 4 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003105 : Mention bani_israil Quran-S044-a30 2 [ "بَنِىٓ", "إِسْرَٰٓءِيلَ" ]
+qm003105 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S044-a30 2 [ "بَنِىٓ", "إِسْرَٰٓءِيلَ" ])
+  (words_at Quran-S044-a30 2 [ "بَنِىٓ", "إِسْرَٰٓءِيلَ" ]) (rfl) }

@@ -1,0 +1,97 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, madina
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S063 use Quran-S063-a1, Quran-S063-a11, Quran-S063-a2, Quran-S063-a4,
+    Quran-S063-a5, Quran-S063-a6, Quran-S063-a7, Quran-S063-a8, Quran-S063-a9
+
+pub qm003467 : Mention allah Quran-S063-a7 9 [ "ٱللَّهِ" ]
+qm003467 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a7 9 [ "ٱللَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003473 : Mention allah Quran-S063-a11 8 [ "وَٱللَّهُ" ]
+qm003473 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a11 8 [ "وَٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003461 : Mention allah Quran-S063-a1 13 [ "وَٱللَّهُ" ]
+qm003461 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a1 13 [ "وَٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003470 : Mention allah Quran-S063-a8 10 [ "وَلِلَّهِ" ]
+qm003470 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a8 10 [ "وَلِلَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003472 : Mention allah Quran-S063-a11 2 [ "ٱللَّهُ" ]
+qm003472 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a11 2 [ "ٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003469 : Mention madina Quran-S063-a8 4 [ "ٱلْمَدِينَةِ" ]
+qm003469 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a8 4 [ "ٱلْمَدِينَةِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003464 : Mention allah Quran-S063-a5 7 [ "ٱللَّهِ" ]
+qm003464 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a5 7 [ "ٱللَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003463 : Mention allah Quran-S063-a4 25 [ "ٱللَّهُ" ]
+qm003463 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a4 25 [ "ٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003465 : Mention allah Quran-S063-a6 10 [ "ٱللَّهُ" ]
+qm003465 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a6 10 [ "ٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003471 : Mention allah Quran-S063-a9 10 [ "ٱللَّهِ" ]
+qm003471 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a9 10 [ "ٱللَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003460 : Mention allah Quran-S063-a1 9 [ "وَٱللَّهُ" ]
+qm003460 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a1 9 [ "وَٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003466 : Mention allah Quran-S063-a6 14 [ "ٱللَّهَ" ]
+qm003466 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a6 14 [ "ٱللَّهَ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003462 : Mention allah Quran-S063-a2 6 [ "ٱللَّهِ" ]
+qm003462 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a2 6 [ "ٱللَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003468 : Mention allah Quran-S063-a7 13 [ "وَلِلَّهِ" ]
+qm003468 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a7 13 [ "وَلِلَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003459 : Mention allah Quran-S063-a1 7 [ "ٱللَّهِ" ]
+qm003459 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S063-a1 7 [ "ٱللَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

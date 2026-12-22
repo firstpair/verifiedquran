@@ -1,0 +1,25 @@
+[
+ {
+  "theorem": "Quran.Names.S111.QM003628",
+  "kind": "mention",
+  "title": "Abu Lahab is named in 111:1",
+  "source": "Quran 111:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#111:1",
+  "span": {
+   "surah": 111,
+   "ayah": 1,
+   "token_start": 2,
+   "token_count": 2,
+   "scalars": [
+    15,
+    27
+   ]
+  },
+  "mention": "QM003628",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "abu-lahab"
+  ]
+ }
+]

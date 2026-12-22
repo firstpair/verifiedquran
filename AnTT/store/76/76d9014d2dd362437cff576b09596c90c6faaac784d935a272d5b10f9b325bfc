@@ -1,0 +1,19 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S001 use Quran-S001-a1, Quran-S001-a2
+
+pub qm000005 : Mention allah Quran-S001-a1 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm000005 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S001-a1 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm000006 : Mention allah Quran-S001-a2 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm000006 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S001-a2 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

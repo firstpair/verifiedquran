@@ -1,0 +1,94 @@
+[
+ {
+  "theorem": "Quran.Names.S052.QM003267",
+  "kind": "mention",
+  "title": "al-Tur is named in 52:1",
+  "source": "Quran 52:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#52:1",
+  "span": {
+   "surah": 52,
+   "ayah": 1,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    10
+   ]
+  },
+  "mention": "QM003267",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "tur"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S052.QM003268",
+  "kind": "mention",
+  "title": "Allah is named in 52:27",
+  "source": "Quran 52:27",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#52:27",
+  "span": {
+   "surah": 52,
+   "ayah": 27,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    8,
+    15
+   ]
+  },
+  "mention": "QM003268",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S052.QM003269",
+  "kind": "mention",
+  "title": "Allah is named in 52:43",
+  "source": "Quran 52:43",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#52:43",
+  "span": {
+   "surah": 52,
+   "ayah": 43,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    28,
+    35
+   ]
+  },
+  "mention": "QM003269",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S052.QM003270",
+  "kind": "mention",
+  "title": "Allah is named in 52:43",
+  "source": "Quran 52:43",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#52:43",
+  "span": {
+   "surah": 52,
+   "ayah": 43,
+   "token_start": 7,
+   "token_count": 1,
+   "scalars": [
+    49,
+    56
+   ]
+  },
+  "mention": "QM003270",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

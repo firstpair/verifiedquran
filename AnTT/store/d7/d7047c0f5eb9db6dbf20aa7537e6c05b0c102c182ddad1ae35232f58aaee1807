@@ -1,0 +1,21 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-adam, allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S036 use Quran-S036-a47, Quran-S036-a60, Quran-S036-a74
+from ml.VerifiedQuran.Names.S036 use qm002842 as qm002842′, qm002845 as qm002845′, qm002843 as
+    qm002843′, qm002844 as qm002844′
+
+pub qm002842 : Mention allah Quran-S036-a47 6 [ "ٱللَّهُ" ]
+qm002842 = qm002842′
+
+pub qm002845 : Mention allah Quran-S036-a74 3 [ "ٱللَّهِ" ]
+qm002845 = qm002845′
+
+pub qm002843 : Mention allah Quran-S036-a47 16 [ "ٱللَّهُ" ]
+qm002843 = qm002843′
+
+pub qm002844 : Mention Quran-Catalog-adam Quran-S036-a60 5 [ "ءَادَمَ" ]
+qm002844 = qm002844′

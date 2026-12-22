@@ -31,7 +31,9 @@ def locate(text, name):
     name with hyphens, or a shorter tail of it where that is unambiguous in
     the module. Return the symbol used and its line, or None."""
     parts = name.split(".")
-    for i in range(len(parts)):
+    # The translator writes a theorem whose own name is all capitals and digits in lower case.
+    spellings = [parts] + ([parts[:-1] + [parts[-1].lower()]] if parts[-1] != parts[-1].lower() else [])
+    for parts, i in [(p, i) for p in spellings for i in range(len(p))]:
         symbol = "-".join(parts[i:])
         found = re.findall(r"(?m)^(?:abbrev )?pub " + re.escape(symbol) + r" :", text)
         if len(found) == 1:

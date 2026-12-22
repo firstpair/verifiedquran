@@ -1,12 +1,1437 @@
 {
  "policy": {
-  "kinds": ["person", "group", "place", "divine", "other"],
-  "counting": "A mention is one token span in one verse of one witness. Divine names and titles are kept under the kind divine and are left out of person totals. Unnamed participants and pronoun references get mention records with no entity until a cited reading proposes one. A name match nominates an identity for review and establishes none.",
-  "ids": "The id never changes. A slug may gain a redirect."
+  "kinds": [
+   "angel",
+   "divine",
+   "group",
+   "idol",
+   "jinn",
+   "person",
+   "place",
+   "scripture"
+  ],
+  "counting": "A mention is one token span in one verse of one witness. The divine name is kept under the kind divine and left out of every other total. Epithets of God, pronouns and unnamed participants are not counted as names. An unnamed participant gets a mention with no entity until a cited reading proposes one. A name match nominates an identity for review and establishes none.",
+  "ids": "The id never changes. A slug may gain a redirect.",
+  "arabic": "Copied from the witness, with its case ending as printed: the commonest form of the name that carries no prefix, or the commonest form of all when the name always carries one.",
+  "names": "English and Russian names and the transliteration are editorial.",
+  "not_covered": "Places of the hereafter, the names of the Quran itself, months and days, and the epithets of God are not indexed yet."
  },
  "entities": [
-  {"id": "QE000001", "slug": "yusuf", "kind": "person", "arabic": "يوسف", "english": "Yusuf", "translated": ["Joseph"], "russian": "Юсуф", "aliases": ["Yūsuf"], "redirects": [], "status": "named in the witness"},
-  {"id": "QE000002", "slug": "yaqub", "kind": "person", "arabic": "يعقوب", "english": "Yaqub", "translated": ["Jacob"], "russian": "Якуб", "aliases": ["Yaʿqūb"], "redirects": [], "status": "named in the witness"},
-  {"id": "QE000003", "slug": "sulayman", "kind": "person", "arabic": "سليمان", "english": "Sulayman", "translated": ["Solomon"], "russian": "Сулейман", "aliases": ["Sulaymān"], "redirects": [], "status": "named in the witness"}
+  {
+   "id": "QE000004",
+   "slug": "adam",
+   "kind": "person",
+   "arabic": "ءَادَمَ",
+   "english": "Adam",
+   "translated": [
+    "Adam"
+   ],
+   "russian": "Адам",
+   "redirects": [],
+   "mentions": 25,
+   "verses": 25,
+   "forms": 5
+  },
+  {
+   "id": "QE000005",
+   "slug": "nuh",
+   "kind": "person",
+   "arabic": "نُوحٍ",
+   "english": "Nuh",
+   "translated": [
+    "Noah"
+   ],
+   "russian": "Нух",
+   "redirects": [],
+   "mentions": 43,
+   "verses": 43,
+   "forms": 6
+  },
+  {
+   "id": "QE000006",
+   "slug": "idris",
+   "kind": "person",
+   "arabic": "إِدْرِيسَ",
+   "english": "Idris",
+   "translated": [
+    "Idris",
+    "Enoch"
+   ],
+   "russian": "Идрис",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000007",
+   "slug": "hud",
+   "kind": "person",
+   "arabic": "هُودًا",
+   "english": "Hud",
+   "translated": [
+    "Hud"
+   ],
+   "russian": "Худ",
+   "redirects": [],
+   "mentions": 7,
+   "verses": 7,
+   "forms": 4
+  },
+  {
+   "id": "QE000008",
+   "slug": "salih",
+   "kind": "person",
+   "arabic": "صَـٰلِحًا",
+   "english": "Salih",
+   "translated": [
+    "Salih"
+   ],
+   "russian": "Салих",
+   "redirects": [],
+   "mentions": 9,
+   "verses": 9,
+   "forms": 4
+  },
+  {
+   "id": "QE000009",
+   "slug": "ibrahim",
+   "kind": "person",
+   "arabic": "إِبْرَٰهِيمَ",
+   "english": "Ibrahim",
+   "translated": [
+    "Abraham"
+   ],
+   "russian": "Ибрахим",
+   "redirects": [],
+   "mentions": 69,
+   "verses": 63,
+   "forms": 9
+  },
+  {
+   "id": "QE000010",
+   "slug": "lut",
+   "kind": "person",
+   "arabic": "لُوطٍ",
+   "english": "Lut",
+   "translated": [
+    "Lot"
+   ],
+   "russian": "Лут",
+   "redirects": [],
+   "mentions": 27,
+   "verses": 27,
+   "forms": 6
+  },
+  {
+   "id": "QE000011",
+   "slug": "ismail",
+   "kind": "person",
+   "arabic": "إِسْمَـٰعِيلَ",
+   "english": "Ismail",
+   "translated": [
+    "Ishmael"
+   ],
+   "russian": "Исмаил",
+   "redirects": [],
+   "mentions": 12,
+   "verses": 12,
+   "forms": 3
+  },
+  {
+   "id": "QE000012",
+   "slug": "ishaq",
+   "kind": "person",
+   "arabic": "إِسْحَـٰقَ",
+   "english": "Ishaq",
+   "translated": [
+    "Isaac"
+   ],
+   "russian": "Исхак",
+   "redirects": [],
+   "mentions": 17,
+   "verses": 16,
+   "forms": 3
+  },
+  {
+   "id": "QE000002",
+   "slug": "yaqub",
+   "kind": "person",
+   "arabic": "يَعْقُوبَ",
+   "english": "Yaqub",
+   "translated": [
+    "Jacob"
+   ],
+   "russian": "Якуб",
+   "redirects": [],
+   "mentions": 18,
+   "verses": 18,
+   "forms": 5
+  },
+  {
+   "id": "QE000001",
+   "slug": "yusuf",
+   "kind": "person",
+   "arabic": "يُوسُفَ",
+   "english": "Yusuf",
+   "translated": [
+    "Joseph"
+   ],
+   "russian": "Юсуф",
+   "redirects": [],
+   "mentions": 27,
+   "verses": 26,
+   "forms": 6
+  },
+  {
+   "id": "QE000013",
+   "slug": "ayyub",
+   "kind": "person",
+   "arabic": "أَيُّوبَ",
+   "english": "Ayyub",
+   "translated": [
+    "Job"
+   ],
+   "russian": "Айюб",
+   "redirects": [],
+   "mentions": 4,
+   "verses": 4,
+   "forms": 2
+  },
+  {
+   "id": "QE000014",
+   "slug": "shuayb",
+   "kind": "person",
+   "arabic": "شُعَيْبًا",
+   "english": "Shuayb",
+   "translated": [
+    "Shuayb"
+   ],
+   "russian": "Шуайб",
+   "redirects": [],
+   "mentions": 11,
+   "verses": 10,
+   "forms": 3
+  },
+  {
+   "id": "QE000015",
+   "slug": "musa",
+   "kind": "person",
+   "arabic": "مُوسَىٰ",
+   "english": "Musa",
+   "translated": [
+    "Moses"
+   ],
+   "russian": "Муса",
+   "redirects": [],
+   "mentions": 136,
+   "verses": 131,
+   "forms": 12
+  },
+  {
+   "id": "QE000016",
+   "slug": "harun",
+   "kind": "person",
+   "arabic": "هَـٰرُونَ",
+   "english": "Harun",
+   "translated": [
+    "Aaron"
+   ],
+   "russian": "Харун",
+   "redirects": [],
+   "mentions": 20,
+   "verses": 20,
+   "forms": 4
+  },
+  {
+   "id": "QE000017",
+   "slug": "dhul-kifl",
+   "kind": "person",
+   "arabic": "وَذَا ٱلْكِفْلِ",
+   "english": "Dhul-Kifl",
+   "translated": [
+    "Dhul-Kifl"
+   ],
+   "russian": "Зуль-Кифль",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 1
+  },
+  {
+   "id": "QE000018",
+   "slug": "dawud",
+   "kind": "person",
+   "arabic": "دَاوُۥدَ",
+   "english": "Dawud",
+   "translated": [
+    "David"
+   ],
+   "russian": "Давуд",
+   "redirects": [],
+   "mentions": 16,
+   "verses": 16,
+   "forms": 5
+  },
+  {
+   "id": "QE000003",
+   "slug": "sulayman",
+   "kind": "person",
+   "arabic": "سُلَيْمَـٰنَ",
+   "english": "Sulayman",
+   "translated": [
+    "Solomon"
+   ],
+   "russian": "Сулейман",
+   "redirects": [],
+   "mentions": 17,
+   "verses": 16,
+   "forms": 5
+  },
+  {
+   "id": "QE000019",
+   "slug": "ilyas",
+   "kind": "person",
+   "arabic": "إِلْيَاسَ",
+   "english": "Ilyas",
+   "translated": [
+    "Elijah",
+    "Elias"
+   ],
+   "russian": "Ильяс",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 3
+  },
+  {
+   "id": "QE000020",
+   "slug": "alyasa",
+   "kind": "person",
+   "arabic": "وَٱلْيَسَعَ",
+   "english": "Alyasa",
+   "translated": [
+    "Elisha"
+   ],
+   "russian": "Альяса",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 1
+  },
+  {
+   "id": "QE000021",
+   "slug": "yunus",
+   "kind": "person",
+   "arabic": "يُونُسَ",
+   "english": "Yunus",
+   "translated": [
+    "Jonah"
+   ],
+   "russian": "Юнус",
+   "redirects": [],
+   "mentions": 6,
+   "verses": 6,
+   "forms": 4
+  },
+  {
+   "id": "QE000022",
+   "slug": "zakariyya",
+   "kind": "person",
+   "arabic": "زَكَرِيَّا",
+   "english": "Zakariyya",
+   "translated": [
+    "Zachariah"
+   ],
+   "russian": "Закария",
+   "redirects": [],
+   "mentions": 7,
+   "verses": 6,
+   "forms": 5
+  },
+  {
+   "id": "QE000023",
+   "slug": "yahya",
+   "kind": "person",
+   "arabic": "يَحْيَىٰ",
+   "english": "Yahya",
+   "translated": [
+    "John"
+   ],
+   "russian": "Яхья",
+   "redirects": [],
+   "mentions": 5,
+   "verses": 5,
+   "forms": 4
+  },
+  {
+   "id": "QE000024",
+   "slug": "isa",
+   "kind": "person",
+   "arabic": "عِيسَى",
+   "english": "Isa",
+   "translated": [
+    "Jesus"
+   ],
+   "russian": "Иса",
+   "redirects": [],
+   "mentions": 36,
+   "verses": 31,
+   "forms": 11
+  },
+  {
+   "id": "QE000025",
+   "slug": "maryam",
+   "kind": "person",
+   "arabic": "مَرْيَمَ",
+   "english": "Maryam",
+   "translated": [
+    "Mary"
+   ],
+   "russian": "Марьям",
+   "redirects": [],
+   "mentions": 34,
+   "verses": 31,
+   "forms": 3
+  },
+  {
+   "id": "QE000026",
+   "slug": "imran",
+   "kind": "person",
+   "arabic": "عِمْرَٰنَ",
+   "english": "Imran",
+   "translated": [
+    "Imran"
+   ],
+   "russian": "Имран",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 1
+  },
+  {
+   "id": "QE000027",
+   "slug": "muhammad",
+   "kind": "person",
+   "arabic": "مُحَمَّدٌ",
+   "english": "Muhammad",
+   "translated": [
+    "Muhammad"
+   ],
+   "russian": "Мухаммад",
+   "redirects": [],
+   "mentions": 5,
+   "verses": 5,
+   "forms": 4
+  },
+  {
+   "id": "QE000028",
+   "slug": "zayd",
+   "kind": "person",
+   "arabic": "زَيْدٌ",
+   "english": "Zayd",
+   "translated": [
+    "Zayd"
+   ],
+   "russian": "Зейд",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000029",
+   "slug": "abu-lahab",
+   "kind": "person",
+   "arabic": "أَبِى لَهَبٍ",
+   "english": "Abu Lahab",
+   "translated": [
+    "Abu Lahab"
+   ],
+   "russian": "Абу Лахаб",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000030",
+   "slug": "luqman",
+   "kind": "person",
+   "arabic": "لُقْمَـٰنَ",
+   "english": "Luqman",
+   "translated": [
+    "Luqman"
+   ],
+   "russian": "Лукман",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000031",
+   "slug": "uzayr",
+   "kind": "person",
+   "arabic": "عُزَيْرٌ",
+   "english": "Uzayr",
+   "translated": [
+    "Ezra"
+   ],
+   "russian": "Узайр",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000032",
+   "slug": "dhul-qarnayn",
+   "kind": "person",
+   "arabic": "ذِى ٱلْقَرْنَيْنِ",
+   "english": "Dhul-Qarnayn",
+   "translated": [
+    "Dhul-Qarnayn"
+   ],
+   "russian": "Зуль-Карнайн",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 2
+  },
+  {
+   "id": "QE000033",
+   "slug": "talut",
+   "kind": "person",
+   "arabic": "طَالُوتَ",
+   "english": "Talut",
+   "translated": [
+    "Saul"
+   ],
+   "russian": "Талут",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000034",
+   "slug": "jalut",
+   "kind": "person",
+   "arabic": "جَالُوتَ",
+   "english": "Jalut",
+   "translated": [
+    "Goliath"
+   ],
+   "russian": "Джалут",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 3
+  },
+  {
+   "id": "QE000035",
+   "slug": "firawn",
+   "kind": "person",
+   "arabic": "فِرْعَوْنَ",
+   "english": "Firawn",
+   "translated": [
+    "Pharaoh"
+   ],
+   "russian": "Фараон",
+   "redirects": [],
+   "mentions": 74,
+   "verses": 67,
+   "forms": 6
+  },
+  {
+   "id": "QE000036",
+   "slug": "haman",
+   "kind": "person",
+   "arabic": "وَهَـٰمَـٰنَ",
+   "english": "Haman",
+   "translated": [
+    "Haman"
+   ],
+   "russian": "Хаман",
+   "redirects": [],
+   "mentions": 6,
+   "verses": 6,
+   "forms": 2
+  },
+  {
+   "id": "QE000037",
+   "slug": "qarun",
+   "kind": "person",
+   "arabic": "قَـٰرُونَ",
+   "english": "Qarun",
+   "translated": [
+    "Korah"
+   ],
+   "russian": "Карун",
+   "redirects": [],
+   "mentions": 4,
+   "verses": 4,
+   "forms": 3
+  },
+  {
+   "id": "QE000038",
+   "slug": "samiri",
+   "kind": "person",
+   "arabic": "ٱلسَّامِرِىُّ",
+   "english": "al-Samiri",
+   "translated": [
+    "the Samiri"
+   ],
+   "russian": "Самири",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 2
+  },
+  {
+   "id": "QE000039",
+   "slug": "azar",
+   "kind": "person",
+   "arabic": "ءَازَرَ",
+   "english": "Azar",
+   "translated": [
+    "Azar"
+   ],
+   "russian": "Азар",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000040",
+   "slug": "jibril",
+   "kind": "angel",
+   "arabic": "لِّجِبْرِيلَ",
+   "english": "Jibril",
+   "translated": [
+    "Gabriel"
+   ],
+   "russian": "Джибриль",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 3
+  },
+  {
+   "id": "QE000041",
+   "slug": "mikal",
+   "kind": "angel",
+   "arabic": "وَمِيكَىٰلَ",
+   "english": "Mikal",
+   "translated": [
+    "Michael"
+   ],
+   "russian": "Микаил",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000042",
+   "slug": "harut",
+   "kind": "angel",
+   "arabic": "هَـٰرُوتَ",
+   "english": "Harut",
+   "translated": [
+    "Harut"
+   ],
+   "russian": "Харут",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000043",
+   "slug": "marut",
+   "kind": "angel",
+   "arabic": "وَمَـٰرُوتَ",
+   "english": "Marut",
+   "translated": [
+    "Marut"
+   ],
+   "russian": "Марут",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000044",
+   "slug": "malik",
+   "kind": "angel",
+   "arabic": "يَـٰمَـٰلِكُ",
+   "english": "Malik",
+   "translated": [
+    "Malik"
+   ],
+   "russian": "Малик",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000045",
+   "slug": "iblis",
+   "kind": "jinn",
+   "arabic": "إِبْلِيسَ",
+   "english": "Iblis",
+   "translated": [
+    "Iblis"
+   ],
+   "russian": "Иблис",
+   "redirects": [],
+   "mentions": 11,
+   "verses": 11,
+   "forms": 3
+  },
+  {
+   "id": "QE000046",
+   "slug": "bani-israil",
+   "kind": "group",
+   "arabic": "بَنِىٓ إِسْرَٰٓءِيلَ",
+   "english": "Bani Israil",
+   "translated": [
+    "Children of Israel"
+   ],
+   "russian": "сыны Исраила",
+   "redirects": [],
+   "mentions": 41,
+   "verses": 40,
+   "forms": 6
+  },
+  {
+   "id": "QE000047",
+   "slug": "ad",
+   "kind": "group",
+   "arabic": "عَادٍ",
+   "english": "Ad",
+   "translated": [
+    "Ad"
+   ],
+   "russian": "адиты",
+   "redirects": [],
+   "mentions": 24,
+   "verses": 23,
+   "forms": 9
+  },
+  {
+   "id": "QE000048",
+   "slug": "thamud",
+   "kind": "group",
+   "arabic": "ثَمُودُ",
+   "english": "Thamud",
+   "translated": [
+    "Thamud"
+   ],
+   "russian": "самудяне",
+   "redirects": [],
+   "mentions": 26,
+   "verses": 25,
+   "forms": 7
+  },
+  {
+   "id": "QE000049",
+   "slug": "madyan",
+   "kind": "group",
+   "arabic": "مَدْيَنَ",
+   "english": "Madyan",
+   "translated": [
+    "Midian"
+   ],
+   "russian": "Мадьян",
+   "redirects": [],
+   "mentions": 10,
+   "verses": 10,
+   "forms": 2
+  },
+  {
+   "id": "QE000050",
+   "slug": "quraysh",
+   "kind": "group",
+   "arabic": "قُرَيْشٍ",
+   "english": "Quraysh",
+   "translated": [
+    "Quraysh"
+   ],
+   "russian": "курайшиты",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000051",
+   "slug": "rum",
+   "kind": "group",
+   "arabic": "ٱلرُّومُ",
+   "english": "al-Rum",
+   "translated": [
+    "the Romans",
+    "the Byzantines"
+   ],
+   "russian": "римляне",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000052",
+   "slug": "yajuj",
+   "kind": "group",
+   "arabic": "يَأْجُوجَ",
+   "english": "Yajuj",
+   "translated": [
+    "Gog"
+   ],
+   "russian": "Яджудж",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000053",
+   "slug": "majuj",
+   "kind": "group",
+   "arabic": "وَمَأْجُوجَ",
+   "english": "Majuj",
+   "translated": [
+    "Magog"
+   ],
+   "russian": "Маджудж",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000054",
+   "slug": "saba",
+   "kind": "group",
+   "arabic": "سَبَإٍۭ",
+   "english": "Saba",
+   "translated": [
+    "Sheba"
+   ],
+   "russian": "Саба",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 3
+  },
+  {
+   "id": "QE000055",
+   "slug": "tubba",
+   "kind": "group",
+   "arabic": "تُبَّعٍ",
+   "english": "Tubba",
+   "translated": [
+    "Tubba"
+   ],
+   "russian": "народ Тубба",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 1
+  },
+  {
+   "id": "QE000056",
+   "slug": "ayka",
+   "kind": "group",
+   "arabic": "ٱلْأَيْكَةِ",
+   "english": "Ashab al-Ayka",
+   "translated": [
+    "the people of the Forest"
+   ],
+   "russian": "жители Айки",
+   "redirects": [],
+   "mentions": 4,
+   "verses": 4,
+   "forms": 2
+  },
+  {
+   "id": "QE000057",
+   "slug": "rass",
+   "kind": "group",
+   "arabic": "ٱلرَّسِّ",
+   "english": "Ashab al-Rass",
+   "translated": [
+    "the people of Rass"
+   ],
+   "russian": "жители Расса",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 1
+  },
+  {
+   "id": "QE000058",
+   "slug": "hijr",
+   "kind": "group",
+   "arabic": "ٱلْحِجْرِ",
+   "english": "Ashab al-Hijr",
+   "translated": [
+    "the people of Hijr"
+   ],
+   "russian": "жители Хиджра",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000059",
+   "slug": "ukhdud",
+   "kind": "group",
+   "arabic": "ٱلْأُخْدُودِ",
+   "english": "Ashab al-Ukhdud",
+   "translated": [
+    "the people of the trench"
+   ],
+   "russian": "люди рва",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000060",
+   "slug": "yahud",
+   "kind": "group",
+   "arabic": "ٱلْيَهُودُ",
+   "english": "al-Yahud",
+   "translated": [
+    "the Jews"
+   ],
+   "russian": "иудеи",
+   "redirects": [],
+   "mentions": 11,
+   "verses": 10,
+   "forms": 3
+  },
+  {
+   "id": "QE000061",
+   "slug": "nasara",
+   "kind": "group",
+   "arabic": "نَصَـٰرَىٰ",
+   "english": "al-Nasara",
+   "translated": [
+    "the Christians"
+   ],
+   "russian": "христиане",
+   "redirects": [],
+   "mentions": 14,
+   "verses": 13,
+   "forms": 6
+  },
+  {
+   "id": "QE000062",
+   "slug": "sabiun",
+   "kind": "group",
+   "arabic": "وَٱلصَّـٰبِـِٔينَ",
+   "english": "al-Sabiun",
+   "translated": [
+    "the Sabians"
+   ],
+   "russian": "сабии",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 2
+  },
+  {
+   "id": "QE000063",
+   "slug": "majus",
+   "kind": "group",
+   "arabic": "وَٱلْمَجُوسَ",
+   "english": "al-Majus",
+   "translated": [
+    "the Magians"
+   ],
+   "russian": "огнепоклонники",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000064",
+   "slug": "makka",
+   "kind": "place",
+   "arabic": "مَكَّةَ",
+   "english": "Makka",
+   "translated": [
+    "Makkah",
+    "Bakkah"
+   ],
+   "russian": "Мекка",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000065",
+   "slug": "madina",
+   "kind": "place",
+   "arabic": "ٱلْمَدِينَةِ",
+   "english": "al-Madina",
+   "translated": [
+    "Madinah"
+   ],
+   "russian": "Медина",
+   "redirects": [],
+   "mentions": 5,
+   "verses": 5,
+   "forms": 2
+  },
+  {
+   "id": "QE000066",
+   "slug": "misr",
+   "kind": "place",
+   "arabic": "مِصْرَ",
+   "english": "Misr",
+   "translated": [
+    "Egypt"
+   ],
+   "russian": "Египет",
+   "redirects": [],
+   "mentions": 4,
+   "verses": 4,
+   "forms": 3
+  },
+  {
+   "id": "QE000067",
+   "slug": "babil",
+   "kind": "place",
+   "arabic": "بِبَابِلَ",
+   "english": "Babil",
+   "translated": [
+    "Babylon"
+   ],
+   "russian": "Вавилон",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000068",
+   "slug": "tur",
+   "kind": "place",
+   "arabic": "ٱلطُّورِ",
+   "english": "al-Tur",
+   "translated": [
+    "the Mount",
+    "Mount Sinai"
+   ],
+   "russian": "гора Тур",
+   "redirects": [],
+   "mentions": 11,
+   "verses": 11,
+   "forms": 6
+  },
+  {
+   "id": "QE000069",
+   "slug": "sinai",
+   "kind": "place",
+   "arabic": "سَيْنَآءَ",
+   "english": "Sina",
+   "translated": [
+    "Sinai"
+   ],
+   "russian": "Синай",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000070",
+   "slug": "tuwa",
+   "kind": "place",
+   "arabic": "طُوًى",
+   "english": "Tuwa",
+   "translated": [
+    "Tuwa"
+   ],
+   "russian": "Тува",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 1
+  },
+  {
+   "id": "QE000071",
+   "slug": "badr",
+   "kind": "place",
+   "arabic": "بِبَدْرٍ",
+   "english": "Badr",
+   "translated": [
+    "Badr"
+   ],
+   "russian": "Бадр",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000072",
+   "slug": "hunayn",
+   "kind": "place",
+   "arabic": "حُنَيْنٍ",
+   "english": "Hunayn",
+   "translated": [
+    "Hunayn"
+   ],
+   "russian": "Хунейн",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000073",
+   "slug": "safa",
+   "kind": "place",
+   "arabic": "ٱلصَّفَا",
+   "english": "al-Safa",
+   "translated": [
+    "Safa"
+   ],
+   "russian": "ас-Сафа",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000074",
+   "slug": "marwa",
+   "kind": "place",
+   "arabic": "وَٱلْمَرْوَةَ",
+   "english": "al-Marwa",
+   "translated": [
+    "Marwah"
+   ],
+   "russian": "аль-Марва",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000075",
+   "slug": "arafat",
+   "kind": "place",
+   "arabic": "عَرَفَـٰتٍ",
+   "english": "Arafat",
+   "translated": [
+    "Arafat"
+   ],
+   "russian": "Арафат",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000076",
+   "slug": "judi",
+   "kind": "place",
+   "arabic": "ٱلْجُودِىِّ",
+   "english": "al-Judi",
+   "translated": [
+    "Mount Judi"
+   ],
+   "russian": "аль-Джуди",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000077",
+   "slug": "kaba",
+   "kind": "place",
+   "arabic": "ٱلْكَعْبَةِ",
+   "english": "al-Kaba",
+   "translated": [
+    "the Kabah"
+   ],
+   "russian": "Кааба",
+   "redirects": [],
+   "mentions": 2,
+   "verses": 2,
+   "forms": 2
+  },
+  {
+   "id": "QE000078",
+   "slug": "iram",
+   "kind": "place",
+   "arabic": "إِرَمَ",
+   "english": "Iram",
+   "translated": [
+    "Iram"
+   ],
+   "russian": "Ирам",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000079",
+   "slug": "ahqaf",
+   "kind": "place",
+   "arabic": "بِٱلْأَحْقَافِ",
+   "english": "al-Ahqaf",
+   "translated": [
+    "the sand dunes"
+   ],
+   "russian": "аль-Ахкаф",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000080",
+   "slug": "masjid-haram",
+   "kind": "place",
+   "arabic": "ٱلْمَسْجِدِ ٱلْحَرَامِ",
+   "english": "al-Masjid al-Haram",
+   "translated": [
+    "the Sacred Mosque"
+   ],
+   "russian": "Заповедная мечеть",
+   "redirects": [],
+   "mentions": 15,
+   "verses": 15,
+   "forms": 3
+  },
+  {
+   "id": "QE000081",
+   "slug": "masjid-aqsa",
+   "kind": "place",
+   "arabic": "ٱلْمَسْجِدِ ٱلْأَقْصَا",
+   "english": "al-Masjid al-Aqsa",
+   "translated": [
+    "the Aqsa Mosque"
+   ],
+   "russian": "мечеть аль-Акса",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000082",
+   "slug": "tawrat",
+   "kind": "scripture",
+   "arabic": "ٱلتَّوْرَىٰةِ",
+   "english": "al-Tawrat",
+   "translated": [
+    "the Torah"
+   ],
+   "russian": "Таурат",
+   "redirects": [],
+   "mentions": 18,
+   "verses": 16,
+   "forms": 5
+  },
+  {
+   "id": "QE000083",
+   "slug": "injil",
+   "kind": "scripture",
+   "arabic": "ٱلْإِنجِيلَ",
+   "english": "al-Injil",
+   "translated": [
+    "the Gospel"
+   ],
+   "russian": "Инджиль",
+   "redirects": [],
+   "mentions": 12,
+   "verses": 12,
+   "forms": 5
+  },
+  {
+   "id": "QE000084",
+   "slug": "zabur",
+   "kind": "scripture",
+   "arabic": "زَبُورًا",
+   "english": "al-Zabur",
+   "translated": [
+    "the Psalms"
+   ],
+   "russian": "Забур",
+   "redirects": [],
+   "mentions": 3,
+   "verses": 3,
+   "forms": 2
+  },
+  {
+   "id": "QE000085",
+   "slug": "wadd",
+   "kind": "idol",
+   "arabic": "وَدًّا",
+   "english": "Wadd",
+   "translated": [
+    "Wadd"
+   ],
+   "russian": "Вадд",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000086",
+   "slug": "suwa",
+   "kind": "idol",
+   "arabic": "سُوَاعًا",
+   "english": "Suwa",
+   "translated": [
+    "Suwa"
+   ],
+   "russian": "Сува",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000087",
+   "slug": "yaghuth",
+   "kind": "idol",
+   "arabic": "يَغُوثَ",
+   "english": "Yaghuth",
+   "translated": [
+    "Yaghuth"
+   ],
+   "russian": "Ягус",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000088",
+   "slug": "yauq",
+   "kind": "idol",
+   "arabic": "وَيَعُوقَ",
+   "english": "Yauq",
+   "translated": [
+    "Yauq"
+   ],
+   "russian": "Яук",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000089",
+   "slug": "nasr",
+   "kind": "idol",
+   "arabic": "وَنَسْرًا",
+   "english": "Nasr",
+   "translated": [
+    "Nasr"
+   ],
+   "russian": "Наср",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000090",
+   "slug": "lat",
+   "kind": "idol",
+   "arabic": "ٱللَّـٰتَ",
+   "english": "al-Lat",
+   "translated": [
+    "Lat"
+   ],
+   "russian": "аль-Лат",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000091",
+   "slug": "uzza",
+   "kind": "idol",
+   "arabic": "وَٱلْعُزَّىٰ",
+   "english": "al-Uzza",
+   "translated": [
+    "Uzza"
+   ],
+   "russian": "аль-Узза",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000092",
+   "slug": "manat",
+   "kind": "idol",
+   "arabic": "وَمَنَوٰةَ",
+   "english": "Manat",
+   "translated": [
+    "Manat"
+   ],
+   "russian": "Манат",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000093",
+   "slug": "baal",
+   "kind": "idol",
+   "arabic": "بَعْلًا",
+   "english": "Baal",
+   "translated": [
+    "Baal"
+   ],
+   "russian": "Баал",
+   "redirects": [],
+   "mentions": 1,
+   "verses": 1,
+   "forms": 1
+  },
+  {
+   "id": "QE000094",
+   "slug": "allah",
+   "kind": "divine",
+   "arabic": "ٱللَّهِ",
+   "english": "Allah",
+   "translated": [
+    "Allah",
+    "God"
+   ],
+   "russian": "Аллах",
+   "redirects": [],
+   "mentions": 2704,
+   "verses": 1825,
+   "forms": 16
+  }
  ]
 }

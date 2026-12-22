@@ -1,0 +1,94 @@
+[
+ {
+  "theorem": "Quran.Names.S079.QM003593",
+  "kind": "mention",
+  "title": "Musa is named in 79:15",
+  "source": "Quran 79:15",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#79:15",
+  "span": {
+   "surah": 79,
+   "ayah": 15,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    22,
+    30
+   ]
+  },
+  "mention": "QM003593",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "musa"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S079.QM003594",
+  "kind": "mention",
+  "title": "Tuwa is named in 79:16",
+  "source": "Quran 79:16",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#79:16",
+  "span": {
+   "surah": 79,
+   "ayah": 16,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    48,
+    53
+   ]
+  },
+  "mention": "QM003594",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "tuwa"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S079.QM003595",
+  "kind": "mention",
+  "title": "Firawn is meant by a title in 79:17",
+  "source": "Quran 79:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#79:17",
+  "span": {
+   "surah": 79,
+   "ayah": 17,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    15,
+    25
+   ]
+  },
+  "mention": "QM003595",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firawn"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S079.QM003596",
+  "kind": "mention",
+  "title": "Allah is named in 79:25",
+  "source": "Quran 79:25",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#79:25",
+  "span": {
+   "surah": 79,
+   "ayah": 25,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    11,
+    18
+   ]
+  },
+  "mention": "QM003596",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "theorem": "Quran.Names.S044.QM003102",
+  "kind": "mention",
+  "title": "Firawn is meant by a title in 44:17",
+  "source": "Quran 44:17",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:17",
+  "span": {
+   "surah": 44,
+   "ayah": 17,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    38,
+    48
+   ]
+  },
+  "mention": "QM003102",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firawn"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S044.QM003103",
+  "kind": "mention",
+  "title": "Allah is named in 44:18",
+  "source": "Quran 44:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:18",
+  "span": {
+   "surah": 44,
+   "ayah": 18,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    31,
+    38
+   ]
+  },
+  "mention": "QM003103",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S044.QM003104",
+  "kind": "mention",
+  "title": "Allah is named in 44:19",
+  "source": "Quran 44:19",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:19",
+  "span": {
+   "surah": 44,
+   "ayah": 19,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    27,
+    34
+   ]
+  },
+  "mention": "QM003104",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S044.QM003105",
+  "kind": "mention",
+  "title": "Bani Israil is named in 44:30",
+  "source": "Quran 44:30",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:30",
+  "span": {
+   "surah": 44,
+   "ayah": 30,
+   "token_start": 2,
+   "token_count": 2,
+   "scalars": [
+    20,
+    40
+   ]
+  },
+  "mention": "QM003105",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "bani-israil"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S044.QM003106",
+  "kind": "mention",
+  "title": "Firawn is meant by a title in 44:31",
+  "source": "Quran 44:31",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:31",
+  "span": {
+   "surah": 44,
+   "ayah": 31,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    4,
+    14
+   ]
+  },
+  "mention": "QM003106",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firawn"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S044.QM003107",
+  "kind": "mention",
+  "title": "Tubba is named in 44:37",
+  "source": "Quran 44:37",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:37",
+  "span": {
+   "surah": 44,
+   "ayah": 37,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    26,
+    33
+   ]
+  },
+  "mention": "QM003107",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "tubba"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S044.QM003108",
+  "kind": "mention",
+  "title": "Allah is named in 44:42",
+  "source": "Quran 44:42",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#44:42",
+  "span": {
+   "surah": 44,
+   "ayah": 42,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    19,
+    26
+   ]
+  },
+  "mention": "QM003108",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

@@ -1,0 +1,577 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-azar, Quran-Catalog-isa, Quran-Catalog-lut,
+    Quran-Catalog-musa, Quran-Catalog-nuh, allah, alyasa, ayyub, dawud, harun, ibrahim, ilyas,
+    ishaq, ismail, sulayman, yahya, yaqub, yunus, yusuf, zakariyya
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S006 use Quran-S006-a1, Quran-S006-a100, Quran-S006-a102,
+    Quran-S006-a107, Quran-S006-a108, Quran-S006-a109, Quran-S006-a111, Quran-S006-a114,
+    Quran-S006-a116, Quran-S006-a118, Quran-S006-a119, Quran-S006-a12, Quran-S006-a121,
+    Quran-S006-a124, Quran-S006-a125, Quran-S006-a128, Quran-S006-a136, Quran-S006-a137,
+    Quran-S006-a138, Quran-S006-a14, Quran-S006-a140, Quran-S006-a142, Quran-S006-a144,
+    Quran-S006-a145, Quran-S006-a148, Quran-S006-a149, Quran-S006-a150, Quran-S006-a151,
+    Quran-S006-a152, Quran-S006-a154, Quran-S006-a157, Quran-S006-a159, Quran-S006-a161,
+    Quran-S006-a162, Quran-S006-a164, Quran-S006-a17, Quran-S006-a19, Quran-S006-a21,
+    Quran-S006-a23, Quran-S006-a3, Quran-S006-a31, Quran-S006-a33, Quran-S006-a34, Quran-S006-a35,
+    Quran-S006-a36, Quran-S006-a37, Quran-S006-a39, Quran-S006-a40, Quran-S006-a45, Quran-S006-a46,
+    Quran-S006-a47, Quran-S006-a50, Quran-S006-a53, Quran-S006-a56, Quran-S006-a57, Quran-S006-a58,
+    Quran-S006-a62, Quran-S006-a64, Quran-S006-a70, Quran-S006-a71, Quran-S006-a74, Quran-S006-a75,
+    Quran-S006-a80, Quran-S006-a81, Quran-S006-a83, Quran-S006-a84, Quran-S006-a85, Quran-S006-a86,
+    Quran-S006-a88, Quran-S006-a90, Quran-S006-a91, Quran-S006-a93, Quran-S006-a95
+
+pub qm001192 : Mention allah Quran-S006-a124 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001192 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a124 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a124 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001185 : Mention allah Quran-S006-a111 19 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001185 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a111 19 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a111 19 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001178 : Mention allah Quran-S006-a100 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001178 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a100 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a100 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001220 : Mention allah Quran-S006-a164 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001220 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a164 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a164 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001124 : Mention allah Quran-S006-a37 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm001124 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a37 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (words_at
+  Quran-S006-a37 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (rfl) }
+
+pub qm001136 : Mention allah Quran-S006-a57 18 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001136 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a57 18 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a57 18 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001150 : Mention ishaq Quran-S006-a84 2 [ "\u{625}\u{650}\u{633}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{642}\u{64e}" ]
+qm001150 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 2 [ "\u{625}\u{650}\u{633}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{642}\u{64e}" ]) (words_at
+  Quran-S006-a84 2 [ "\u{625}\u{650}\u{633}\u{652}\u{62d}\u{64e}\u{640}\u{670}\u{642}\u{64e}" ]) (rfl) }
+
+pub qm001118 : Mention allah Quran-S006-a23 7 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001118 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a23 7 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a23 7 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001110 : Mention allah Quran-S006-a1 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001110 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a1 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a1 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001146 : Mention ibrahim Quran-S006-a75 2 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]
+qm001146 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a75 2 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]) (words_at
+  Quran-S006-a75 2 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]) (rfl) }
+
+pub qm001129 : Mention allah Quran-S006-a46 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001129 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a46 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a46 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001139 : Mention allah Quran-S006-a64 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001139 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a64 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a64 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001154 : Mention sulayman Quran-S006-a84 16 [ "\u{648}\u{64e}\u{633}\u{64f}\u{644}\u{64e}\u{64a}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{64e}" ]
+qm001154 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 16 [ "\u{648}\u{64e}\u{633}\u{64f}\u{644}\u{64e}\u{64a}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{64e}" ]) (words_at
+  Quran-S006-a84 16 [ "\u{648}\u{64e}\u{633}\u{64f}\u{644}\u{64e}\u{64a}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{646}\u{64e}" ]) (rfl) }
+
+pub qm001204 : Mention allah Quran-S006-a140 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001204 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a140 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a140 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001207 : Mention allah Quran-S006-a144 31 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001207 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a144 31 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a144 31 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001203 : Mention allah Quran-S006-a140 11 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001203 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a140 11 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a140 11 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001159 : Mention zakariyya Quran-S006-a85 0 [ "\u{648}\u{64e}\u{632}\u{64e}\u{643}\u{64e}\u{631}\u{650}\u{64a}\u{651}\u{64e}\u{627}" ]
+qm001159 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a85 0 [ "\u{648}\u{64e}\u{632}\u{64e}\u{643}\u{64e}\u{631}\u{650}\u{64a}\u{651}\u{64e}\u{627}" ]) (words_at
+  Quran-S006-a85 0 [ "\u{648}\u{64e}\u{632}\u{64e}\u{643}\u{64e}\u{631}\u{650}\u{64a}\u{651}\u{64e}\u{627}" ]) (rfl) }
+
+pub qm001172 : Mention allah Quran-S006-a91 42 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001172 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a91 42 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a91 42 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001205 : Mention allah Quran-S006-a142 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001205 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a142 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a142 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001188 : Mention allah Quran-S006-a118 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001188 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a118 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a118 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001214 : Mention allah Quran-S006-a152 32 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001214 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a152 32 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a152 32 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001148 : Mention allah Quran-S006-a81 8 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001148 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a81 8 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a81 8 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001130 : Mention allah Quran-S006-a46 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001130 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a46 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a46 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001175 : Mention allah Quran-S006-a93 44 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001175 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a93 44 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a93 44 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001211 : Mention allah Quran-S006-a149 1 [ "\u{641}\u{64e}\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001211 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a149 1 [ "\u{641}\u{64e}\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a149 1 [ "\u{641}\u{64e}\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001216 : Mention allah Quran-S006-a157 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001216 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a157 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a157 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001202 : Mention allah Quran-S006-a138 18 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001202 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a138 18 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a138 18 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001209 : Mention allah Quran-S006-a145 27 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001209 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a145 27 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a145 27 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001151 : Mention yaqub Quran-S006-a84 3 [ "\u{648}\u{64e}\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}" ]
+qm001151 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 3 [ "\u{648}\u{64e}\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}" ]) (words_at
+  Quran-S006-a84 3 [ "\u{648}\u{64e}\u{64a}\u{64e}\u{639}\u{652}\u{642}\u{64f}\u{648}\u{628}\u{64e}" ]) (rfl) }
+
+pub qm001164 : Mention alyasa Quran-S006-a86 1 [ "\u{648}\u{64e}\u{671}\u{644}\u{652}\u{64a}\u{64e}\u{633}\u{64e}\u{639}\u{64e}" ]
+qm001164 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a86 1 [ "\u{648}\u{64e}\u{671}\u{644}\u{652}\u{64a}\u{64e}\u{633}\u{64e}\u{639}\u{64e}" ]) (words_at
+  Quran-S006-a86 1 [ "\u{648}\u{64e}\u{671}\u{644}\u{652}\u{64a}\u{64e}\u{633}\u{64e}\u{639}\u{64e}" ]) (rfl) }
+
+pub qm001190 : Mention allah Quran-S006-a121 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001190 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a121 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a121 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001141 : Mention allah Quran-S006-a71 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001141 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a71 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a71 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001218 : Mention ibrahim Quran-S006-a161 10 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]
+qm001218 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a161 10 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]) (words_at
+  Quran-S006-a161 10 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]) (rfl) }
+
+pub qm001163 : Mention ismail Quran-S006-a86 0 [ "\u{648}\u{64e}\u{625}\u{650}\u{633}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{639}\u{650}\u{64a}\u{644}\u{64e}" ]
+qm001163 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a86 0 [ "\u{648}\u{64e}\u{625}\u{650}\u{633}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{639}\u{650}\u{64a}\u{644}\u{64e}" ]) (words_at
+  Quran-S006-a86 0 [ "\u{648}\u{64e}\u{625}\u{650}\u{633}\u{652}\u{645}\u{64e}\u{640}\u{670}\u{639}\u{650}\u{64a}\u{644}\u{64e}" ]) (rfl) }
+
+pub qm001165 : Mention yunus Quran-S006-a86 2 [ "\u{648}\u{64e}\u{64a}\u{64f}\u{648}\u{646}\u{64f}\u{633}\u{64e}" ]
+qm001165 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a86 2 [ "\u{648}\u{64e}\u{64a}\u{64f}\u{648}\u{646}\u{64f}\u{633}\u{64e}" ]) (words_at
+  Quran-S006-a86 2 [ "\u{648}\u{64e}\u{64a}\u{64f}\u{648}\u{646}\u{64f}\u{633}\u{64e}" ]) (rfl) }
+
+pub qm001199 : Mention allah Quran-S006-a136 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001199 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a136 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a136 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001197 : Mention allah Quran-S006-a136 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001197 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a136 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a136 1 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001176 : Mention allah Quran-S006-a95 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm001176 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a95 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (words_at
+  Quran-S006-a95 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (rfl) }
+
+pub qm001142 : Mention allah Quran-S006-a71 16 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001142 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a71 16 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a71 16 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001184 : Mention allah Quran-S006-a109 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001184 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a109 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a109 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001193 : Mention allah Quran-S006-a124 25 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001193 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a124 25 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a124 25 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001210 : Mention allah Quran-S006-a148 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001210 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a148 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a148 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001122 : Mention allah Quran-S006-a35 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001122 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a35 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a35 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001135 : Mention allah Quran-S006-a56 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001135 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a56 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a56 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001144 : Mention ibrahim Quran-S006-a74 3 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64f}" ]
+qm001144 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a74 3 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64f}" ]) (words_at
+  Quran-S006-a74 3 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64f}" ]) (rfl) }
+
+pub qm001191 : Mention allah Quran-S006-a124 12 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001191 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a124 12 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a124 12 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001181 : Mention allah Quran-S006-a108 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001181 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a108 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a108 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001180 : Mention allah Quran-S006-a107 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001180 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a107 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a107 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001201 : Mention allah Quran-S006-a137 15 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001201 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a137 15 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a137 15 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001128 : Mention allah Quran-S006-a45 7 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001128 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a45 7 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a45 7 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001117 : Mention allah Quran-S006-a21 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001117 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a21 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a21 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001177 : Mention allah Quran-S006-a95 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001177 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a95 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a95 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001123 : Mention allah Quran-S006-a36 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001123 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a36 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a36 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001160 : Mention yahya Quran-S006-a85 1 [ "\u{648}\u{64e}\u{64a}\u{64e}\u{62d}\u{652}\u{64a}\u{64e}\u{649}\u{670}" ]
+qm001160 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a85 1 [ "\u{648}\u{64e}\u{64a}\u{64e}\u{62d}\u{652}\u{64a}\u{64e}\u{649}\u{670}" ]) (words_at
+  Quran-S006-a85 1 [ "\u{648}\u{64e}\u{64a}\u{64e}\u{62d}\u{652}\u{64a}\u{64e}\u{649}\u{670}" ]) (rfl) }
+
+pub qm001174 : Mention allah Quran-S006-a93 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001174 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a93 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a93 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001195 : Mention allah Quran-S006-a125 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001195 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a125 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a125 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001147 : Mention allah Quran-S006-a80 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001147 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a80 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a80 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001196 : Mention allah Quran-S006-a128 32 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001196 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a128 32 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a128 32 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001189 : Mention allah Quran-S006-a119 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001189 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a119 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a119 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001127 : Mention allah Quran-S006-a40 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001127 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a40 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a40 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001133 : Mention allah Quran-S006-a53 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001133 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a53 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a53 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001155 : Mention ayyub Quran-S006-a84 17 [ "\u{648}\u{64e}\u{623}\u{64e}\u{64a}\u{651}\u{64f}\u{648}\u{628}\u{64e}" ]
+qm001155 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 17 [ "\u{648}\u{64e}\u{623}\u{64e}\u{64a}\u{651}\u{64f}\u{648}\u{628}\u{64e}" ]) (words_at
+  Quran-S006-a84 17 [ "\u{648}\u{64e}\u{623}\u{64e}\u{64a}\u{651}\u{64f}\u{648}\u{628}\u{64e}" ]) (rfl) }
+
+pub qm001208 : Mention allah Quran-S006-a144 39 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm001208 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a144 39 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (words_at
+  Quran-S006-a144 39 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (rfl) }
+
+pub qm001183 : Mention allah Quran-S006-a109 1 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001183 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a109 1 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a109 1 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001140 : Mention allah Quran-S006-a70 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001140 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a70 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a70 21 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001153 : Mention dawud Quran-S006-a84 15 [ "\u{62f}\u{64e}\u{627}\u{648}\u{64f}\u{6e5}\u{62f}\u{64e}" ]
+qm001153 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 15 [ "\u{62f}\u{64e}\u{627}\u{648}\u{64f}\u{6e5}\u{62f}\u{64e}" ]) (words_at
+  Quran-S006-a84 15 [ "\u{62f}\u{64e}\u{627}\u{648}\u{64f}\u{6e5}\u{62f}\u{64e}" ]) (rfl) }
+
+pub qm001162 : Mention ilyas Quran-S006-a85 3 [ "\u{648}\u{64e}\u{625}\u{650}\u{644}\u{652}\u{64a}\u{64e}\u{627}\u{633}\u{64e}" ]
+qm001162 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a85 3 [ "\u{648}\u{64e}\u{625}\u{650}\u{644}\u{652}\u{64a}\u{64e}\u{627}\u{633}\u{64e}" ]) (words_at
+  Quran-S006-a85 3 [ "\u{648}\u{64e}\u{625}\u{650}\u{644}\u{652}\u{64a}\u{64e}\u{627}\u{633}\u{64e}" ]) (rfl) }
+
+pub qm001114 : Mention allah Quran-S006-a17 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001114 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a17 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a17 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001198 : Mention allah Quran-S006-a136 10 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001198 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a136 10 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a136 10 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001171 : Mention Quran-Catalog-musa Quran-S006-a91 22 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]
+qm001171 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a91 22 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]) (words_at
+  Quran-S006-a91 22 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]) (rfl) }
+
+pub qm001206 : Mention allah Quran-S006-a144 23 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001206 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a144 23 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a144 23 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001131 : Mention allah Quran-S006-a47 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001131 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a47 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a47 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001215 : Mention Quran-Catalog-musa Quran-S006-a154 2 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}" ]
+qm001215 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a154 2 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}" ]) (words_at
+  Quran-S006-a154 2 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}" ]) (rfl) }
+
+pub qm001182 : Mention allah Quran-S006-a108 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm001182 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a108 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (words_at
+  Quran-S006-a108 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (rfl) }
+
+pub qm001186 : Mention allah Quran-S006-a114 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001186 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a114 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a114 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001115 : Mention allah Quran-S006-a19 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001115 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a19 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a19 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001217 : Mention allah Quran-S006-a159 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001217 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a159 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a159 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001168 : Mention allah Quran-S006-a90 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001168 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a90 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a90 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001161 : Mention Quran-Catalog-isa Quran-S006-a85 2 [ "\u{648}\u{64e}\u{639}\u{650}\u{64a}\u{633}\u{64e}\u{649}\u{670}" ]
+qm001161 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a85 2 [ "\u{648}\u{64e}\u{639}\u{650}\u{64a}\u{633}\u{64e}\u{649}\u{670}" ]) (words_at
+  Quran-S006-a85 2 [ "\u{648}\u{64e}\u{639}\u{650}\u{64a}\u{633}\u{64e}\u{649}\u{670}" ]) (rfl) }
+
+pub qm001138 : Mention allah Quran-S006-a62 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001138 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a62 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a62 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001157 : Mention Quran-Catalog-musa Quran-S006-a84 19 [ "\u{648}\u{64e}\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]
+qm001157 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 19 [ "\u{648}\u{64e}\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]) (words_at
+  Quran-S006-a84 19 [ "\u{648}\u{64e}\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]) (rfl) }
+
+pub qm001194 : Mention allah Quran-S006-a125 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001194 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a125 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a125 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001152 : Mention Quran-Catalog-nuh Quran-S006-a84 8 [ "\u{648}\u{64e}\u{646}\u{64f}\u{648}\u{62d}\u{64b}\u{627}" ]
+qm001152 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 8 [ "\u{648}\u{64e}\u{646}\u{64f}\u{648}\u{62d}\u{64b}\u{627}" ]) (words_at
+  Quran-S006-a84 8 [ "\u{648}\u{64e}\u{646}\u{64f}\u{648}\u{62d}\u{64b}\u{627}" ]) (rfl) }
+
+pub qm001158 : Mention harun Quran-S006-a84 20 [ "\u{648}\u{64e}\u{647}\u{64e}\u{640}\u{670}\u{631}\u{64f}\u{648}\u{646}\u{64e}" ]
+qm001158 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 20 [ "\u{648}\u{64e}\u{647}\u{64e}\u{640}\u{670}\u{631}\u{64f}\u{648}\u{646}\u{64e}" ]) (words_at
+  Quran-S006-a84 20 [ "\u{648}\u{64e}\u{647}\u{64e}\u{640}\u{670}\u{631}\u{64f}\u{648}\u{646}\u{64e}" ]) (rfl) }
+
+pub qm001219 : Mention allah Quran-S006-a162 6 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001219 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a162 6 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a162 6 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001125 : Mention allah Quran-S006-a39 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001125 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a39 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a39 10 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001134 : Mention allah Quran-S006-a53 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001134 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a53 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a53 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001170 : Mention allah Quran-S006-a91 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001170 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a91 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a91 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001120 : Mention allah Quran-S006-a33 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001120 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a33 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a33 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001200 : Mention allah Quran-S006-a136 25 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001200 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a136 25 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a136 25 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001212 : Mention allah Quran-S006-a150 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm001212 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a150 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (words_at
+  Quran-S006-a150 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (rfl) }
+
+pub qm001112 : Mention allah Quran-S006-a12 8 [ "\u{644}\u{651}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001112 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a12 8 [ "\u{644}\u{651}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a12 8 [ "\u{644}\u{651}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001167 : Mention allah Quran-S006-a88 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001167 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a88 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a88 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001132 : Mention allah Quran-S006-a50 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001132 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a50 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a50 6 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001156 : Mention yusuf Quran-S006-a84 18 [ "\u{648}\u{64e}\u{64a}\u{64f}\u{648}\u{633}\u{64f}\u{641}\u{64e}" ]
+qm001156 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a84 18 [ "\u{648}\u{64e}\u{64a}\u{64f}\u{648}\u{633}\u{64f}\u{641}\u{64e}" ]) (words_at
+  Quran-S006-a84 18 [ "\u{648}\u{64e}\u{64a}\u{64f}\u{648}\u{633}\u{64f}\u{641}\u{64e}" ]) (rfl) }
+
+pub qm001166 : Mention Quran-Catalog-lut Quran-S006-a86 3 [ "\u{648}\u{64e}\u{644}\u{64f}\u{648}\u{637}\u{64b}\u{627}" ]
+qm001166 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a86 3 [ "\u{648}\u{64e}\u{644}\u{64f}\u{648}\u{637}\u{64b}\u{627}" ]) (words_at
+  Quran-S006-a86 3 [ "\u{648}\u{64e}\u{644}\u{64f}\u{648}\u{637}\u{64b}\u{627}" ]) (rfl) }
+
+pub qm001145 : Mention Quran-Catalog-azar Quran-S006-a74 5 [ "\u{621}\u{64e}\u{627}\u{632}\u{64e}\u{631}\u{64e}" ]
+qm001145 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a74 5 [ "\u{621}\u{64e}\u{627}\u{632}\u{64e}\u{631}\u{64e}" ]) (words_at
+  Quran-S006-a74 5 [ "\u{621}\u{64e}\u{627}\u{632}\u{64e}\u{631}\u{64e}" ]) (rfl) }
+
+pub qm001116 : Mention allah Quran-S006-a19 26 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001116 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a19 26 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a19 26 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001169 : Mention allah Quran-S006-a91 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm001169 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a91 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (words_at
+  Quran-S006-a91 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]) (rfl) }
+
+pub qm001187 : Mention allah Quran-S006-a116 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001187 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a116 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a116 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001111 : Mention allah Quran-S006-a3 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001111 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a3 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a3 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001121 : Mention allah Quran-S006-a34 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001121 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a34 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a34 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001143 : Mention allah Quran-S006-a71 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001143 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a71 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a71 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001149 : Mention ibrahim Quran-S006-a83 3 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]
+qm001149 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a83 3 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]) (words_at
+  Quran-S006-a83 3 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64e}" ]) (rfl) }
+
+pub qm001113 : Mention allah Quran-S006-a14 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001113 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a14 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a14 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001179 : Mention allah Quran-S006-a102 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001179 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a102 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a102 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001137 : Mention allah Quran-S006-a58 12 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001137 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a58 12 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a58 12 [ "\u{648}\u{64e}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }
+
+pub qm001173 : Mention allah Quran-S006-a93 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001173 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a93 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a93 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001119 : Mention allah Quran-S006-a31 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001119 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a31 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a31 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001126 : Mention allah Quran-S006-a40 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm001126 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a40 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (words_at
+  Quran-S006-a40 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]) (rfl) }
+
+pub qm001213 : Mention allah Quran-S006-a151 41 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm001213 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S006-a151 41 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (words_at
+  Quran-S006-a151 41 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]) (rfl) }

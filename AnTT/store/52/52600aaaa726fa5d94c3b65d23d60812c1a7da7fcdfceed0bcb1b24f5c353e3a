@@ -1,0 +1,13 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use quraysh
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S106 use Quran-S106-a1
+
+pub qm003625 : Mention quraysh Quran-S106-a1 1 [ "\u{642}\u{64f}\u{631}\u{64e}\u{64a}\u{652}\u{634}\u{64d}" ]
+qm003625 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S106-a1 1 [ "\u{642}\u{64f}\u{631}\u{64e}\u{64a}\u{652}\u{634}\u{64d}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

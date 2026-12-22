@@ -1,0 +1,158 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S065 use Quran-S065-a1, Quran-S065-a10, Quran-S065-a11, Quran-S065-a12,
+    Quran-S065-a2, Quran-S065-a3, Quran-S065-a4, Quran-S065-a5, Quran-S065-a7
+
+pub qm003498 : Mention allah Quran-S065-a2 14 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003498 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a2 14 [ "\u{644}\u{650}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003499 : Mention allah Quran-S065-a2 22 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003499 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a2 22 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003495 : Mention allah Quran-S065-a1 28 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003495 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a1 28 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003512 : Mention allah Quran-S065-a10 15 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003512 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a10 15 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003514 : Mention allah Quran-S065-a11 18 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003514 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a11 18 [ "\u{628}\u{650}\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003509 : Mention allah Quran-S065-a7 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003509 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a7 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003511 : Mention allah Quran-S065-a10 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003511 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a10 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003497 : Mention allah Quran-S065-a1 41 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003497 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a1 41 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003501 : Mention allah Quran-S065-a3 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003501 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a3 9 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003517 : Mention allah Quran-S065-a12 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003517 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a12 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003510 : Mention allah Quran-S065-a10 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003510 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a10 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003506 : Mention allah Quran-S065-a5 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003506 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a5 8 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003502 : Mention allah Quran-S065-a3 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003502 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a3 14 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003516 : Mention allah Quran-S065-a12 0 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003516 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a12 0 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003513 : Mention allah Quran-S065-a11 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003513 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a11 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003504 : Mention allah Quran-S065-a4 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003504 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a4 24 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003507 : Mention allah Quran-S065-a7 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003507 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a7 13 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003496 : Mention allah Quran-S065-a1 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003496 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a1 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003518 : Mention allah Quran-S065-a12 19 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003518 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a12 19 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003508 : Mention allah Quran-S065-a7 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003508 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a7 17 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003503 : Mention allah Quran-S065-a3 20 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003503 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a3 20 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003505 : Mention allah Quran-S065-a5 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003505 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a5 2 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003494 : Mention allah Quran-S065-a1 11 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003494 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a1 11 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003515 : Mention allah Quran-S065-a11 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003515 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a11 33 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003500 : Mention allah Quran-S065-a2 28 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003500 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S065-a2 28 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

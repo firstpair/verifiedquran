@@ -1,0 +1,8 @@
+from ml.LeanText use strLit
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub allah : Entity
+allah = record { slug = (strLit "allah") }
+
+abbrev pub Quran-Catalog-tur : Entity
+Quran-Catalog-tur = record { slug = (strLit "tur") }

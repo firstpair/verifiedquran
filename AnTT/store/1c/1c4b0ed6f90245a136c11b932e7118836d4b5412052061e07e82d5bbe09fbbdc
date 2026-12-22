@@ -1,0 +1,22 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-tur, allah, sinai
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S095 use Quran-S095-a2, Quran-S095-a8
+
+pub qm003618 : Mention sinai Quran-S095-a2 1 [ "سِينِينَ" ]
+qm003618 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S095-a2 1 [ "سِينِينَ" ]) (words_at
+  Quran-S095-a2 1 [ "سِينِينَ" ]) (rfl) }
+
+pub qm003619 : Mention allah Quran-S095-a8 1 [ "ٱللَّهُ" ]
+qm003619 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S095-a8 1 [ "ٱللَّهُ" ]) (words_at
+  Quran-S095-a8 1 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm003617 : Mention Quran-Catalog-tur Quran-S095-a2 0 [ "وَطُورِ" ]
+qm003617 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S095-a2 0 [ "وَطُورِ" ]) (words_at
+  Quran-S095-a2 0 [ "وَطُورِ" ]) (rfl) }

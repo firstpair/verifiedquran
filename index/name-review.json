@@ -1,0 +1,17 @@
+{
+ "policy": "One row per candidate a reviewer decided by hand, keyed surah:ayah:token:count:entity. Reviewed by Claude against the Arabic and both translations on 2026-12-22; no human scholar has reviewed these yet.",
+ "decisions": {
+  "1:4:0:1:malik": {"status": "rejected", "reason": "Here the word is a title of God, Master of the Day of Judgment. The angel Malik is named only in 43:77."},
+  "3:26:2:1:malik": {"status": "rejected", "reason": "Owner of sovereignty, said of God."},
+  "2:61:33:1:misr": {"status": "unresolved", "reason": "The word is indefinite here. It is read either as any town or as Egypt. The English witness has a town."}
+ },
+ "notes": {
+  "19:28:1:1:harun": "The people address Maryam as sister of Harun. Readers differ on whether this is Harun the brother of Musa, named as her forebear, or a man of her own time with the same name. The mention records the name. It does not settle the referent.",
+  "3:33:9:1:imran": "The house of Imran. Readers differ on whether this Imran is the father of Musa and Harun or the father of Maryam named in 3:35.",
+  "3:93:10:1:yaqub": "The verse says Israil. The English witness glosses the name as Jacob.",
+  "19:58:17:1:yaqub": "The verse says Israil, beside Ibrahim. The English witness glosses the name as Jacob.",
+  "12:6:12:1:yaqub": "Part of the phrase the house of Yaqub.",
+  "27:30:2:1:sulayman": "The letter is said to be from Sulayman.",
+  "61:6:23:1:muhammad": "The verse gives the name Ahmad in the words of Isa. The English witness identifies it with Muhammad."
+ }
+}

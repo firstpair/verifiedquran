@@ -1,0 +1,63 @@
+from ml.LeanText use strLit
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub Quran-Catalog-musa : Entity
+Quran-Catalog-musa = record { slug = (strLit "musa") }
+
+abbrev pub yusuf : Entity
+yusuf = record { slug = (strLit "yusuf") }
+
+abbrev pub harun : Entity
+harun = record { slug = (strLit "harun") }
+
+abbrev pub ilyas : Entity
+ilyas = record { slug = (strLit "ilyas") }
+
+abbrev pub Quran-Catalog-lut : Entity
+Quran-Catalog-lut = record { slug = (strLit "lut") }
+
+abbrev pub dawud : Entity
+dawud = record { slug = (strLit "dawud") }
+
+abbrev pub yunus : Entity
+yunus = record { slug = (strLit "yunus") }
+
+abbrev pub allah : Entity
+allah = record { slug = (strLit "allah") }
+
+abbrev pub yahya : Entity
+yahya = record { slug = (strLit "yahya") }
+
+abbrev pub zakariyya : Entity
+zakariyya =
+  record { slug = (strLit "zakariyya") }
+
+abbrev pub Quran-Catalog-nuh : Entity
+Quran-Catalog-nuh = record { slug = (strLit "nuh") }
+
+abbrev pub alyasa : Entity
+alyasa = record { slug = (strLit "alyasa") }
+
+abbrev pub ismail : Entity
+ismail = record { slug = (strLit "ismail") }
+
+abbrev pub Quran-Catalog-azar : Entity
+Quran-Catalog-azar = record { slug = (strLit "azar") }
+
+abbrev pub ayyub : Entity
+ayyub = record { slug = (strLit "ayyub") }
+
+abbrev pub ishaq : Entity
+ishaq = record { slug = (strLit "ishaq") }
+
+abbrev pub yaqub : Entity
+yaqub = record { slug = (strLit "yaqub") }
+
+abbrev pub sulayman : Entity
+sulayman = record { slug = (strLit "sulayman") }
+
+abbrev pub ibrahim : Entity
+ibrahim = record { slug = (strLit "ibrahim") }
+
+abbrev pub Quran-Catalog-isa : Entity
+Quran-Catalog-isa = record { slug = (strLit "isa") }

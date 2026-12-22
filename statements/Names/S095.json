@@ -1,0 +1,71 @@
+[
+ {
+  "theorem": "Quran.Names.S095.QM003617",
+  "kind": "mention",
+  "title": "al-Tur is named in 95:2",
+  "source": "Quran 95:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:2",
+  "span": {
+   "surah": 95,
+   "ayah": 2,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    7
+   ]
+  },
+  "mention": "QM003617",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "tur"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S095.QM003618",
+  "kind": "mention",
+  "title": "Sina is named in 95:2",
+  "source": "Quran 95:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:2",
+  "span": {
+   "surah": 95,
+   "ayah": 2,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    8,
+    16
+   ]
+  },
+  "mention": "QM003618",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "sinai"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S095.QM003619",
+  "kind": "mention",
+  "title": "Allah is named in 95:8",
+  "source": "Quran 95:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#95:8",
+  "span": {
+   "surah": 95,
+   "ayah": 8,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    9,
+    16
+   ]
+  },
+  "mention": "QM003619",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

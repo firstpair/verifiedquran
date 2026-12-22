@@ -1,0 +1,25 @@
+[
+ {
+  "theorem": "Quran.Names.S096.QM003620",
+  "kind": "mention",
+  "title": "Allah is named in 96:14",
+  "source": "Quran 96:14",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#96:14",
+  "span": {
+   "surah": 96,
+   "ayah": 14,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    23,
+    30
+   ]
+  },
+  "mention": "QM003620",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

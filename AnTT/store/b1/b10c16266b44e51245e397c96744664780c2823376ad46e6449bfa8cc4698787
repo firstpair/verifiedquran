@@ -1,0 +1,56 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-ad, Quran-Catalog-lat, Quran-Catalog-musa,
+    Quran-Catalog-nuh, Quran-Catalog-uzza, allah, ibrahim, manat, thamud
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S053 use Quran-S053-a19, Quran-S053-a20, Quran-S053-a23, Quran-S053-a25,
+    Quran-S053-a26, Quran-S053-a31, Quran-S053-a36, Quran-S053-a37, Quran-S053-a50, Quran-S053-a51,
+    Quran-S053-a52, Quran-S053-a58, Quran-S053-a62
+from ml.VerifiedQuran.Names.S053 use qm003282 as qm003282′, qm003276 as qm003276′, qm003275 as
+    qm003275′, qm003277 as qm003277′, qm003281 as qm003281′, qm003272 as qm003272′, qm003280 as
+    qm003280′, qm003271 as qm003271′, qm003274 as qm003274′, qm003279 as qm003279′, qm003284 as
+    qm003284′, qm003273 as qm003273′, qm003283 as qm003283′, qm003278 as qm003278′
+
+pub qm003282 : Mention Quran-Catalog-nuh Quran-S053-a52 1 [ "نُوحٍ" ]
+qm003282 = qm003282′
+
+pub qm003276 : Mention allah Quran-S053-a26 15 [ "ٱللَّهُ" ]
+qm003276 = qm003276′
+
+pub qm003275 : Mention allah Quran-S053-a25 0 [ "فَلِلَّهِ" ]
+qm003275 = qm003275′
+
+pub qm003277 : Mention allah Quran-S053-a31 0 [ "وَلِلَّهِ" ]
+qm003277 = qm003277′
+
+pub qm003281 : Mention thamud Quran-S053-a51 0 [ "وَثَمُودَا۟" ]
+qm003281 = qm003281′
+
+pub qm003272 : Mention Quran-Catalog-uzza Quran-S053-a19 2 [ "وَٱلْعُزَّىٰ" ]
+qm003272 = qm003272′
+
+pub qm003280 : Mention Quran-Catalog-ad Quran-S053-a50 2 [ "عَادًا" ]
+qm003280 = qm003280′
+
+pub qm003271 : Mention Quran-Catalog-lat Quran-S053-a19 1 [ "ٱللَّـٰتَ" ]
+qm003271 = qm003271′
+
+pub qm003274 : Mention allah Quran-S053-a23 9 [ "ٱللَّهُ" ]
+qm003274 = qm003274′
+
+pub qm003279 : Mention ibrahim Quran-S053-a37 0 [ "وَإِبْرَٰهِيمَ" ]
+qm003279 = qm003279′
+
+pub qm003284 : Mention allah Quran-S053-a62 1 [ "لِلَّهِ" ]
+qm003284 = qm003284′
+
+pub qm003273 : Mention manat Quran-S053-a20 0 [ "وَمَنَوٰةَ" ]
+qm003273 = qm003273′
+
+pub qm003283 : Mention allah Quran-S053-a58 4 [ "ٱللَّهِ" ]
+qm003283 = qm003283′
+
+pub qm003278 : Mention Quran-Catalog-musa Quran-S053-a36 6 [ "مُوسَىٰ" ]
+qm003278 = qm003278′

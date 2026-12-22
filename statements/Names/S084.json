@@ -1,0 +1,25 @@
+[
+ {
+  "theorem": "Quran.Names.S084.QM003599",
+  "kind": "mention",
+  "title": "Allah is named in 84:23",
+  "source": "Quran 84:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#84:23",
+  "span": {
+   "surah": 84,
+   "ayah": 23,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    9
+   ]
+  },
+  "mention": "QM003599",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

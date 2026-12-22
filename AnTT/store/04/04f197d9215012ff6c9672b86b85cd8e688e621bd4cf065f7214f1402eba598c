@@ -1,0 +1,52 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-saba, allah, dawud, iblis, sulayman
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S034 use Quran-S034-a1, Quran-S034-a10, Quran-S034-a12, Quran-S034-a13,
+    Quran-S034-a15, Quran-S034-a20, Quran-S034-a22, Quran-S034-a24, Quran-S034-a27, Quran-S034-a33,
+    Quran-S034-a46, Quran-S034-a47, Quran-S034-a8
+from ml.VerifiedQuran.Names.S034 use qm002802 as qm002802′, qm002794 as qm002794′, qm002805 as
+    qm002805′, qm002797 as qm002797′, qm002804 as qm002804′, qm002795 as qm002795′, qm002796 as
+    qm002796′, qm002799 as qm002799′, qm002800 as qm002800′, qm002801 as qm002801′, qm002803 as
+    qm002803′, qm002798 as qm002798′, qm002793 as qm002793′
+
+pub qm002802 : Mention allah Quran-S034-a27 11 [ "ٱللَّهُ" ]
+qm002802 = qm002802′
+
+pub qm002794 : Mention allah Quran-S034-a8 2 [ "ٱللَّهِ" ]
+qm002794 = qm002794′
+
+pub qm002805 : Mention allah Quran-S034-a47 12 [ "ٱللَّهِ" ]
+qm002805 = qm002805′
+
+pub qm002797 : Mention dawud Quran-S034-a13 14 [ "دَاوُۥدَ" ]
+qm002797 = qm002797′
+
+pub qm002804 : Mention allah Quran-S034-a46 8 [ "لِلَّهِ" ]
+qm002804 = qm002804′
+
+pub qm002795 : Mention dawud Quran-S034-a10 3 [ "دَاوُۥدَ" ]
+qm002795 = qm002795′
+
+pub qm002796 : Mention sulayman Quran-S034-a12 0 [ "وَلِسُلَيْمَـٰنَ" ]
+qm002796 = qm002796′
+
+pub qm002799 : Mention iblis Quran-S034-a20 3 [ "إِبْلِيسُ" ]
+qm002799 = qm002799′
+
+pub qm002800 : Mention allah Quran-S034-a22 6 [ "ٱللَّهِ" ]
+qm002800 = qm002800′
+
+pub qm002801 : Mention allah Quran-S034-a24 9 [ "ٱللَّهُ" ]
+qm002801 = qm002801′
+
+pub qm002803 : Mention allah Quran-S034-a33 13 [ "بِٱللَّهِ" ]
+qm002803 = qm002803′
+
+pub qm002798 : Mention Quran-Catalog-saba Quran-S034-a15 2 [ "لِسَبَإٍ" ]
+qm002798 = qm002798′
+
+pub qm002793 : Mention allah Quran-S034-a1 1 [ "لِلَّهِ" ]
+qm002793 = qm002793′

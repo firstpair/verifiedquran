@@ -1,0 +1,30 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-adam, allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S036 use Quran-S036-a47, Quran-S036-a60, Quran-S036-a74
+
+pub qm002842 : Mention allah Quran-S036-a47 6 [ "ٱللَّهُ" ]
+qm002842 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S036-a47 6 [ "ٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm002845 : Mention allah Quran-S036-a74 3 [ "ٱللَّهِ" ]
+qm002845 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S036-a74 3 [ "ٱللَّهِ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm002843 : Mention allah Quran-S036-a47 16 [ "ٱللَّهُ" ]
+qm002843 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S036-a47 16 [ "ٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm002844 : Mention Quran-Catalog-adam Quran-S036-a60 5 [ "ءَادَمَ" ]
+qm002844 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Quran-S036-a60 5 [ "ءَادَمَ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }

@@ -1,0 +1,141 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S058 use Quran-S058-a1, Quran-S058-a10, Quran-S058-a11, Quran-S058-a12,
+    Quran-S058-a13, Quran-S058-a14, Quran-S058-a15, Quran-S058-a16, Quran-S058-a17, Quran-S058-a18,
+    Quran-S058-a19, Quran-S058-a2, Quran-S058-a20, Quran-S058-a21, Quran-S058-a22, Quran-S058-a3,
+    Quran-S058-a4, Quran-S058-a5, Quran-S058-a6, Quran-S058-a7, Quran-S058-a8, Quran-S058-a9
+from ml.VerifiedQuran.Names.S058 use qm003335 as qm003335′, qm003344 as qm003344′, qm003346 as
+    qm003346′, qm003359 as qm003359′, qm003336 as qm003336′, qm003337 as qm003337′, qm003338 as
+    qm003338′, qm003349 as qm003349′, qm003351 as qm003351′, qm003329 as qm003329′, qm003341 as
+    qm003341′, qm003361 as qm003361′, qm003367 as qm003367′, qm003330 as qm003330′, qm003360 as
+    qm003360′, qm003347 as qm003347′, qm003362 as qm003362′, qm003364 as qm003364′, qm003366 as
+    qm003366′, qm003365 as qm003365′, qm003342 as qm003342′, qm003343 as qm003343′, qm003334 as
+    qm003334′, qm003340 as qm003340′, qm003350 as qm003350′, qm003339 as qm003339′, qm003356 as
+    qm003356′, qm003358 as qm003358′, qm003333 as qm003333′, qm003355 as qm003355′, qm003348 as
+    qm003348′, qm003352 as qm003352′, qm003354 as qm003354′, qm003328 as qm003328′, qm003331 as
+    qm003331′, qm003345 as qm003345′, qm003353 as qm003353′, qm003357 as qm003357′, qm003363 as
+    qm003363′, qm003332 as qm003332′
+
+pub qm003335 : Mention allah Quran-S058-a4 25 [ "ٱللَّهِ" ]
+qm003335 = qm003335′
+
+pub qm003344 : Mention allah Quran-S058-a9 16 [ "ٱللَّهَ" ]
+qm003344 = qm003344′
+
+pub qm003346 : Mention allah Quran-S058-a10 15 [ "ٱللَّهِ" ]
+qm003346 = qm003346′
+
+pub qm003359 : Mention allah Quran-S058-a19 5 [ "ٱللَّهِ" ]
+qm003359 = qm003359′
+
+pub qm003336 : Mention allah Quran-S058-a5 3 [ "ٱللَّهَ" ]
+qm003336 = qm003336′
+
+pub qm003337 : Mention allah Quran-S058-a6 2 [ "ٱللَّهُ" ]
+qm003337 = qm003337′
+
+pub qm003338 : Mention allah Quran-S058-a6 9 [ "ٱللَّهُ" ]
+qm003338 = qm003338′
+
+pub qm003349 : Mention allah Quran-S058-a11 28 [ "وَٱللَّهُ" ]
+qm003349 = qm003349′
+
+pub qm003351 : Mention allah Quran-S058-a13 12 [ "ٱللَّهُ" ]
+qm003351 = qm003351′
+
+pub qm003329 : Mention allah Quran-S058-a1 10 [ "ٱللَّهِ" ]
+qm003329 = qm003329′
+
+pub qm003341 : Mention allah Quran-S058-a7 46 [ "ٱللَّهَ" ]
+qm003341 = qm003341′
+
+pub qm003361 : Mention allah Quran-S058-a21 1 [ "ٱللَّهُ" ]
+qm003361 = qm003361′
+
+pub qm003367 : Mention allah Quran-S058-a22 53 [ "ٱللَّهِ" ]
+qm003367 = qm003367′
+
+pub qm003330 : Mention allah Quran-S058-a1 11 [ "وَٱللَّهُ" ]
+qm003330 = qm003330′
+
+pub qm003360 : Mention allah Quran-S058-a20 3 [ "ٱللَّهَ" ]
+qm003360 = qm003360′
+
+pub qm003347 : Mention allah Quran-S058-a11 11 [ "ٱللَّهُ" ]
+qm003347 = qm003347′
+
+pub qm003362 : Mention allah Quran-S058-a21 7 [ "ٱللَّهَ" ]
+qm003362 = qm003362′
+
+pub qm003364 : Mention allah Quran-S058-a22 10 [ "ٱللَّهَ" ]
+qm003364 = qm003364′
+
+pub qm003366 : Mention allah Quran-S058-a22 48 [ "ٱللَّهِ" ]
+qm003366 = qm003366′
+
+pub qm003365 : Mention allah Quran-S058-a22 41 [ "ٱللَّهُ" ]
+qm003365 = qm003365′
+
+pub qm003342 : Mention allah Quran-S058-a8 24 [ "ٱللَّهُ" ]
+qm003342 = qm003342′
+
+pub qm003343 : Mention allah Quran-S058-a8 30 [ "ٱللَّهُ" ]
+qm003343 = qm003343′
+
+pub qm003334 : Mention allah Quran-S058-a4 20 [ "بِٱللَّهِ" ]
+qm003334 = qm003334′
+
+pub qm003340 : Mention allah Quran-S058-a7 3 [ "ٱللَّهَ" ]
+qm003340 = qm003340′
+
+pub qm003350 : Mention allah Quran-S058-a12 21 [ "ٱللَّهَ" ]
+qm003350 = qm003350′
+
+pub qm003339 : Mention allah Quran-S058-a6 12 [ "وَٱللَّهُ" ]
+qm003339 = qm003339′
+
+pub qm003356 : Mention allah Quran-S058-a16 6 [ "ٱللَّهِ" ]
+qm003356 = qm003356′
+
+pub qm003358 : Mention allah Quran-S058-a18 2 [ "ٱللَّهُ" ]
+qm003358 = qm003358′
+
+pub qm003333 : Mention allah Quran-S058-a3 19 [ "وَٱللَّهُ" ]
+qm003333 = qm003333′
+
+pub qm003355 : Mention allah Quran-S058-a15 1 [ "ٱللَّهُ" ]
+qm003355 = qm003355′
+
+pub qm003348 : Mention allah Quran-S058-a11 19 [ "ٱللَّهُ" ]
+qm003348 = qm003348′
+
+pub qm003352 : Mention allah Quran-S058-a13 19 [ "ٱللَّهَ" ]
+qm003352 = qm003352′
+
+pub qm003354 : Mention allah Quran-S058-a14 8 [ "ٱللَّهُ" ]
+qm003354 = qm003354′
+
+pub qm003328 : Mention allah Quran-S058-a1 2 [ "ٱللَّهُ" ]
+qm003328 = qm003328′
+
+pub qm003331 : Mention allah Quran-S058-a1 16 [ "ٱللَّهَ" ]
+qm003331 = qm003331′
+
+pub qm003345 : Mention allah Quran-S058-a10 12 [ "ٱللَّهِ" ]
+qm003345 = qm003345′
+
+pub qm003353 : Mention allah Quran-S058-a13 22 [ "وَٱللَّهُ" ]
+qm003353 = qm003353′
+
+pub qm003357 : Mention allah Quran-S058-a17 7 [ "ٱللَّهِ" ]
+qm003357 = qm003357′
+
+pub qm003363 : Mention allah Quran-S058-a22 4 [ "بِٱللَّهِ" ]
+qm003363 = qm003363′
+
+pub qm003332 : Mention allah Quran-S058-a2 23 [ "ٱللَّهَ" ]
+qm003332 = qm003332′

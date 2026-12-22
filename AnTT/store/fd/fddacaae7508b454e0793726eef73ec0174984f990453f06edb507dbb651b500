@@ -1,0 +1,22 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, thamud
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S091 use Quran-S091-a11, Quran-S091-a13
+
+pub qm003614 : Mention thamud Quran-S091-a11 1 [ "ثَمُودُ" ]
+qm003614 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S091-a11 1 [ "ثَمُودُ" ]) (words_at
+  Quran-S091-a11 1 [ "ثَمُودُ" ]) (rfl) }
+
+pub qm003615 : Mention allah Quran-S091-a13 3 [ "ٱللَّهِ" ]
+qm003615 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S091-a13 3 [ "ٱللَّهِ" ]) (words_at
+  Quran-S091-a13 3 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm003616 : Mention allah Quran-S091-a13 5 [ "ٱللَّهِ" ]
+qm003616 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S091-a13 5 [ "ٱللَّهِ" ]) (words_at
+  Quran-S091-a13 5 [ "ٱللَّهِ" ]) (rfl) }

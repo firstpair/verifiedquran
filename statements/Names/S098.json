@@ -1,0 +1,71 @@
+[
+ {
+  "theorem": "Quran.Names.S098.QM003621",
+  "kind": "mention",
+  "title": "Allah is named in 98:2",
+  "source": "Quran 98:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#98:2",
+  "span": {
+   "surah": 98,
+   "ayah": 2,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    14,
+    21
+   ]
+  },
+  "mention": "QM003621",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S098.QM003622",
+  "kind": "mention",
+  "title": "Allah is named in 98:5",
+  "source": "Quran 98:5",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#98:5",
+  "span": {
+   "surah": 98,
+   "ayah": 5,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    39,
+    46
+   ]
+  },
+  "mention": "QM003622",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S098.QM003623",
+  "kind": "mention",
+  "title": "Allah is named in 98:8",
+  "source": "Quran 98:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#98:8",
+  "span": {
+   "surah": 98,
+   "ayah": 8,
+   "token_start": 14,
+   "token_count": 1,
+   "scalars": [
+    120,
+    127
+   ]
+  },
+  "mention": "QM003623",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

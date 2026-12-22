@@ -1,0 +1,12 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S088 use Quran-S088-a24
+
+pub qm003609 : Mention allah Quran-S088-a24 1 [ "ٱللَّهُ" ]
+qm003609 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S088-a24 1 [ "ٱللَّهُ" ]) (words_at
+  Quran-S088-a24 1 [ "ٱللَّهُ" ]) (rfl) }

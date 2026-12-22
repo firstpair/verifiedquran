@@ -1,0 +1,10 @@
+{
+ "policy": "Mentions that no name form can nominate: participants the verse leaves unnamed. Each proposal cites its basis.",
+ "mentions": [
+  {"ref": "12:4:3:1:unnamed", "surah": 12, "ayah": 4, "token_start": 3, "token_count": 1, "kind": "unnamed",
+   "proposed": [{"entity": "yaqub", "status": "proposed",
+     "basis": "The verse says his father and gives no name. In 12:6, in the reply, the phrase the house of Yaqub appears. The English witness adds the footnote Prophet Jacob at this word.",
+     "sources": ["Quran 12:6", "quranenc-english-rwwad-1.0.22, footnote 1 to 12:4"]}],
+   "note": "The token carries a preposition and a possessive pronoun: to his father. The pronoun refers back to Yusuf."}
+ ]
+}

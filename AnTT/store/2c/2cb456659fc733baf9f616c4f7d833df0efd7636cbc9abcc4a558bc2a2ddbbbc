@@ -1,0 +1,14 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub firawn : Entity
+firawn = record { slug = "firawn" }
+
+abbrev pub bani_israil : Entity
+bani_israil =
+  record { slug = "bani-israil" }
+
+abbrev pub tubba : Entity
+tubba = record { slug = "tubba" }
+
+abbrev pub allah : Entity
+allah = record { slug = "allah" }

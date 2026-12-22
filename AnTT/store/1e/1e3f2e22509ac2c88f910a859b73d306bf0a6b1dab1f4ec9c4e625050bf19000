@@ -1,0 +1,21 @@
+from ml.Init.Prelude use List, String
+
+abbrev pub Quran-S069-a33 : List {0} String
+Quran-S069-a33 =
+  [ "إِنَّهُۥ", "كَانَ", "لَا", "يُؤْمِنُ", "بِٱللَّهِ", "ٱلْعَظِيمِ" ]
+
+abbrev pub Quran-S069-a9 : List {0} String
+Quran-S069-a9 =
+  [ "وَجَآءَ", "فِرْعَوْنُ", "وَمَن", "قَبْلَهُۥ", "وَٱلْمُؤْتَفِكَـٰتُ", "بِٱلْخَاطِئَةِ" ]
+
+abbrev pub Quran-S069-a5 : List {0} String
+Quran-S069-a5 =
+  [ "فَأَمَّا", "ثَمُودُ", "فَأُهْلِكُوا۟", "بِٱلطَّاغِيَةِ" ]
+
+abbrev pub Quran-S069-a6 : List {0} String
+Quran-S069-a6 =
+  [ "وَأَمَّا", "عَادٌ", "فَأُهْلِكُوا۟", "بِرِيحٍ", "صَرْصَرٍ", "عَاتِيَةٍ" ]
+
+abbrev pub Quran-S069-a4 : List {0} String
+Quran-S069-a4 =
+  [ "كَذَّبَتْ", "ثَمُودُ", "وَعَادٌۢ", "بِٱلْقَارِعَةِ" ]

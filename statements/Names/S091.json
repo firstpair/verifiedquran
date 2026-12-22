@@ -1,0 +1,71 @@
+[
+ {
+  "theorem": "Quran.Names.S091.QM003614",
+  "kind": "mention",
+  "title": "Thamud is named in 91:11",
+  "source": "Quran 91:11",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#91:11",
+  "span": {
+   "surah": 91,
+   "ayah": 11,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    10,
+    17
+   ]
+  },
+  "mention": "QM003614",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "thamud"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S091.QM003615",
+  "kind": "mention",
+  "title": "Allah is named in 91:13",
+  "source": "Quran 91:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#91:13",
+  "span": {
+   "surah": 91,
+   "ayah": 13,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    23,
+    30
+   ]
+  },
+  "mention": "QM003615",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S091.QM003616",
+  "kind": "mention",
+  "title": "Allah is named in 91:13",
+  "source": "Quran 91:13",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#91:13",
+  "span": {
+   "surah": 91,
+   "ayah": 13,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    39,
+    46
+   ]
+  },
+  "mention": "QM003616",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

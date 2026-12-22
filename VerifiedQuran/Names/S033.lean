@@ -1,0 +1,111 @@
+import VerifiedQuran.Text.S033
+import VerifiedQuran.Catalog
+import VerifiedQuran.Mention
+
+/-! Mentions of named entities in surah 33, one theorem per row of index/mentions.json.
+Written by scripts/build_name_proofs.py. Words are copied from the witness. -/
+namespace Quran.Names.S033
+open Quran
+
+theorem QM002693 : Mention Catalog.allah S033.a1 3 ["ٱللَّهَ"] := rfl
+theorem QM002694 : Mention Catalog.allah S033.a1 10 ["ٱللَّهَ"] := rfl
+theorem QM002695 : Mention Catalog.allah S033.a2 8 ["ٱللَّهَ"] := rfl
+theorem QM002696 : Mention Catalog.allah S033.a3 2 ["ٱللَّهِ"] := rfl
+theorem QM002697 : Mention Catalog.allah S033.a3 5 ["بِٱللَّهِ"] := rfl
+theorem QM002698 : Mention Catalog.allah S033.a4 2 ["ٱللَّهُ"] := rfl
+theorem QM002699 : Mention Catalog.allah S033.a4 26 ["وَٱللَّهُ"] := rfl
+theorem QM002700 : Mention Catalog.allah S033.a5 5 ["ٱللَّهِ"] := rfl
+theorem QM002701 : Mention Catalog.allah S033.a5 28 ["ٱللَّهُ"] := rfl
+theorem QM002702 : Mention Catalog.allah S033.a6 16 ["ٱللَّهِ"] := rfl
+theorem QM002703 : Mention Catalog.nuh S033.a7 7 ["نُّوحٍ"] := rfl
+theorem QM002704 : Mention Catalog.ibrahim S033.a7 8 ["وَإِبْرَٰهِيمَ"] := rfl
+theorem QM002705 : Mention Catalog.musa S033.a7 9 ["وَمُوسَىٰ"] := rfl
+theorem QM002706 : Mention Catalog.isa S033.a7 10 ["وَعِيسَى"] := rfl
+theorem QM002707 : Mention Catalog.maryam S033.a7 12 ["مَرْيَمَ"] := rfl
+theorem QM002708 : Mention Catalog.allah S033.a9 5 ["ٱللَّهِ"] := rfl
+theorem QM002709 : Mention Catalog.allah S033.a9 18 ["ٱللَّهُ"] := rfl
+theorem QM002710 : Mention Catalog.allah S033.a10 14 ["بِٱللَّهِ"] := rfl
+theorem QM002711 : Mention Catalog.allah S033.a12 9 ["ٱللَّهُ"] := rfl
+theorem QM002712 : Mention Catalog.madina S033.a13 5 ["يَثْرِبَ"] := rfl
+theorem QM002713 : Mention Catalog.allah S033.a15 3 ["ٱللَّهَ"] := rfl
+theorem QM002714 : Mention Catalog.allah S033.a15 12 ["ٱللَّهِ"] := rfl
+theorem QM002715 : Mention Catalog.allah S033.a17 6 ["ٱللَّهِ"] := rfl
+theorem QM002716 : Mention Catalog.allah S033.a17 21 ["ٱللَّهِ"] := rfl
+theorem QM002717 : Mention Catalog.allah S033.a18 3 ["ٱللَّهُ"] := rfl
+theorem QM002718 : Mention Catalog.allah S033.a19 31 ["ٱللَّهُ"] := rfl
+theorem QM002719 : Mention Catalog.allah S033.a19 37 ["ٱللَّهِ"] := rfl
+theorem QM002720 : Mention Catalog.allah S033.a21 5 ["ٱللَّهِ"] := rfl
+theorem QM002721 : Mention Catalog.allah S033.a21 11 ["ٱللَّهَ"] := rfl
+theorem QM002722 : Mention Catalog.allah S033.a21 15 ["ٱللَّهَ"] := rfl
+theorem QM002723 : Mention Catalog.allah S033.a22 8 ["ٱللَّهُ"] := rfl
+theorem QM002724 : Mention Catalog.allah S033.a22 11 ["ٱللَّهُ"] := rfl
+theorem QM002725 : Mention Catalog.allah S033.a23 6 ["ٱللَّهَ"] := rfl
+theorem QM002726 : Mention Catalog.allah S033.a24 1 ["ٱللَّهُ"] := rfl
+theorem QM002727 : Mention Catalog.allah S033.a24 13 ["ٱللَّهَ"] := rfl
+theorem QM002728 : Mention Catalog.allah S033.a25 1 ["ٱللَّهُ"] := rfl
+theorem QM002729 : Mention Catalog.allah S033.a25 10 ["ٱللَّهُ"] := rfl
+theorem QM002730 : Mention Catalog.allah S033.a25 15 ["ٱللَّهُ"] := rfl
+theorem QM002731 : Mention Catalog.allah S033.a27 9 ["ٱللَّهُ"] := rfl
+theorem QM002732 : Mention Catalog.allah S033.a29 3 ["ٱللَّهَ"] := rfl
+theorem QM002733 : Mention Catalog.allah S033.a29 8 ["ٱللَّهَ"] := rfl
+theorem QM002734 : Mention Catalog.allah S033.a30 15 ["ٱللَّهِ"] := rfl
+theorem QM002735 : Mention Catalog.allah S033.a31 4 ["لِلَّهِ"] := rfl
+theorem QM002736 : Mention Catalog.allah S033.a33 14 ["ٱللَّهَ"] := rfl
+theorem QM002737 : Mention Catalog.allah S033.a33 19 ["ٱللَّهُ"] := rfl
+theorem QM002738 : Mention Catalog.allah S033.a34 7 ["ٱللَّهِ"] := rfl
+theorem QM002739 : Mention Catalog.allah S033.a34 11 ["ٱللَّهَ"] := rfl
+theorem QM002740 : Mention Catalog.allah S033.a35 21 ["ٱللَّهَ"] := rfl
+theorem QM002741 : Mention Catalog.allah S033.a35 25 ["ٱللَّهُ"] := rfl
+theorem QM002742 : Mention Catalog.allah S033.a36 7 ["ٱللَّهُ"] := rfl
+theorem QM002743 : Mention Catalog.allah S033.a36 19 ["ٱللَّهَ"] := rfl
+theorem QM002744 : Mention Catalog.allah S033.a37 4 ["ٱللَّهُ"] := rfl
+theorem QM002745 : Mention Catalog.allah S033.a37 12 ["ٱللَّهَ"] := rfl
+theorem QM002746 : Mention Catalog.allah S033.a37 17 ["ٱللَّهُ"] := rfl
+theorem QM002747 : Mention Catalog.allah S033.a37 21 ["وَٱللَّهُ"] := rfl
+theorem QM002748 : Mention Catalog.zayd S033.a37 28 ["زَيْدٌ"] := rfl
+theorem QM002749 : Mention Catalog.allah S033.a37 48 ["ٱللَّهِ"] := rfl
+theorem QM002750 : Mention Catalog.allah S033.a38 8 ["ٱللَّهُ"] := rfl
+theorem QM002751 : Mention Catalog.allah S033.a38 12 ["ٱللَّهِ"] := rfl
+theorem QM002752 : Mention Catalog.allah S033.a38 21 ["ٱللَّهِ"] := rfl
+theorem QM002753 : Mention Catalog.allah S033.a39 3 ["ٱللَّهِ"] := rfl
+theorem QM002754 : Mention Catalog.allah S033.a39 9 ["ٱللَّهَ"] := rfl
+theorem QM002755 : Mention Catalog.allah S033.a39 12 ["بِٱللَّهِ"] := rfl
+theorem QM002756 : Mention Catalog.muhammad S033.a40 2 ["مُحَمَّدٌ"] := rfl
+theorem QM002757 : Mention Catalog.allah S033.a40 9 ["ٱللَّهِ"] := rfl
+theorem QM002758 : Mention Catalog.allah S033.a40 14 ["ٱللَّهُ"] := rfl
+theorem QM002759 : Mention Catalog.allah S033.a41 4 ["ٱللَّهَ"] := rfl
+theorem QM002760 : Mention Catalog.allah S033.a46 2 ["ٱللَّهِ"] := rfl
+theorem QM002761 : Mention Catalog.allah S033.a47 5 ["ٱللَّهِ"] := rfl
+theorem QM002762 : Mention Catalog.allah S033.a48 8 ["ٱللَّهِ"] := rfl
+theorem QM002763 : Mention Catalog.allah S033.a48 11 ["بِٱللَّهِ"] := rfl
+theorem QM002764 : Mention Catalog.allah S033.a50 14 ["ٱللَّهُ"] := rfl
+theorem QM002765 : Mention Catalog.allah S033.a50 60 ["ٱللَّهُ"] := rfl
+theorem QM002766 : Mention Catalog.allah S033.a51 30 ["وَٱللَّهُ"] := rfl
+theorem QM002767 : Mention Catalog.allah S033.a51 37 ["ٱللَّهُ"] := rfl
+theorem QM002768 : Mention Catalog.allah S033.a52 21 ["ٱللَّهُ"] := rfl
+theorem QM002769 : Mention Catalog.allah S033.a53 35 ["وَٱللَّهُ"] := rfl
+theorem QM002770 : Mention Catalog.allah S033.a53 60 ["ٱللَّهِ"] := rfl
+theorem QM002771 : Mention Catalog.allah S033.a53 73 ["ٱللَّهِ"] := rfl
+theorem QM002772 : Mention Catalog.allah S033.a54 6 ["ٱللَّهَ"] := rfl
+theorem QM002773 : Mention Catalog.allah S033.a55 23 ["ٱللَّهَ"] := rfl
+theorem QM002774 : Mention Catalog.allah S033.a55 26 ["ٱللَّهَ"] := rfl
+theorem QM002775 : Mention Catalog.allah S033.a56 1 ["ٱللَّهَ"] := rfl
+theorem QM002776 : Mention Catalog.allah S033.a57 3 ["ٱللَّهَ"] := rfl
+theorem QM002777 : Mention Catalog.allah S033.a57 6 ["ٱللَّهُ"] := rfl
+theorem QM002778 : Mention Catalog.allah S033.a59 20 ["ٱللَّهُ"] := rfl
+theorem QM002779 : Mention Catalog.madina S033.a60 11 ["ٱلْمَدِينَةِ"] := rfl
+theorem QM002780 : Mention Catalog.allah S033.a62 1 ["ٱللَّهِ"] := rfl
+theorem QM002781 : Mention Catalog.allah S033.a62 11 ["ٱللَّهِ"] := rfl
+theorem QM002782 : Mention Catalog.allah S033.a63 9 ["ٱللَّهِ"] := rfl
+theorem QM002783 : Mention Catalog.allah S033.a64 1 ["ٱللَّهَ"] := rfl
+theorem QM002784 : Mention Catalog.allah S033.a66 8 ["ٱللَّهَ"] := rfl
+theorem QM002785 : Mention Catalog.musa S033.a69 7 ["مُوسَىٰ"] := rfl
+theorem QM002786 : Mention Catalog.allah S033.a69 9 ["ٱللَّهُ"] := rfl
+theorem QM002787 : Mention Catalog.allah S033.a69 15 ["ٱللَّهِ"] := rfl
+theorem QM002788 : Mention Catalog.allah S033.a70 4 ["ٱللَّهَ"] := rfl
+theorem QM002789 : Mention Catalog.allah S033.a71 9 ["ٱللَّهَ"] := rfl
+theorem QM002790 : Mention Catalog.allah S033.a73 1 ["ٱللَّهُ"] := rfl
+theorem QM002791 : Mention Catalog.allah S033.a73 7 ["ٱللَّهُ"] := rfl
+theorem QM002792 : Mention Catalog.allah S033.a73 13 ["ٱللَّهُ"] := rfl
+
+end Quran.Names.S033

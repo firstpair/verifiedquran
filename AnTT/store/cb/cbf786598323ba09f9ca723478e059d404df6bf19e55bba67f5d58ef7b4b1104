@@ -1,0 +1,74 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-saba, allah, dawud, iblis, sulayman
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedQuran.Text.S034 use Quran-S034-a1, Quran-S034-a10, Quran-S034-a12, Quran-S034-a13,
+    Quran-S034-a15, Quran-S034-a20, Quran-S034-a22, Quran-S034-a24, Quran-S034-a27, Quran-S034-a33,
+    Quran-S034-a46, Quran-S034-a47, Quran-S034-a8
+
+pub qm002802 : Mention allah Quran-S034-a27 11 [ "ٱللَّهُ" ]
+qm002802 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a27 11 [ "ٱللَّهُ" ]) (words_at
+  Quran-S034-a27 11 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002794 : Mention allah Quran-S034-a8 2 [ "ٱللَّهِ" ]
+qm002794 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a8 2 [ "ٱللَّهِ" ]) (words_at
+  Quran-S034-a8 2 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002805 : Mention allah Quran-S034-a47 12 [ "ٱللَّهِ" ]
+qm002805 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a47 12 [ "ٱللَّهِ" ]) (words_at
+  Quran-S034-a47 12 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002797 : Mention dawud Quran-S034-a13 14 [ "دَاوُۥدَ" ]
+qm002797 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a13 14 [ "دَاوُۥدَ" ]) (words_at
+  Quran-S034-a13 14 [ "دَاوُۥدَ" ]) (rfl) }
+
+pub qm002804 : Mention allah Quran-S034-a46 8 [ "لِلَّهِ" ]
+qm002804 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a46 8 [ "لِلَّهِ" ]) (words_at
+  Quran-S034-a46 8 [ "لِلَّهِ" ]) (rfl) }
+
+pub qm002795 : Mention dawud Quran-S034-a10 3 [ "دَاوُۥدَ" ]
+qm002795 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a10 3 [ "دَاوُۥدَ" ]) (words_at
+  Quran-S034-a10 3 [ "دَاوُۥدَ" ]) (rfl) }
+
+pub qm002796 : Mention sulayman Quran-S034-a12 0 [ "وَلِسُلَيْمَـٰنَ" ]
+qm002796 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a12 0 [ "وَلِسُلَيْمَـٰنَ" ]) (words_at
+  Quran-S034-a12 0 [ "وَلِسُلَيْمَـٰنَ" ]) (rfl) }
+
+pub qm002799 : Mention iblis Quran-S034-a20 3 [ "إِبْلِيسُ" ]
+qm002799 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a20 3 [ "إِبْلِيسُ" ]) (words_at
+  Quran-S034-a20 3 [ "إِبْلِيسُ" ]) (rfl) }
+
+pub qm002800 : Mention allah Quran-S034-a22 6 [ "ٱللَّهِ" ]
+qm002800 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a22 6 [ "ٱللَّهِ" ]) (words_at
+  Quran-S034-a22 6 [ "ٱللَّهِ" ]) (rfl) }
+
+pub qm002801 : Mention allah Quran-S034-a24 9 [ "ٱللَّهُ" ]
+qm002801 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a24 9 [ "ٱللَّهُ" ]) (words_at
+  Quran-S034-a24 9 [ "ٱللَّهُ" ]) (rfl) }
+
+pub qm002803 : Mention allah Quran-S034-a33 13 [ "بِٱللَّهِ" ]
+qm002803 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a33 13 [ "بِٱللَّهِ" ]) (words_at
+  Quran-S034-a33 13 [ "بِٱللَّهِ" ]) (rfl) }
+
+pub qm002798 : Mention Quran-Catalog-saba Quran-S034-a15 2 [ "لِسَبَإٍ" ]
+qm002798 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a15 2 [ "لِسَبَإٍ" ]) (words_at
+  Quran-S034-a15 2 [ "لِسَبَإٍ" ]) (rfl) }
+
+pub qm002793 : Mention allah Quran-S034-a1 1 [ "لِلَّهِ" ]
+qm002793 =
+  record { out = ≡ᵖ_intro (List String) (words_at Quran-S034-a1 1 [ "لِلَّهِ" ]) (words_at
+  Quran-S034-a1 1 [ "لِلَّهِ" ]) (rfl) }

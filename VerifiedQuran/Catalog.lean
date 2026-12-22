@@ -1,10 +1,102 @@
 import VerifiedQuran.Entity
 
-/-! One constant per entry of index/names.json, under the same slug. -/
+/-! One constant per entry of index/names.json, under the same slug.
+Written by scripts/build_names.py. -/
 namespace Quran.Catalog
 
-def yusuf : Entity := ⟨"yusuf"⟩
+def adam : Entity := ⟨"adam"⟩
+def nuh : Entity := ⟨"nuh"⟩
+def idris : Entity := ⟨"idris"⟩
+def hud : Entity := ⟨"hud"⟩
+def salih : Entity := ⟨"salih"⟩
+def ibrahim : Entity := ⟨"ibrahim"⟩
+def lut : Entity := ⟨"lut"⟩
+def ismail : Entity := ⟨"ismail"⟩
+def ishaq : Entity := ⟨"ishaq"⟩
 def yaqub : Entity := ⟨"yaqub"⟩
+def yusuf : Entity := ⟨"yusuf"⟩
+def ayyub : Entity := ⟨"ayyub"⟩
+def shuayb : Entity := ⟨"shuayb"⟩
+def musa : Entity := ⟨"musa"⟩
+def harun : Entity := ⟨"harun"⟩
+def dhul_kifl : Entity := ⟨"dhul-kifl"⟩
+def dawud : Entity := ⟨"dawud"⟩
 def sulayman : Entity := ⟨"sulayman"⟩
+def ilyas : Entity := ⟨"ilyas"⟩
+def alyasa : Entity := ⟨"alyasa"⟩
+def yunus : Entity := ⟨"yunus"⟩
+def zakariyya : Entity := ⟨"zakariyya"⟩
+def yahya : Entity := ⟨"yahya"⟩
+def isa : Entity := ⟨"isa"⟩
+def maryam : Entity := ⟨"maryam"⟩
+def imran : Entity := ⟨"imran"⟩
+def muhammad : Entity := ⟨"muhammad"⟩
+def zayd : Entity := ⟨"zayd"⟩
+def abu_lahab : Entity := ⟨"abu-lahab"⟩
+def luqman : Entity := ⟨"luqman"⟩
+def uzayr : Entity := ⟨"uzayr"⟩
+def dhul_qarnayn : Entity := ⟨"dhul-qarnayn"⟩
+def talut : Entity := ⟨"talut"⟩
+def jalut : Entity := ⟨"jalut"⟩
+def firawn : Entity := ⟨"firawn"⟩
+def haman : Entity := ⟨"haman"⟩
+def qarun : Entity := ⟨"qarun"⟩
+def samiri : Entity := ⟨"samiri"⟩
+def azar : Entity := ⟨"azar"⟩
+def jibril : Entity := ⟨"jibril"⟩
+def mikal : Entity := ⟨"mikal"⟩
+def harut : Entity := ⟨"harut"⟩
+def marut : Entity := ⟨"marut"⟩
+def malik : Entity := ⟨"malik"⟩
+def iblis : Entity := ⟨"iblis"⟩
+def bani_israil : Entity := ⟨"bani-israil"⟩
+def ad : Entity := ⟨"ad"⟩
+def thamud : Entity := ⟨"thamud"⟩
+def madyan : Entity := ⟨"madyan"⟩
+def quraysh : Entity := ⟨"quraysh"⟩
+def rum : Entity := ⟨"rum"⟩
+def yajuj : Entity := ⟨"yajuj"⟩
+def majuj : Entity := ⟨"majuj"⟩
+def saba : Entity := ⟨"saba"⟩
+def tubba : Entity := ⟨"tubba"⟩
+def ayka : Entity := ⟨"ayka"⟩
+def rass : Entity := ⟨"rass"⟩
+def hijr : Entity := ⟨"hijr"⟩
+def ukhdud : Entity := ⟨"ukhdud"⟩
+def yahud : Entity := ⟨"yahud"⟩
+def nasara : Entity := ⟨"nasara"⟩
+def sabiun : Entity := ⟨"sabiun"⟩
+def majus : Entity := ⟨"majus"⟩
+def makka : Entity := ⟨"makka"⟩
+def madina : Entity := ⟨"madina"⟩
+def misr : Entity := ⟨"misr"⟩
+def babil : Entity := ⟨"babil"⟩
+def tur : Entity := ⟨"tur"⟩
+def sinai : Entity := ⟨"sinai"⟩
+def tuwa : Entity := ⟨"tuwa"⟩
+def badr : Entity := ⟨"badr"⟩
+def hunayn : Entity := ⟨"hunayn"⟩
+def safa : Entity := ⟨"safa"⟩
+def marwa : Entity := ⟨"marwa"⟩
+def arafat : Entity := ⟨"arafat"⟩
+def judi : Entity := ⟨"judi"⟩
+def kaba : Entity := ⟨"kaba"⟩
+def iram : Entity := ⟨"iram"⟩
+def ahqaf : Entity := ⟨"ahqaf"⟩
+def masjid_haram : Entity := ⟨"masjid-haram"⟩
+def masjid_aqsa : Entity := ⟨"masjid-aqsa"⟩
+def tawrat : Entity := ⟨"tawrat"⟩
+def injil : Entity := ⟨"injil"⟩
+def zabur : Entity := ⟨"zabur"⟩
+def wadd : Entity := ⟨"wadd"⟩
+def suwa : Entity := ⟨"suwa"⟩
+def yaghuth : Entity := ⟨"yaghuth"⟩
+def yauq : Entity := ⟨"yauq"⟩
+def nasr : Entity := ⟨"nasr"⟩
+def lat : Entity := ⟨"lat"⟩
+def uzza : Entity := ⟨"uzza"⟩
+def manat : Entity := ⟨"manat"⟩
+def baal : Entity := ⟨"baal"⟩
+def allah : Entity := ⟨"allah"⟩
 
 end Quran.Catalog

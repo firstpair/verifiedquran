@@ -1,0 +1,21 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-musa, Quran-Catalog-tuwa, allah, firawn
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S079 use Quran-S079-a15, Quran-S079-a16, Quran-S079-a17, Quran-S079-a25
+from ml.VerifiedQuran.Names.S079 use qm003593 as qm003593′, qm003595 as qm003595′, qm003594 as
+    qm003594′, qm003596 as qm003596′
+
+pub qm003593 : Mention Quran-Catalog-musa Quran-S079-a15 3 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}\u{653}" ]
+qm003593 = qm003593′
+
+pub qm003595 : Mention firawn Quran-S079-a17 2 [ "\u{641}\u{650}\u{631}\u{652}\u{639}\u{64e}\u{648}\u{652}\u{646}\u{64e}" ]
+qm003595 = qm003595′
+
+pub qm003594 : Mention Quran-Catalog-tuwa Quran-S079-a16 5 [ "\u{637}\u{64f}\u{648}\u{64b}\u{649}" ]
+qm003594 = qm003594′
+
+pub qm003596 : Mention allah Quran-S079-a25 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003596 = qm003596′

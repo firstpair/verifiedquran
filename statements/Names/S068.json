@@ -1,0 +1,25 @@
+[
+ {
+  "theorem": "Quran.Names.S068.QM003543",
+  "kind": "mention",
+  "title": "Yunus is meant by a title in 68:48",
+  "source": "Quran 68:48",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#68:48",
+  "span": {
+   "surah": 68,
+   "ayah": 48,
+   "token_start": 5,
+   "token_count": 2,
+   "scalars": [
+    39,
+    57
+   ]
+  },
+  "mention": "QM003543",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "yunus"
+  ]
+ }
+]

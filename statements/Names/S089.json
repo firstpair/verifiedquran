@@ -1,0 +1,94 @@
+[
+ {
+  "theorem": "Quran.Names.S089.QM003610",
+  "kind": "mention",
+  "title": "Ad is named in 89:6",
+  "source": "Quran 89:6",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:6",
+  "span": {
+   "surah": 89,
+   "ayah": 6,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    34,
+    41
+   ]
+  },
+  "mention": "QM003610",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "ad"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S089.QM003611",
+  "kind": "mention",
+  "title": "Iram is named in 89:7",
+  "source": "Quran 89:7",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:7",
+  "span": {
+   "surah": 89,
+   "ayah": 7,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    6
+   ]
+  },
+  "mention": "QM003611",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "iram"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S089.QM003612",
+  "kind": "mention",
+  "title": "Thamud is named in 89:9",
+  "source": "Quran 89:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:9",
+  "span": {
+   "surah": 89,
+   "ayah": 9,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    9
+   ]
+  },
+  "mention": "QM003612",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "thamud"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S089.QM003613",
+  "kind": "mention",
+  "title": "Firawn is meant by a title in 89:10",
+  "source": "Quran 89:10",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#89:10",
+  "span": {
+   "surah": 89,
+   "ayah": 10,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    12
+   ]
+  },
+  "mention": "QM003613",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firawn"
+  ]
+ }
+]

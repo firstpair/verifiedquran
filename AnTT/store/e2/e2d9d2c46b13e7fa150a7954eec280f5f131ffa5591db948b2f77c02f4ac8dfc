@@ -1,0 +1,11 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S082 use Quran-S082-a19
+from ml.VerifiedQuran.Names.S082 use qm003598 as qm003598′
+
+pub qm003598 : Mention allah Quran-S082-a19 9 [ "لِّلَّهِ" ]
+qm003598 = qm003598′

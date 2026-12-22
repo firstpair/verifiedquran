@@ -36,7 +36,7 @@ def main():
             problems.append(f"unknown entity {row['entity']}")
         if row["site"] not in doc["sites"] or row["id"] not in ids.get(row["site"], ()):
             problems.append(f"{key}: no profile {row['id']}")
-        if row["relation"] not in ("same-figure", "proposed") or not row.get("basis") or not row.get("reviewed"):
+        if row["relation"] not in ("same-figure", "proposed", "same-name") or not row.get("basis") or not row.get("reviewed"):
             problems.append(f"{key}: needs a relation, basis and review date")
         by_entity.setdefault(row["entity"], {})[row["site"]] = row["id"]
     for entity, sites in by_entity.items():

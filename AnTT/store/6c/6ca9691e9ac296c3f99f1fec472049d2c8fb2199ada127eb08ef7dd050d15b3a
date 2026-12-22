@@ -1,0 +1,18 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-musa, allah, ibrahim
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S087 use Quran-S087-a19, Quran-S087-a7
+from ml.VerifiedQuran.Names.S087 use qm003608 as qm003608′, qm003606 as qm003606′, qm003607 as
+    qm003607′
+
+pub qm003608 : Mention Quran-Catalog-musa Quran-S087-a19 2 [ "وَمُوسَىٰ" ]
+qm003608 = qm003608′
+
+pub qm003606 : Mention allah Quran-S087-a7 3 [ "ٱللَّهُ" ]
+qm003606 = qm003606′
+
+pub qm003607 : Mention ibrahim Quran-S087-a19 1 [ "إِبْرَٰهِيمَ" ]
+qm003607 = qm003607′

@@ -1,0 +1,71 @@
+[
+ {
+  "theorem": "Quran.Names.S032.QM002690",
+  "kind": "mention",
+  "title": "Allah is named in 32:4",
+  "source": "Quran 32:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#32:4",
+  "span": {
+   "surah": 32,
+   "ayah": 4,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    7
+   ]
+  },
+  "mention": "QM002690",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S032.QM002691",
+  "kind": "mention",
+  "title": "Musa is named in 32:23",
+  "source": "Quran 32:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#32:23",
+  "span": {
+   "surah": 32,
+   "ayah": 23,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    20,
+    26
+   ]
+  },
+  "mention": "QM002691",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "musa"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S032.QM002692",
+  "kind": "mention",
+  "title": "Bani Israil is named in 32:23",
+  "source": "Quran 32:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#32:23",
+  "span": {
+   "surah": 32,
+   "ayah": 23,
+   "token_start": 13,
+   "token_count": 2,
+   "scalars": [
+    105,
+    128
+   ]
+  },
+  "mention": "QM002692",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "bani-israil"
+  ]
+ }
+]

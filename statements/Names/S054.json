@@ -1,0 +1,140 @@
+[
+ {
+  "theorem": "Quran.Names.S054.QM003285",
+  "kind": "mention",
+  "title": "Nuh is named in 54:9",
+  "source": "Quran 54:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:9",
+  "span": {
+   "surah": 54,
+   "ayah": 9,
+   "token_start": 4,
+   "token_count": 1,
+   "scalars": [
+    30,
+    35
+   ]
+  },
+  "mention": "QM003285",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "nuh"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003286",
+  "kind": "mention",
+  "title": "Ad is named in 54:18",
+  "source": "Quran 54:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:18",
+  "span": {
+   "surah": 54,
+   "ayah": 18,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    10,
+    15
+   ]
+  },
+  "mention": "QM003286",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: the English witness names the entity in this verse.",
+  "entities": [
+   "ad"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003287",
+  "kind": "mention",
+  "title": "Thamud is named in 54:23",
+  "source": "Quran 54:23",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:23",
+  "span": {
+   "surah": 54,
+   "ayah": 23,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    10,
+    17
+   ]
+  },
+  "mention": "QM003287",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "thamud"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003288",
+  "kind": "mention",
+  "title": "Lut is named in 54:33",
+  "source": "Quran 54:33",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:33",
+  "span": {
+   "surah": 54,
+   "ayah": 33,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    17,
+    23
+   ]
+  },
+  "mention": "QM003288",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "lut"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003289",
+  "kind": "mention",
+  "title": "Lut is named in 54:34",
+  "source": "Quran 54:34",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:34",
+  "span": {
+   "surah": 54,
+   "ayah": 34,
+   "token_start": 6,
+   "token_count": 1,
+   "scalars": [
+    54,
+    59
+   ]
+  },
+  "mention": "QM003289",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "lut"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S054.QM003290",
+  "kind": "mention",
+  "title": "Firawn is meant by a title in 54:41",
+  "source": "Quran 54:41",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#54:41",
+  "span": {
+   "surah": 54,
+   "ayah": 41,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    22,
+    32
+   ]
+  },
+  "mention": "QM003290",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firawn"
+  ]
+ }
+]

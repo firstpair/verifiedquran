@@ -1,0 +1,25 @@
+[
+ {
+  "theorem": "Quran.Names.S106.QM003625",
+  "kind": "mention",
+  "title": "Quraysh is named in 106:1",
+  "source": "Quran 106:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#106:1",
+  "span": {
+   "surah": 106,
+   "ayah": 1,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    12,
+    20
+   ]
+  },
+  "mention": "QM003625",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "quraysh"
+  ]
+ }
+]

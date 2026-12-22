@@ -1,0 +1,4 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub yunus : Entity
+yunus = record { slug = "yunus" }

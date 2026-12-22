@@ -1,0 +1,21 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-tur, allah
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S052 use Quran-S052-a1, Quran-S052-a27, Quran-S052-a43
+from ml.VerifiedQuran.Names.S052 use qm003268 as qm003268′, qm003267 as qm003267′, qm003269 as
+    qm003269′, qm003270 as qm003270′
+
+pub qm003268 : Mention allah Quran-S052-a27 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003268 = qm003268′
+
+pub qm003267 : Mention Quran-Catalog-tur Quran-S052-a1 0 [ "\u{648}\u{64e}\u{671}\u{644}\u{637}\u{651}\u{64f}\u{648}\u{631}\u{650}" ]
+qm003267 = qm003267′
+
+pub qm003269 : Mention allah Quran-S052-a43 4 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003269 = qm003269′
+
+pub qm003270 : Mention allah Quran-S052-a43 7 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003270 = qm003270′

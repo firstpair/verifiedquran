@@ -1,0 +1,140 @@
+[
+ {
+  "theorem": "Quran.Names.S085.QM003600",
+  "kind": "mention",
+  "title": "Ashab al-Ukhdud is named in 85:4",
+  "source": "Quran 85:4",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#85:4",
+  "span": {
+   "surah": 85,
+   "ayah": 4,
+   "token_start": 2,
+   "token_count": 1,
+   "scalars": [
+    18,
+    30
+   ]
+  },
+  "mention": "QM003600",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "ukhdud"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S085.QM003601",
+  "kind": "mention",
+  "title": "Allah is named in 85:8",
+  "source": "Quran 85:8",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#85:8",
+  "span": {
+   "surah": 85,
+   "ayah": 8,
+   "token_start": 6,
+   "token_count": 1,
+   "scalars": [
+    49,
+    58
+   ]
+  },
+  "mention": "QM003601",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S085.QM003602",
+  "kind": "mention",
+  "title": "Allah is named in 85:9",
+  "source": "Quran 85:9",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#85:9",
+  "span": {
+   "surah": 85,
+   "ayah": 9,
+   "token_start": 6,
+   "token_count": 1,
+   "scalars": [
+    50,
+    59
+   ]
+  },
+  "mention": "QM003602",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S085.QM003603",
+  "kind": "mention",
+  "title": "Firawn is meant by a title in 85:18",
+  "source": "Quran 85:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#85:18",
+  "span": {
+   "surah": 85,
+   "ayah": 18,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    10
+   ]
+  },
+  "mention": "QM003603",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "firawn"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S085.QM003604",
+  "kind": "mention",
+  "title": "Thamud is named in 85:18",
+  "source": "Quran 85:18",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#85:18",
+  "span": {
+   "surah": 85,
+   "ayah": 18,
+   "token_start": 1,
+   "token_count": 1,
+   "scalars": [
+    11,
+    20
+   ]
+  },
+  "mention": "QM003604",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "thamud"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S085.QM003605",
+  "kind": "mention",
+  "title": "Allah is named in 85:20",
+  "source": "Quran 85:20",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#85:20",
+  "span": {
+   "surah": 85,
+   "ayah": 20,
+   "token_start": 0,
+   "token_count": 1,
+   "scalars": [
+    0,
+    9
+   ]
+  },
+  "mention": "QM003605",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

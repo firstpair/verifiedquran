@@ -1,0 +1,48 @@
+[
+ {
+  "theorem": "Quran.Names.S110.QM003626",
+  "kind": "mention",
+  "title": "Allah is named in 110:1",
+  "source": "Quran 110:1",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#110:1",
+  "span": {
+   "surah": 110,
+   "ayah": 1,
+   "token_start": 3,
+   "token_count": 1,
+   "scalars": [
+    20,
+    27
+   ]
+  },
+  "mention": "QM003626",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ },
+ {
+  "theorem": "Quran.Names.S110.QM003627",
+  "kind": "mention",
+  "title": "Allah is named in 110:2",
+  "source": "Quran 110:2",
+  "witness": "tanzil-uthmani-1.1",
+  "url": "https://tanzil.net/#110:2",
+  "span": {
+   "surah": 110,
+   "ayah": 2,
+   "token_start": 5,
+   "token_count": 1,
+   "scalars": [
+    42,
+    49
+   ]
+  },
+  "mention": "QM003627",
+  "note": "The theorem shows that these words stand at this place in the verse. Filing them under this entity is the index's reading. Its basis: distinctive form.",
+  "entities": [
+   "allah"
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Notation use [], verses, words, ◌∷◌
+
+abbrev pub Quran-S079-a16 : List String
+Quran-S079-a16 = [ "إِذْ", "نَادَىٰهُ", "رَبُّهُۥ", "بِٱلْوَادِ", "ٱلْمُقَدَّسِ", "طُوًى" ]
+
+abbrev pub Quran-S079-a17 : List String
+Quran-S079-a17 = [ "ٱذْهَبْ", "إِلَىٰ", "فِرْعَوْنَ", "إِنَّهُۥ", "طَغَىٰ" ]
+
+abbrev pub Quran-S079-a25 : List String
+Quran-S079-a25 = [ "فَأَخَذَهُ", "ٱللَّهُ", "نَكَالَ", "ٱلْـَٔاخِرَةِ", "وَٱلْأُولَىٰٓ" ]
+
+abbrev pub Quran-S079-a15 : List String
+Quran-S079-a15 = [ "هَلْ", "أَتَىٰكَ", "حَدِيثُ", "مُوسَىٰٓ" ]

@@ -1,0 +1,18 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use allah, thamud
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S091 use Quran-S091-a11, Quran-S091-a13
+from ml.VerifiedQuran.Names.S091 use qm003614 as qm003614′, qm003615 as qm003615′, qm003616 as
+    qm003616′
+
+pub qm003614 : Mention thamud Quran-S091-a11 1 [ "\u{62b}\u{64e}\u{645}\u{64f}\u{648}\u{62f}\u{64f}" ]
+qm003614 = qm003614′
+
+pub qm003615 : Mention allah Quran-S091-a13 3 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003615 = qm003615′
+
+pub qm003616 : Mention allah Quran-S091-a13 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{650}" ]
+qm003616 = qm003616′

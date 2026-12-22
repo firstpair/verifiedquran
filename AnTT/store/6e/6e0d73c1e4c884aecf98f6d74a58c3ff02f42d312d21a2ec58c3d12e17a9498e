@@ -1,0 +1,80 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-musa, Quran-Catalog-nuh, Quran-Catalog-tur, allah,
+    firawn, harun, maryam, sinai
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S023 use Quran-S023-a116, Quran-S023-a117, Quran-S023-a14, Quran-S023-a20,
+    Quran-S023-a23, Quran-S023-a24, Quran-S023-a28, Quran-S023-a32, Quran-S023-a38, Quran-S023-a45,
+    Quran-S023-a46, Quran-S023-a49, Quran-S023-a50, Quran-S023-a85, Quran-S023-a87, Quran-S023-a89,
+    Quran-S023-a91
+from ml.VerifiedQuran.Names.S023 use qm002306 as qm002306′, qm002301 as qm002301′, qm002313 as
+    qm002313′, qm002311 as qm002311′, qm002304 as qm002304′, qm002310 as qm002310′, qm002315 as
+    qm002315′, qm002312 as qm002312′, qm002319 as qm002319′, qm002309 as qm002309′, qm002308 as
+    qm002308′, qm002314 as qm002314′, qm002302 as qm002302′, qm002317 as qm002317′, qm002303 as
+    qm002303′, qm002318 as qm002318′, qm002305 as qm002305′, qm002307 as qm002307′, qm002321 as
+    qm002321′, qm002316 as qm002316′, qm002320 as qm002320′
+
+pub qm002306 : Mention allah Quran-S023-a24 17 [ "ٱللَّهُ" ]
+qm002306 = qm002306′
+
+pub qm002301 : Mention allah Quran-S023-a14 19 [ "ٱللَّهُ" ]
+qm002301 = qm002301′
+
+pub qm002313 : Mention Quran-Catalog-musa Quran-S023-a49 2 [ "مُوسَى" ]
+qm002313 = qm002313′
+
+pub qm002311 : Mention harun Quran-S023-a45 4 [ "هَـٰرُونَ" ]
+qm002311 = qm002311′
+
+pub qm002304 : Mention Quran-Catalog-nuh Quran-S023-a23 2 [ "نُوحًا" ]
+qm002304 = qm002304′
+
+pub qm002310 : Mention Quran-Catalog-musa Quran-S023-a45 2 [ "مُوسَىٰ" ]
+qm002310 = qm002310′
+
+pub qm002315 : Mention allah Quran-S023-a85 1 [ "لِلَّهِ" ]
+qm002315 = qm002315′
+
+pub qm002312 : Mention firawn Quran-S023-a46 1 [ "فِرْعَوْنَ" ]
+qm002312 = qm002312′
+
+pub qm002319 : Mention allah Quran-S023-a91 23 [ "ٱللَّهِ" ]
+qm002319 = qm002319′
+
+pub qm002309 : Mention allah Quran-S023-a38 6 [ "ٱللَّهِ" ]
+qm002309 = qm002309′
+
+pub qm002308 : Mention allah Quran-S023-a32 6 [ "ٱللَّهَ" ]
+qm002308 = qm002308′
+
+pub qm002314 : Mention maryam Quran-S023-a50 2 [ "مَرْيَمَ" ]
+qm002314 = qm002314′
+
+pub qm002302 : Mention Quran-Catalog-tur Quran-S023-a20 3 [ "طُورِ" ]
+qm002302 = qm002302′
+
+pub qm002317 : Mention allah Quran-S023-a89 1 [ "لِلَّهِ" ]
+qm002317 = qm002317′
+
+pub qm002303 : Mention sinai Quran-S023-a20 4 [ "سَيْنَآءَ" ]
+qm002303 = qm002303′
+
+pub qm002318 : Mention allah Quran-S023-a91 2 [ "ٱللَّهُ" ]
+qm002318 = qm002318′
+
+pub qm002305 : Mention allah Quran-S023-a23 8 [ "ٱللَّهَ" ]
+qm002305 = qm002305′
+
+pub qm002307 : Mention allah Quran-S023-a28 9 [ "لِلَّهِ" ]
+qm002307 = qm002307′
+
+pub qm002321 : Mention allah Quran-S023-a117 3 [ "ٱللَّهِ" ]
+qm002321 = qm002321′
+
+pub qm002316 : Mention allah Quran-S023-a87 1 [ "لِلَّهِ" ]
+qm002316 = qm002316′
+
+pub qm002320 : Mention allah Quran-S023-a116 1 [ "ٱللَّهُ" ]
+qm002320 = qm002320′

@@ -1,0 +1,16 @@
+from ml.Base.Data use ℕ
+from ml.Base.Explicit use Eqᵖ
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop as drop, List-take as take
+from ml.Init.Prelude use List, List-length as length, String
+from ml.VerifiedQuran.Entity use Entity
+from ml.VerifiedQuran.Notation use string-code, words-code
+
+abbrev pub words_at : (verse : List String) (start : ℕ) (words : List String) → List String
+words_at verse start words = take (length words) (drop start verse)
+
+abbrev pub Mentionᵖ : (a : Entity) (verse : List String) (start : ℕ) (words : List String) → Ω
+Mentionᵖ a verse start words = Eqᵖ (List String) (words_at verse start words) words
+
+pub record Mention (a : Entity) (verse : List {0} String) (start : ℕ) (words : List {0} String) : Type 0 where
+  pub out : El (Mentionᵖ a verse start words)

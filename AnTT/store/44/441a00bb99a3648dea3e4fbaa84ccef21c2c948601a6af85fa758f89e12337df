@@ -1,0 +1,172 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-adam, Quran-Catalog-musa, Quran-Catalog-tur,
+    Quran-Catalog-tuwa, allah, bani_israil, firawn, harun, iblis, madyan, samiri
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S020 use Quran-S020-a11, Quran-S020-a114, Quran-S020-a115,
+    Quran-S020-a116, Quran-S020-a117, Quran-S020-a12, Quran-S020-a120, Quran-S020-a121,
+    Quran-S020-a14, Quran-S020-a17, Quran-S020-a19, Quran-S020-a24, Quran-S020-a30, Quran-S020-a36,
+    Quran-S020-a40, Quran-S020-a43, Quran-S020-a47, Quran-S020-a49, Quran-S020-a57, Quran-S020-a60,
+    Quran-S020-a61, Quran-S020-a65, Quran-S020-a67, Quran-S020-a70, Quran-S020-a73, Quran-S020-a77,
+    Quran-S020-a78, Quran-S020-a79, Quran-S020-a8, Quran-S020-a80, Quran-S020-a83, Quran-S020-a85,
+    Quran-S020-a86, Quran-S020-a87, Quran-S020-a88, Quran-S020-a9, Quran-S020-a90, Quran-S020-a91,
+    Quran-S020-a92, Quran-S020-a94, Quran-S020-a95, Quran-S020-a98
+from ml.VerifiedQuran.Names.S020 use qm002178 as qm002178′, qm002144 as qm002144′, qm002164 as
+    qm002164′, qm002177 as qm002177′, qm002150 as qm002150′, qm002153 as qm002153′, qm002176 as
+    qm002176′, qm002149 as qm002149′, qm002152 as qm002152′, qm002165 as qm002165′, qm002155 as
+    qm002155′, qm002179 as qm002179′, qm002138 as qm002138′, qm002142 as qm002142′, qm002154 as
+    qm002154′, qm002160 as qm002160′, qm002169 as qm002169′, qm002168 as qm002168′, qm002158 as
+    qm002158′, qm002137 as qm002137′, qm002143 as qm002143′, qm002148 as qm002148′, qm002145 as
+    qm002145′, qm002156 as qm002156′, qm002162 as qm002162′, qm002175 as qm002175′, qm002159 as
+    qm002159′, qm002141 as qm002141′, qm002174 as qm002174′, qm002136 as qm002136′, qm002157 as
+    qm002157′, qm002161 as qm002161′, qm002146 as qm002146′, qm002135 as qm002135′, qm002151 as
+    qm002151′, qm002172 as qm002172′, qm002166 as qm002166′, qm002170 as qm002170′, qm002171 as
+    qm002171′, qm002140 as qm002140′, qm002147 as qm002147′, qm003631 as qm003631′, qm002173 as
+    qm002173′, qm002180 as qm002180′, qm002139 as qm002139′, qm002163 as qm002163′, qm002167 as
+    qm002167′
+
+pub qm002178 : Mention Quran-Catalog-adam Quran-S020-a117 1 [ "يَـٰٓـَٔادَمُ" ]
+qm002178 = qm002178′
+
+pub qm002144 : Mention Quran-Catalog-musa Quran-S020-a36 4 [ "يَـٰمُوسَىٰ" ]
+qm002144 = qm002144′
+
+pub qm002164 : Mention Quran-Catalog-musa Quran-S020-a83 5 [ "يَـٰمُوسَىٰ" ]
+qm002164 = qm002164′
+
+pub qm002177 : Mention iblis Quran-S020-a116 7 [ "إِبْلِيسَ" ]
+qm002177 = qm002177′
+
+pub qm002150 : Mention Quran-Catalog-musa Quran-S020-a57 6 [ "يَـٰمُوسَىٰ" ]
+qm002150 = qm002150′
+
+pub qm002153 : Mention allah Quran-S020-a61 7 [ "ٱللَّهِ" ]
+qm002153 = qm002153′
+
+pub qm002176 : Mention Quran-Catalog-adam Quran-S020-a116 4 [ "لِـَٔادَمَ" ]
+qm002176 = qm002176′
+
+pub qm002149 : Mention Quran-Catalog-musa Quran-S020-a49 3 [ "يَـٰمُوسَىٰ" ]
+qm002149 = qm002149′
+
+pub qm002152 : Mention Quran-Catalog-musa Quran-S020-a61 2 [ "مُّوسَىٰ" ]
+qm002152 = qm002152′
+
+pub qm002165 : Mention samiri Quran-S020-a85 8 [ "ٱلسَّامِرِىُّ" ]
+qm002165 = qm002165′
+
+pub qm002155 : Mention Quran-Catalog-musa Quran-S020-a67 4 [ "مُّوسَىٰ" ]
+qm002155 = qm002155′
+
+pub qm002179 : Mention Quran-Catalog-adam Quran-S020-a120 4 [ "يَـٰٓـَٔادَمُ" ]
+qm002179 = qm002179′
+
+pub qm002138 : Mention Quran-Catalog-tuwa Quran-S020-a12 9 [ "طُوًى" ]
+qm002138 = qm002138′
+
+pub qm002142 : Mention firawn Quran-S020-a24 2 [ "فِرْعَوْنَ" ]
+qm002142 = qm002142′
+
+pub qm002154 : Mention Quran-Catalog-musa Quran-S020-a65 1 [ "يَـٰمُوسَىٰٓ" ]
+qm002154 = qm002154′
+
+pub qm002160 : Mention firawn Quran-S020-a78 1 [ "فِرْعَوْنُ" ]
+qm002160 = qm002160′
+
+pub qm002169 : Mention harun Quran-S020-a90 3 [ "هَـٰرُونُ" ]
+qm002169 = qm002169′
+
+pub qm002168 : Mention Quran-Catalog-musa Quran-S020-a88 10 [ "مُوسَىٰ" ]
+qm002168 = qm002168′
+
+pub qm002158 : Mention allah Quran-S020-a73 12 [ "وَٱللَّهُ" ]
+qm002158 = qm002158′
+
+pub qm002137 : Mention Quran-Catalog-musa Quran-S020-a11 3 [ "يَـٰمُوسَىٰٓ" ]
+qm002137 = qm002137′
+
+pub qm002143 : Mention harun Quran-S020-a30 0 [ "هَـٰرُونَ" ]
+qm002143 = qm002143′
+
+pub qm002148 : Mention bani_israil Quran-S020-a47 7 [ "بَنِىٓ",
+       "إِسْرَٰٓءِيلَ" ]
+qm002148 = qm002148′
+
+pub qm002145 : Mention madyan Quran-S020-a40 31 [ "مَدْيَنَ" ]
+qm002145 = qm002145′
+
+pub qm002156 : Mention harun Quran-S020-a70 6 [ "هَـٰرُونَ" ]
+qm002156 = qm002156′
+
+pub qm002162 : Mention bani_israil Quran-S020-a80 0 [ "يَـٰبَنِىٓ",
+       "إِسْرَٰٓءِيلَ" ]
+qm002162 = qm002162′
+
+pub qm002175 : Mention Quran-Catalog-adam Quran-S020-a115 3 [ "ءَادَمَ" ]
+qm002175 = qm002175′
+
+pub qm002159 : Mention Quran-Catalog-musa Quran-S020-a77 3 [ "مُوسَىٰٓ" ]
+qm002159 = qm002159′
+
+pub qm002141 : Mention Quran-Catalog-musa Quran-S020-a19 2 [ "يَـٰمُوسَىٰ" ]
+qm002141 = qm002141′
+
+pub qm002174 : Mention allah Quran-S020-a114 1 [ "ٱللَّهُ" ]
+qm002174 = qm002174′
+
+pub qm002136 : Mention Quran-Catalog-musa Quran-S020-a9 3 [ "مُوسَىٰٓ" ]
+qm002136 = qm002136′
+
+pub qm002157 : Mention Quran-Catalog-musa Quran-S020-a70 7 [ "وَمُوسَىٰ" ]
+qm002157 = qm002157′
+
+pub qm002161 : Mention firawn Quran-S020-a79 1 [ "فِرْعَوْنُ" ]
+qm002161 = qm002161′
+
+pub qm002146 : Mention Quran-Catalog-musa Quran-S020-a40 36 [ "يَـٰمُوسَىٰ" ]
+qm002146 = qm002146′
+
+pub qm002135 : Mention allah Quran-S020-a8 0 [ "ٱللَّهُ" ]
+qm002135 = qm002135′
+
+pub qm002151 : Mention firawn Quran-S020-a60 1 [ "فِرْعَوْنُ" ]
+qm002151 = qm002151′
+
+pub qm002172 : Mention bani_israil Quran-S020-a94 14 [ "بَنِىٓ",
+       "إِسْرَٰٓءِيلَ" ]
+qm002172 = qm002172′
+
+pub qm002166 : Mention Quran-Catalog-musa Quran-S020-a86 1 [ "مُوسَىٰٓ" ]
+qm002166 = qm002166′
+
+pub qm002170 : Mention Quran-Catalog-musa Quran-S020-a91 8 [ "مُوسَىٰ" ]
+qm002170 = qm002170′
+
+pub qm002171 : Mention harun Quran-S020-a92 1 [ "يَـٰهَـٰرُونُ" ]
+qm002171 = qm002171′
+
+pub qm002140 : Mention Quran-Catalog-musa Quran-S020-a17 3 [ "يَـٰمُوسَىٰ" ]
+qm002140 = qm002140′
+
+pub qm002147 : Mention firawn Quran-S020-a43 2 [ "فِرْعَوْنَ" ]
+qm002147 = qm002147′
+
+pub qm003631 : Mention samiri Quran-S020-a95 3 [ "يَـٰسَـٰمِرِىُّ" ]
+qm003631 = qm003631′
+
+pub qm002173 : Mention allah Quran-S020-a98 2 [ "ٱللَّهُ" ]
+qm002173 = qm002173′
+
+pub qm002180 : Mention Quran-Catalog-adam Quran-S020-a121 13 [ "ءَادَمُ" ]
+qm002180 = qm002180′
+
+pub qm002139 : Mention allah Quran-S020-a14 2 [ "ٱللَّهُ" ]
+qm002139 = qm002139′
+
+pub qm002163 : Mention Quran-Catalog-tur Quran-S020-a80 8 [ "ٱلطُّورِ" ]
+qm002163 = qm002163′
+
+pub qm002167 : Mention samiri Quran-S020-a87 14 [ "ٱلسَّامِرِىُّ" ]
+qm002167 = qm002167′

@@ -1,0 +1,50 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-isa, Quran-Catalog-misr, Quran-Catalog-musa, allah,
+    bani_israil, firawn, ibrahim, malik, maryam
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S043 use Quran-S043-a26, Quran-S043-a46, Quran-S043-a51, Quran-S043-a57,
+    Quran-S043-a59, Quran-S043-a63, Quran-S043-a64, Quran-S043-a77, Quran-S043-a87
+from ml.VerifiedQuran.Names.S043 use qm003090 as qm003090′, qm003091 as qm003091′, qm003097 as
+    qm003097′, qm003095 as qm003095′, qm003099 as qm003099′, qm003093 as qm003093′, qm003101 as
+    qm003101′, qm003094 as qm003094′, qm003092 as qm003092′, qm003096 as qm003096′, qm003098 as
+    qm003098′, qm003100 as qm003100′
+
+pub qm003090 : Mention ibrahim Quran-S043-a26 2 [ "\u{625}\u{650}\u{628}\u{652}\u{631}\u{64e}\u{670}\u{647}\u{650}\u{64a}\u{645}\u{64f}" ]
+qm003090 = qm003090′
+
+pub qm003091 : Mention Quran-Catalog-musa Quran-S043-a46 2 [ "\u{645}\u{64f}\u{648}\u{633}\u{64e}\u{649}\u{670}" ]
+qm003091 = qm003091′
+
+pub qm003097 : Mention Quran-Catalog-isa Quran-S043-a63 2 [ "\u{639}\u{650}\u{64a}\u{633}\u{64e}\u{649}\u{670}" ]
+qm003097 = qm003097′
+
+pub qm003095 : Mention maryam Quran-S043-a57 4 [ "\u{645}\u{64e}\u{631}\u{652}\u{64a}\u{64e}\u{645}\u{64e}" ]
+qm003095 = qm003095′
+
+pub qm003099 : Mention allah Quran-S043-a64 1 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003099 = qm003099′
+
+pub qm003093 : Mention firawn Quran-S043-a51 1 [ "\u{641}\u{650}\u{631}\u{652}\u{639}\u{64e}\u{648}\u{652}\u{646}\u{64f}" ]
+qm003093 = qm003093′
+
+pub qm003101 : Mention allah Quran-S043-a87 5 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64f}" ]
+qm003101 = qm003101′
+
+pub qm003094 : Mention Quran-Catalog-misr Quran-S043-a51 9 [ "\u{645}\u{650}\u{635}\u{652}\u{631}\u{64e}" ]
+qm003094 = qm003094′
+
+pub qm003092 : Mention firawn Quran-S043-a46 5 [ "\u{641}\u{650}\u{631}\u{652}\u{639}\u{64e}\u{648}\u{652}\u{646}\u{64e}" ]
+qm003092 = qm003092′
+
+pub qm003096 : Mention bani_israil Quran-S043-a59 8 [ "\u{644}\u{651}\u{650}\u{628}\u{64e}\u{646}\u{650}\u{649}\u{653}",
+       "\u{625}\u{650}\u{633}\u{652}\u{631}\u{64e}\u{670}\u{653}\u{621}\u{650}\u{64a}\u{644}\u{64e}" ]
+qm003096 = qm003096′
+
+pub qm003098 : Mention allah Quran-S043-a63 16 [ "\u{671}\u{644}\u{644}\u{651}\u{64e}\u{647}\u{64e}" ]
+qm003098 = qm003098′
+
+pub qm003100 : Mention malik Quran-S043-a77 1 [ "\u{64a}\u{64e}\u{640}\u{670}\u{645}\u{64e}\u{640}\u{670}\u{644}\u{650}\u{643}\u{64f}" ]
+qm003100 = qm003100′

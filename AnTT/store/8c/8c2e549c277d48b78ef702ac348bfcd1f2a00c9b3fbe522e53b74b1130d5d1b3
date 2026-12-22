@@ -1,0 +1,38 @@
+from ml.VerifiedQuran.Entity use Entity
+
+abbrev pub Quran-Catalog-musa : Entity
+Quran-Catalog-musa = record { slug = "musa" }
+
+abbrev pub Quran-Catalog-ad : Entity
+Quran-Catalog-ad = record { slug = "ad" }
+
+abbrev pub Quran-Catalog-lut : Entity
+Quran-Catalog-lut = record { slug = "lut" }
+
+abbrev pub majus : Entity
+majus = record { slug = "majus" }
+
+abbrev pub madyan : Entity
+madyan = record { slug = "madyan" }
+
+abbrev pub masjid_haram : Entity
+masjid_haram =
+  record { slug = "masjid-haram" }
+
+abbrev pub allah : Entity
+allah = record { slug = "allah" }
+
+abbrev pub sabiun : Entity
+sabiun = record { slug = "sabiun" }
+
+abbrev pub Quran-Catalog-nuh : Entity
+Quran-Catalog-nuh = record { slug = "nuh" }
+
+abbrev pub thamud : Entity
+thamud = record { slug = "thamud" }
+
+abbrev pub nasara : Entity
+nasara = record { slug = "nasara" }
+
+abbrev pub ibrahim : Entity
+ibrahim = record { slug = "ibrahim" }

@@ -1,0 +1,24 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedQuran.Catalog use Quran-Catalog-musa, allah, ibrahim
+from ml.VerifiedQuran.Mention use Mention, words_at
+from ml.VerifiedQuran.Text.S087 use Quran-S087-a19, Quran-S087-a7
+
+pub qm003608 : Mention Quran-Catalog-musa Quran-S087-a19 2 [ "وَمُوسَىٰ" ]
+qm003608 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S087-a19 2 [ "وَمُوسَىٰ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003606 : Mention allah Quran-S087-a7 3 [ "ٱللَّهُ" ]
+qm003606 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S087-a7 3 [ "ٱللَّهُ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub qm003607 : Mention ibrahim Quran-S087-a19 1 [ "إِبْرَٰهِيمَ" ]
+qm003607 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Quran-S087-a19 1 [ "إِبْرَٰهِيمَ" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
