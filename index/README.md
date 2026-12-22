@@ -49,3 +49,5 @@ Known limits:
 ## Links to the Talmud and the Bible
 
 Each row of `scripture-links.json` joins a name here to an independent profile id there and says what is claimed: the same figure, a proposed identification, or only a shared name. `scripts/check_links.py` checks every id against both sites' own indexes. A link claims no shared wording and no dependence of one text on the other.
+
+The sibling sites link back from the same register. `scripts/reverse_links.py` writes `reverse-links.json`, each site's profile ids with the Quran names linked to them, and with `--install` copies the matching part into a checkout of `talmudname` or `bibleyachts` as `src/quranPeople.json`. Run it with `--check --install ../talmudname ../bibleyachts` to confirm both sites carry the current register.

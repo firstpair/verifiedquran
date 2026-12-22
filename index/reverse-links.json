@@ -1,0 +1,480 @@
+{
+ "talmud": {
+  "aaron": [
+   {
+    "slug": "harun",
+    "name": "Harun",
+    "relation": "same-figure"
+   }
+  ],
+  "abraham": [
+   {
+    "slug": "ibrahim",
+    "name": "Ibrahim",
+    "relation": "same-figure"
+   }
+  ],
+  "adam": [
+   {
+    "slug": "adam",
+    "name": "Adam",
+    "relation": "same-figure"
+   }
+  ],
+  "amram": [
+   {
+    "slug": "imran",
+    "name": "Imran",
+    "relation": "proposed"
+   }
+  ],
+  "elijah": [
+   {
+    "slug": "ilyas",
+    "name": "Ilyas",
+    "relation": "same-figure"
+   }
+  ],
+  "elisha": [
+   {
+    "slug": "alyasa",
+    "name": "Alyasa",
+    "relation": "same-figure"
+   }
+  ],
+  "ezra": [
+   {
+    "slug": "uzayr",
+    "name": "Uzayr",
+    "relation": "proposed"
+   }
+  ],
+  "gabriel": [
+   {
+    "slug": "jibril",
+    "name": "Jibril",
+    "relation": "same-figure"
+   }
+  ],
+  "gog-of-magog": [
+   {
+    "slug": "yajuj",
+    "name": "Yajuj",
+    "relation": "same-figure"
+   }
+  ],
+  "goliath": [
+   {
+    "slug": "jalut",
+    "name": "Jalut",
+    "relation": "same-figure"
+   }
+  ],
+  "haman": [
+   {
+    "slug": "haman",
+    "name": "Haman",
+    "relation": "same-name"
+   }
+  ],
+  "isaac": [
+   {
+    "slug": "ishaq",
+    "name": "Ishaq",
+    "relation": "same-figure"
+   }
+  ],
+  "ishmael": [
+   {
+    "slug": "ismail",
+    "name": "Ismail",
+    "relation": "same-figure"
+   }
+  ],
+  "jacob": [
+   {
+    "slug": "yaqub",
+    "name": "Yaqub",
+    "relation": "same-figure"
+   }
+  ],
+  "job-of-uz": [
+   {
+    "slug": "ayyub",
+    "name": "Ayyub",
+    "relation": "same-figure"
+   }
+  ],
+  "jonah": [
+   {
+    "slug": "yunus",
+    "name": "Yunus",
+    "relation": "same-figure"
+   }
+  ],
+  "joseph": [
+   {
+    "slug": "yusuf",
+    "name": "Yusuf",
+    "relation": "same-figure"
+   }
+  ],
+  "king-david": [
+   {
+    "slug": "dawud",
+    "name": "Dawud",
+    "relation": "same-figure"
+   }
+  ],
+  "king-saul": [
+   {
+    "slug": "talut",
+    "name": "Talut",
+    "relation": "same-figure"
+   }
+  ],
+  "king-solomon": [
+   {
+    "slug": "sulayman",
+    "name": "Sulayman",
+    "relation": "same-figure"
+   }
+  ],
+  "lot": [
+   {
+    "slug": "lut",
+    "name": "Lut",
+    "relation": "same-figure"
+   }
+  ],
+  "michael": [
+   {
+    "slug": "mikal",
+    "name": "Mikal",
+    "relation": "same-figure"
+   }
+  ],
+  "moses": [
+   {
+    "slug": "musa",
+    "name": "Musa",
+    "relation": "same-figure"
+   }
+  ],
+  "noah": [
+   {
+    "slug": "nuh",
+    "name": "Nuh",
+    "relation": "same-figure"
+   }
+  ],
+  "pharaoh": [
+   {
+    "slug": "firawn",
+    "name": "Firawn",
+    "relation": "same-figure"
+   }
+  ],
+  "satan": [
+   {
+    "slug": "iblis",
+    "name": "Iblis",
+    "relation": "proposed"
+   }
+  ]
+ },
+ "bible": {
+  "aaron": [
+   {
+    "slug": "harun",
+    "name": "Harun",
+    "relation": "same-figure"
+   }
+  ],
+  "abraham": [
+   {
+    "slug": "ibrahim",
+    "name": "Ibrahim",
+    "relation": "same-figure"
+   }
+  ],
+  "adam": [
+   {
+    "slug": "adam",
+    "name": "Adam",
+    "relation": "same-figure"
+   }
+  ],
+  "amram": [
+   {
+    "slug": "imran",
+    "name": "Imran",
+    "relation": "proposed"
+   }
+  ],
+  "baal": [
+   {
+    "slug": "baal",
+    "name": "Baal",
+    "relation": "same-figure"
+   }
+  ],
+  "babylon": [
+   {
+    "slug": "babil",
+    "name": "Babil",
+    "relation": "same-figure"
+   }
+  ],
+  "david": [
+   {
+    "slug": "dawud",
+    "name": "Dawud",
+    "relation": "same-figure"
+   }
+  ],
+  "egypt": [
+   {
+    "slug": "misr",
+    "name": "Misr",
+    "relation": "same-figure"
+   }
+  ],
+  "elijah": [
+   {
+    "slug": "ilyas",
+    "name": "Ilyas",
+    "relation": "same-figure"
+   }
+  ],
+  "elisha": [
+   {
+    "slug": "alyasa",
+    "name": "Alyasa",
+    "relation": "same-figure"
+   }
+  ],
+  "enoch": [
+   {
+    "slug": "idris",
+    "name": "Idris",
+    "relation": "proposed"
+   }
+  ],
+  "ezra": [
+   {
+    "slug": "uzayr",
+    "name": "Uzayr",
+    "relation": "proposed"
+   }
+  ],
+  "gabriel": [
+   {
+    "slug": "jibril",
+    "name": "Jibril",
+    "relation": "same-figure"
+   }
+  ],
+  "gog": [
+   {
+    "slug": "yajuj",
+    "name": "Yajuj",
+    "relation": "same-figure"
+   }
+  ],
+  "goliath": [
+   {
+    "slug": "jalut",
+    "name": "Jalut",
+    "relation": "same-figure"
+   }
+  ],
+  "haman": [
+   {
+    "slug": "haman",
+    "name": "Haman",
+    "relation": "same-name"
+   }
+  ],
+  "isaac": [
+   {
+    "slug": "ishaq",
+    "name": "Ishaq",
+    "relation": "same-figure"
+   }
+  ],
+  "ishmael": [
+   {
+    "slug": "ismail",
+    "name": "Ismail",
+    "relation": "same-figure"
+   }
+  ],
+  "israel": [
+   {
+    "slug": "yaqub",
+    "name": "Yaqub",
+    "relation": "same-figure"
+   },
+   {
+    "slug": "bani-israil",
+    "name": "Bani Israil",
+    "relation": "same-figure"
+   }
+  ],
+  "jesus": [
+   {
+    "slug": "isa",
+    "name": "Isa",
+    "relation": "same-figure"
+   }
+  ],
+  "jethro": [
+   {
+    "slug": "shuayb",
+    "name": "Shuayb",
+    "relation": "proposed"
+   }
+  ],
+  "job": [
+   {
+    "slug": "ayyub",
+    "name": "Ayyub",
+    "relation": "same-figure"
+   }
+  ],
+  "john": [
+   {
+    "slug": "yahya",
+    "name": "Yahya",
+    "relation": "same-figure"
+   }
+  ],
+  "jonah": [
+   {
+    "slug": "yunus",
+    "name": "Yunus",
+    "relation": "same-figure"
+   }
+  ],
+  "joseph": [
+   {
+    "slug": "yusuf",
+    "name": "Yusuf",
+    "relation": "same-figure"
+   }
+  ],
+  "korah": [
+   {
+    "slug": "qarun",
+    "name": "Qarun",
+    "relation": "same-figure"
+   }
+  ],
+  "lot": [
+   {
+    "slug": "lut",
+    "name": "Lut",
+    "relation": "same-figure"
+   }
+  ],
+  "magog": [
+   {
+    "slug": "majuj",
+    "name": "Majuj",
+    "relation": "same-figure"
+   }
+  ],
+  "mary": [
+   {
+    "slug": "maryam",
+    "name": "Maryam",
+    "relation": "same-figure"
+   }
+  ],
+  "michael": [
+   {
+    "slug": "mikal",
+    "name": "Mikal",
+    "relation": "same-figure"
+   }
+  ],
+  "midian": [
+   {
+    "slug": "madyan",
+    "name": "Madyan",
+    "relation": "same-figure"
+   }
+  ],
+  "moses": [
+   {
+    "slug": "musa",
+    "name": "Musa",
+    "relation": "same-figure"
+   }
+  ],
+  "noah": [
+   {
+    "slug": "nuh",
+    "name": "Nuh",
+    "relation": "same-figure"
+   }
+  ],
+  "pharaoh": [
+   {
+    "slug": "firawn",
+    "name": "Firawn",
+    "relation": "same-figure"
+   }
+  ],
+  "satan": [
+   {
+    "slug": "iblis",
+    "name": "Iblis",
+    "relation": "proposed"
+   }
+  ],
+  "saul": [
+   {
+    "slug": "talut",
+    "name": "Talut",
+    "relation": "same-figure"
+   }
+  ],
+  "sheba": [
+   {
+    "slug": "saba",
+    "name": "Saba",
+    "relation": "same-figure"
+   }
+  ],
+  "sinai": [
+   {
+    "slug": "sinai",
+    "name": "Sina",
+    "relation": "same-figure"
+   }
+  ],
+  "solomon": [
+   {
+    "slug": "sulayman",
+    "name": "Sulayman",
+    "relation": "same-figure"
+   }
+  ],
+  "terah": [
+   {
+    "slug": "azar",
+    "name": "Azar",
+    "relation": "proposed"
+   }
+  ],
+  "zechariah": [
+   {
+    "slug": "zakariyya",
+    "name": "Zakariyya",
+    "relation": "same-figure"
+   }
+  ]
+ }
+}
